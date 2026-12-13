@@ -14,7 +14,7 @@ def _engine():
     return _k
 
 
-def synth_scene(text, sentence_gap=0.18):
+def synth_scene(text, sentence_gap=0.1):
     """Return (audio float32 array, [(start, end, sentence), ...]) for one scene."""
     v = config()["voice"]
     k = _engine()

@@ -15,7 +15,7 @@ def client():
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
 
-def build_description(script, cfg, chapters=None):
+def build_description(script, cfg, chapters=None, credits=None):
     parts = [script["description"].strip()]
     disc = cfg["pillars"][script["pillar"]].get("disclaimer")
     if disc:
@@ -23,7 +23,9 @@ def build_description(script, cfg, chapters=None):
     if chapters:
         parts.append("Chapters:\n" + "\n".join(f"{c['time']} {c['title']}" for c in chapters))
     parts.append("Sources:\n" + "\n".join(f"- {s}" for s in script["sources"]))
-    parts.append("Narration voice is AI-generated. Footage: Pexels / Pixabay.")
+    if credits:
+        parts.append("Photos:\n" + "\n".join(f"- {c['title']} by {c['creator']} ({c['license']}): {c['url']}" for c in credits))
+    parts.append("Narration voice is AI-generated. Emoji graphics: Twemoji (CC-BY 4.0).")
     return "\n\n".join(parts)[:4900]
 
 
@@ -45,7 +47,9 @@ def upload(out_dir):
               "containsSyntheticMedia": bool(script.get("contains_synthetic_media", False))}
     if cfg["review"]["mode"] == "scheduled" and script.get("publish_at"):
         status["publishAt"] = script["publish_at"]
-    body = {"snippet": {"title": script["title"], "description": build_description(script, cfg, load_json(out_dir / "chapters.json")), "tags": script["tags"] + cfg["channel"]["default_tags"],
+    short = cfg["video"]["height"] > cfg["video"]["width"]
+    title = script["title"] + (" #Shorts" if short and "#shorts" not in script["title"].lower() else "")
+    body = {"snippet": {"title": title, "description": build_description(script, cfg, load_json(out_dir / "chapters.json"), load_json(out_dir / "credits.json")), "tags": script["tags"] + cfg["channel"]["default_tags"],
                         "categoryId": "27", "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": status}
     req = yt.videos().insert(part="snippet,status", body=body,
@@ -57,8 +61,10 @@ def upload(out_dir):
             print(f"  upload {int(st.progress() * 100)}%")
     video_id = resp["id"]
     notes = []
+    thumb = out_dir / "thumbnail.jpg"
     try:
-        yt.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(out_dir / "thumbnail.jpg"), mimetype="image/jpeg")).execute()
+        if thumb.exists():
+            yt.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(thumb), mimetype="image/jpeg")).execute()
     except Exception as e:
         notes.append(f"thumbnail not set (channel may need phone verification): {e}")
     try:

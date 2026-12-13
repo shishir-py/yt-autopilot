@@ -1,12 +1,12 @@
 # yt-autopilot
 
-Automated faceless YouTube pipeline for one English channel: 3 videos a week (money, AI/tech, how things work),
+Automated faceless YouTube **Shorts** pipeline for one English channel: 3 Shorts a week (money, AI/tech, how things work),
 published Tue/Thu/Sat 12:00 US Eastern. Runs entirely in Claude cloud scheduled tasks; costs $0 beyond the Claude plan.
 
 ```
 topic queue → Claude researches + writes script → validate → Kokoro TTS (local, free)
-→ Pexels/Pixabay stock + generated charts/text cards → ffmpeg render with burned captions
-→ YouTube upload as PRIVATE (+ thumbnail, captions, chapters, playlist) → shishir reviews in Studio and publishes
+→ animated graphics (emoji icons, counting numbers, growing charts) + free CC photos
+→ ffmpeg render, 1080x1920 with burned captions → YouTube upload as PRIVATE (+ captions, playlist) → shishir reviews in Studio and publishes
 ```
 
 - `RUNBOOK.md`: what each scheduled run does.
@@ -15,15 +15,10 @@ topic queue → Claude researches + writes script → validate → Kokoro TTS (l
 - `pipeline/`: code. `python -m pipeline.cli {doctor,next-slot,validate,render,upload,produce}`.
 
 ## One-time setup (shishir)
-Environment variables in the Claude cloud environment:
-- `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`: Google Cloud OAuth client (Desktop app type) with the
-  YouTube Data API v3 enabled; refresh token for the channel's Brand Account with scopes
-  `youtube.force-ssl` and `youtube.upload`. The OAuth consent screen must be **In production** (not Testing),
-  or the refresh token expires after 7 days.
-- `PEXELS_API_KEY` and/or `PIXABAY_API_KEY` (free).
-Network allowlist: `api.pexels.com`, `videos.pexels.com`, `images.pexels.com`, `pixabay.com`, `cdn.pixabay.com`.
-Without stock keys the pipeline still works, using generated text cards in place of footage.
+See `docs/SETUP.md`: a YouTube OAuth client and refresh token, stored as environment variables
+`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`. No stock-footage keys are needed.
+Network allowlist: `commons.wikimedia.org`, `api.openverse.org`, `upload.wikimedia.org`, `live.staticflickr.com`.
 
 ## Credits
-Voice: Kokoro-82M (Apache-2.0) via kokoro-onnx. Fonts: Anton, Archivo Black (SIL OFL).
+Voice: Kokoro-82M (Apache-2.0) via kokoro-onnx. Fonts: Anton, Archivo Black (SIL OFL). Emoji: Twemoji (CC-BY 4.0). Photos: per-video credits.
 Optional background music: drop royalty-free `.mp3` files in `assets/music/` (YouTube Audio Library is a good source).

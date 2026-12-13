@@ -5,14 +5,16 @@ channel:
 voice:
   name: am_michael     # Kokoro voice; alternatives: af_heart, bm_george, am_adam
   lang: en-us
-  speed: 1.0
+  speed: 1.1
 video:
-  width: 1920
-  height: 1080
+  format: short                # vertical YouTube Short (also fits Instagram/Facebook Reels)
+  width: 1080
+  height: 1920
   fps: 30
-  crf: 21
+  crf: 20
   preset: veryfast
-  target_words: [1300, 1900]   # ~8-12 min at ~155 words/min
+  target_words: [90, 150]      # ~35-58 seconds of narration
+  max_seconds: 59
 schedule:
   timezone: America/New_York
   publish_time: "12:00"
@@ -24,8 +26,9 @@ review:
   # private: upload stays private; shishir watches it in YouTube Studio and taps Publish/Schedule.
   # scheduled: upload private with publishAt = slot time; goes public automatically unless pulled.
   mode: private
-stock:
-  providers: [pexels, pixabay]  # used in order when the API key env var is set
+photos:
+  # Openverse / Wikimedia Commons, no key. Rate-limited from shared cloud IPs, so scenes fall back to animated graphics.
+  enabled: true
 pillars:
   money:
     playlist_title: "Money, Explained"

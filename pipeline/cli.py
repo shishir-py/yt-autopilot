@@ -36,11 +36,8 @@ def cmd_doctor(_):
         print(f"{'OK ' if good else 'MISSING'} {f}  (run scripts/setup.sh)")
     for k in ["YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"]:
         print(f"{'OK ' if os.environ.get(k) else 'MISSING'} env {k}")
-    from . import stock
-    prov = stock.available()
-    print(f"stock providers with keys: {prov or 'none (videos will use generated text cards only)'}")
     import requests
-    for host in ["https://api.pexels.com", "https://pixabay.com", "https://oauth2.googleapis.com", "https://www.googleapis.com"]:
+    for host in ["https://commons.wikimedia.org", "https://api.openverse.org", "https://oauth2.googleapis.com", "https://www.googleapis.com"]:
         try:
             requests.head(host, timeout=10)
             print(f"OK  network {host}")

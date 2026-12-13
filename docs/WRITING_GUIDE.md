@@ -1,37 +1,40 @@
-# Script writing guide (read before every script)
+# Script writing guide for Shorts (read before every script)
 
-Channel: English, faceless, educational. Pillars: `money`, `ai_tech`, `how_things_work`.
-Audience: curious adults in the US, UK, Canada and Australia. Tone: calm, clear, a little witty, never hype.
+Channel: English, faceless, educational **YouTube Shorts** (vertical, under 60 seconds; the same file works as an Instagram/Facebook Reel).
+Pillars: `money`, `ai_tech`, `how_things_work`. Audience: curious adults in the US, UK, Canada, Australia. Tone: punchy, clear, never hype.
 
 ## Why this matters
-YouTube's July 2026 Partner Program rules demonetize "inauthentic" content: repetitive, template-made AI videos.
-Every script must be something only this video could say.
+YouTube's July 2026 Partner Program rules demonetize "inauthentic", repetitive, template-made AI content.
+Every Short must teach one specific, surprising, true thing that only this video says.
 
 ## Must-haves
-1. **A specific angle**, stated as a question or puzzle in the first 15 seconds (the hook). No "In this video we will...".
-2. **Specific facts**: at least 6 concrete numbers, names or dates, each traceable to a source in `sources`.
-   Research with WebSearch/WebFetch; prefer primary sources (central banks, government statistics, company filings, peer-reviewed research, official docs).
-   If two good sources disagree, say so in the narration (as the example does with CMSPI vs Nilson).
-3. **Length**: 1,300 to 1,900 words of narration (8 to 12 minutes at ~155 wpm). 14 to 22 scenes, each 50 to 140 words.
-4. **Visual variety**: ~50-60% `stock`, 2-4 `chart` scenes (always for money), the rest `text` cards. Never 3 text cards in a row.
-   Stock `query` = 2-5 concrete, filmable words ("gas station price sign", not "economic pressure"). Always give `fallback_text`.
-5. **Chapters**: put `"chapter": "..."` on 4-6 scenes, the first on scene 0.
-6. **Money pillar**: say "This video is for education only and is not financial advice." in the closing scene. No personal advice ("you should buy X"), no promises of returns, no specific stock picks.
-7. **AI/tech pillar**: date-sensitive claims must say when ("as of December 2026"). No rumours as fact.
-8. **No** fake urgency, clickbait that the video doesn't pay off, emotional manipulation, real people's voices or likeness, or medical/legal advice.
-9. **Thumbnail text**: 2 to 4 punchy words that don't repeat the title. **Title**: under 70 characters ideally, curiosity plus clarity.
-10. Write for the ear: short sentences, numbers written the way they're spoken ("1.29 trillion dollars", "37 percent"). Avoid symbols in narration ($, %, &) because the voice reads them oddly.
+1. **Hook in the first sentence** (under 2 seconds): a puzzle, a surprising number, or a "you've been doing X wrong". No intros, no "In this video".
+2. **One idea only.** Setup → surprising fact → why → payoff. The last line should land the point (and ideally loop back to the hook).
+3. **Specific facts**: at least 2 concrete numbers, names or dates, each from a source you opened this session. Prefer primary sources.
+4. **Length**: 90 to 150 words of narration (35 to 58 seconds). 5 to 9 scenes of 8 to 30 words each. Render fails above 59 s.
+5. **Visual variety**: use at least 3 visual types, never the same type 3 times in a row. Put a `photo` or `icon` on scene 0.
+6. **Money**: no personal advice ("you should buy X"), no promised returns, no stock picks. A "not financial advice" footer is added automatically.
+7. **AI/tech**: date-sensitive claims say when ("as of December 2026"). No rumours as fact.
+8. **No** fake urgency, clickbait the video doesn't pay off, emotional manipulation, real people's voices or likeness, medical/legal advice.
+9. **Title**: under 60 characters, curiosity plus clarity (#Shorts is appended automatically). **Description**: 1-2 sentences; sources and credits are added automatically.
+10. Write for the ear: short sentences, numbers as spoken ("66 billion dollars", "2.9 percent"). Avoid symbols ($ % &) in narration; they're fine in visuals.
+
+## Visual types (`scenes[].visual`)
+- `{"type":"photo","query":"2-4 concrete words","fallback_text":"...","fallback_emoji":"💳"}`: Creative Commons photo, slow pan. Best effort; falls back to an animated icon/text card. Avoid queries likely to return brand logos or identifiable people.
+- `{"type":"icon","emoji":"🏦","text":"short line"}`: big bouncing emoji with a caption line.
+- `{"type":"number","value":66,"prefix":"$","suffix":"B","label":"collected by U.S. banks in 2025","emoji":"🏦"}`: counts up.
+- `{"type":"chart","title":"...","labels":[..],"values":[..],"fmt":"${}","highlight":"Fee","source":"CMSPI, 2025"}`: bars grow. 2-4 bars.
+- `{"type":"text","text":"Big statement","sub":"smaller line","emoji":"🎁"}`: pop-in text.
+- optional `on_screen`: label shown over a photo scene (keep under 5 words).
 
 ## Self-review before rendering (Claude does this, every time)
-- [ ] Every number in the narration appears in a source I actually opened this session.
-- [ ] The hook would make me keep watching. The ending pays off the hook.
-- [ ] Not a near-duplicate of anything in `data/published.json` (topic or angle).
+- [ ] Every number in the narration and visuals appears in a source I actually opened this session.
+- [ ] The hook would stop my thumb. The ending pays it off.
+- [ ] Not a near-duplicate of anything in `data/published.json`.
 - [ ] No policy risks from the list above.
 - [ ] `python -m pipeline.cli validate <script>` prints PASS.
-If any box fails, fix the script. If the topic can't be made specific and accurate, skip it and pick the next one in the queue.
+If any box fails, fix the script. If the topic can't be made specific and accurate, skip it.
 
 ## Script JSON
-See `examples/sample_script.json`. Fields:
-`id` (YYYY-MM-DD-pillar-slug), `pillar`, `publish_at` (from `next-slot`), `title`, `thumbnail_text`, `description` (2-3 sentences; sources, chapters and disclaimer are added automatically), `tags`, `sources` (3+, "Publisher, title: URL"), `contains_synthetic_media` (true only for realistic AI-made scenes), `scenes[]`:
-- `narration` (required), `visual`: `{"type":"stock","query":..,"fallback_text":..}` | `{"type":"chart","kind":"bar|line","title":..,"labels":[..],"values":[..],"fmt":"{}%","highlight":label,"source":..}` | `{"type":"text","text":..,"sub":..}`
-- optional `on_screen` (short label over stock footage), optional `chapter`.
+See `examples/sample_script.json`. Top-level fields: `id` (YYYY-MM-DD-pillar-slug), `pillar`, `publish_at` (from `next-slot`),
+`title`, `description`, `tags`, `sources` (2+, "Publisher, title: URL"), `contains_synthetic_media` (true only for realistic AI-made scenes), `scenes`.

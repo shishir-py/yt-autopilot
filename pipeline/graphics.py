@@ -37,7 +37,7 @@ def _fit(draw, text, font_path, max_w, max_h, start=150):
     return ImageFont.truetype(font_path, 24), text
 
 
-def text_card(text, path, seed, w=2208, h=1242, sub=None):
+def text_card(text, path, seed, w, h, sub=None):
     """Big statement card on a gradient (rendered 15% oversize so the renderer can pan)."""
     top, bottom, accent = palette(seed)
     img = _gradient(w, h, top, bottom)
@@ -46,20 +46,22 @@ def text_card(text, path, seed, w=2208, h=1242, sub=None):
     for _ in range(14):  # soft background shapes, different per video
         r = rnd.randint(80, 380); x = rnd.randint(0, w); y = rnd.randint(0, h)
         d.ellipse([x - r, y - r, x + r, y + r], outline=tuple(min(255, c + 25) for c in bottom), width=3)
-    f, body = _fit(d, text, FONT_DISPLAY, w * 0.7, h * 0.5)
+    vertical = h > w
+    f, body = _fit(d, text, FONT_DISPLAY, w * (0.78 if vertical else 0.7), h * (0.32 if vertical else 0.5), start=190 if vertical else 150)
     bb = d.multiline_textbbox((0, 0), body, font=f, spacing=f.size // 4, align="center")
-    x = (w - (bb[2] - bb[0])) / 2; y = (h - (bb[3] - bb[1])) / 2 - (40 if sub else 0)
+    cy = h * 0.40 if vertical else h / 2
+    x = (w - (bb[2] - bb[0])) / 2; y = cy - (bb[3] - bb[1]) / 2 - (40 if sub else 0)
     d.multiline_text((x, y), body, font=f, fill=(255, 255, 255), spacing=f.size // 4, align="center")
     d.rectangle([w / 2 - 120, y - 50, w / 2 + 120, y - 38], fill=accent)
     if sub:
-        sf = ImageFont.truetype(FONT_BOLD, 44)
+        sf = ImageFont.truetype(FONT_BOLD, 56 if vertical else 44)
         sw = d.textlength(sub, font=sf)
         d.text(((w - sw) / 2, y + (bb[3] - bb[1]) + 50), sub, font=sf, fill=accent)
     img.save(path)
     return path
 
 
-def chart(spec, path, seed, w=2208, h=1242):
+def chart(spec, path, seed, w, h):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -79,27 +81,50 @@ def chart(spec, path, seed, w=2208, h=1242):
     else:
         bars = ax.bar(labels, values, color=[acc if (l == spec["highlight"] if spec.get("highlight") else i == len(values) - 1) else (0.55, 0.62, 0.75) for i, l in enumerate(labels)], width=0.6)
         for b, v in zip(bars, values):
-            ax.text(b.get_x() + b.get_width() / 2, b.get_height(), spec.get("fmt", "{}").format(v), ha="center", va="bottom", color="white", fontsize=30)
+            ax.text(b.get_x() + b.get_width() / 2, b.get_height(), spec.get("fmt", "{}").format(v), ha="center", va="bottom", color="white", fontsize=46 if h > w else 30)
     ax.set_title(spec.get("title", ""), color="white", fontsize=44, pad=40)
     for s in ax.spines.values():
         s.set_visible(False)
     ax.tick_params(colors="white", labelsize=24); ax.set_yticks([])
-    plt.subplots_adjust(left=0.12, right=0.88, top=0.78, bottom=0.27)
+    vertical = h > w
+    if vertical:
+        import textwrap as _tw
+        ax.set_title("\n".join(_tw.wrap(spec.get("title", ""), 22)), color="white", fontsize=58, pad=50)
+        ax.tick_params(labelsize=34)
+        ax.set_xticks(range(len(labels)), ["\n".join(_tw.wrap(str(l), 12)) for l in labels])
+    plt.subplots_adjust(left=0.1, right=0.9, top=0.72 if vertical else 0.78, bottom=0.42 if vertical else 0.27)
     if spec.get("source"):
-        fig.text(0.88, 0.2, "Source: " + spec["source"], color=(0.7, 0.7, 0.75), ha="right", fontsize=18)
+        fig.text(0.9 if vertical else 0.88, 0.36 if vertical else 0.2, "Source: " + spec["source"], color=(0.7, 0.7, 0.75), ha="right", fontsize=18)
     fig.savefig(path, facecolor=fig.get_facecolor()); plt.close(fig)
     return path
 
 
-def label_overlay(text, path, w=1920, h=1080, accent=(255, 196, 0)):
-    """Transparent PNG with a top-left label box, laid over stock footage."""
+def label_overlay(text, path, w, h, accent=(255, 196, 0)):
+    """Transparent PNG with a label box near the top, laid over stock footage."""
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    f = ImageFont.truetype(FONT_DISPLAY, 72)
+    vertical = h > w
+    f = ImageFont.truetype(FONT_DISPLAY, 92 if vertical else 72)
+    lines = textwrap.wrap(text, 18 if vertical else 40)
+    lh = int(f.size * 1.15)
+    tw = max(d.textlength(l, font=f) for l in lines)
+    x0 = (w - tw) / 2 - 40 if vertical else 60
+    y0 = 260 if vertical else 60
+    d.rounded_rectangle([x0, y0, x0 + tw + 80, y0 + lh * len(lines) + 40], radius=24, fill=(0, 0, 0, 175))
+    d.rectangle([x0, y0 + lh * len(lines) + 30, x0 + tw + 80, y0 + lh * len(lines) + 40], fill=accent + (255,))
+    for i, l in enumerate(lines):
+        lw = d.textlength(l, font=f)
+        d.text((x0 + 40 + (tw - lw) / 2, y0 + 18 + i * lh), l, font=f, fill=(255, 255, 255, 255))
+    img.save(path)
+    return path
+
+
+def footer_overlay(text, path, w, h):
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    f = ImageFont.truetype(FONT_BOLD, 30)
     tw = d.textlength(text, font=f)
-    d.rectangle([60, 60, 60 + tw + 60, 60 + 110], fill=(0, 0, 0, 170))
-    d.rectangle([60, 60, 72, 170], fill=accent + (255,))
-    d.text((100, 72), text, font=f, fill=(255, 255, 255, 255))
+    d.text(((w - tw) / 2, h * 0.78), text, font=f, fill=(255, 255, 255, 200), stroke_width=2, stroke_fill=(0, 0, 0, 200))
     img.save(path)
     return path
 

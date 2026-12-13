@@ -1,10 +1,10 @@
 # Production run (followed by the scheduled Claude task)
 
-Each run makes ONE video for the next open publish slot. Runs are scheduled the day before each slot
+Each run makes ONE vertical Short (under 60 s) for the next open publish slot. Runs are scheduled the day before each slot
 (Mon for Tue, Wed for Thu, Fri for Sat), so shishir has about a day to watch it.
 
 1. **Setup**: `bash scripts/setup.sh` then `python -m pipeline.cli doctor`.
-   Missing YouTube secrets is not fatal: render anyway and report "rendered only".
+   Missing YouTube secrets is not fatal: render anyway, copy `out/<id>/video.mp4` to `/mnt/project-files/videos/` if that folder exists, and report "rendered only".
 2. **Slot**: `python -m pipeline.cli next-slot` gives `{pillar, publish_at}`.
    If `data/published.json` already has a video for that slot, stop and report "nothing to do".
 3. **Ready-made script?** If `scripts_in/` already holds a script whose `publish_at` equals this slot and that is not in
@@ -16,9 +16,10 @@ Each run makes ONE video for the next open publish slot. Runs are scheduled the 
    source you cite), and write `scripts_in/<id>.json`.
 6. **Review**: do the self-review checklist in the guide, then `python -m pipeline.cli validate scripts_in/<id>.json`.
    Fix until PASS. If you can't make it accurate, move to the next topic.
-7. **Produce**: `python -m pipeline.cli produce scripts_in/<id>.json` (renders ~5 min, then uploads as PRIVATE).
-8. **Spot-check**: extract 3 frames (`ffmpeg -ss T -i out/<id>/video.mp4 -frames:v 1 f.jpg`) and look at them plus
-   `thumbnail.jpg`. Re-render if captions overlap, text is cut off or a frame is black.
+7. **Produce**: `python -m pipeline.cli produce scripts_in/<id>.json` (renders in about a minute, then uploads as PRIVATE).
+8. **Spot-check**: extract one frame per scene (`ffmpeg -ss T -i out/<id>/video.mp4 -frames:v 1 f.jpg`) and look at them.
+   Re-render if captions overlap visuals, text is cut off, a frame is black, or a photo is off-topic or shows a brand logo or a
+   recognisable person (change that scene's query or switch it to an icon). Photos are credited automatically from `out/<id>/credits.json`.
 9. **Record**: mark the topic `used: <id>` in `topics/queue.yaml`. `produce` already appended `data/published.json`,
    `data/used_media.json` and `data/scripts/<id>.json`. Commit with message `video: <id>` and push to `main`.
 10. **Report** (final message, short): title, slot in US Eastern and Nepal time, YouTube Studio link, any notes
