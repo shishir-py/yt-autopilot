@@ -2,24 +2,56 @@
 # then marks it `used: <video id>`. Add ideas anywhere; order = priority.
 money:
   - title: How credit card companies make money when you pay in full
-    used: 2026-12-14-money-credit-cards-pay-in-full
+    used: 2026-12-13-money-credit-cards-pay-in-full
   - title: "Why your salary feels smaller every year: inflation explained with real 2026 prices"
   - title: "Index funds vs savings accounts: what $100 a month becomes in 20 years"
   - title: The hidden economics of a $5 coffee
   - title: How buy now, pay later companies actually make money
   - title: Why rent keeps rising faster than wages
   - title: How a 401(k) match works and why it's the best return you'll ever get
+  - title: "Why gift cards are a quiet goldmine for retailers (unspent balances)"
+  - title: "How the 'minimum payment' on a credit card is calculated, and how long it takes to clear"
+  - title: "Why stores end prices in .99"
+  - title: "How credit scores are actually calculated: the five FICO factors"
+  - title: "Why airline miles lose value over time"
+  - title: "How overdraft fees became a multi-billion dollar business, and what changed"
+  - title: "Why insurance companies invest your premiums before paying claims"
+  - title: "How 'free' stock trading apps make money (payment for order flow)"
+  - title: "Why compound interest beats a pay raise over 30 years, with real numbers"
+  - title: "How a mortgage's first payments are mostly interest (amortization)"
 ai_tech:
   - title: How AI agents are changing entry-level jobs, and the skills that still pay
+    used: 2026-12-13-ai-tech-ai-not-hiring-young-workers
   - title: What actually happens when you type a question into a chatbot
   - title: Why AI needs so much electricity, in real numbers
   - title: How your phone's face unlock works
   - title: What a data center really is, and why towns are fighting over them
   - title: How spam filters learned to read your email
+  - title: "Why chatbots sometimes make things up (hallucinations), explained simply"
+  - title: "How a QR code still works when part of it is torn"
+  - title: "Why your phone battery wears out, and what the percentage really measures"
+  - title: "How noise-cancelling headphones create silence with sound"
+  - title: "How a deepfake detector looks for clues"
+  - title: "Why Wi-Fi gets slow when everyone's home"
+  - title: "How passkeys replace passwords"
+  - title: "Why AI image generators struggled with hands and text"
+  - title: "How your phone knows which way is up"
+  - title: "What actually happens to a deleted file"
 how_things_work:
   - title: How a container ship crosses the Pacific without getting lost
+    used: 2026-12-13-how-things-work-ships-curve-toward-alaska
   - title: How your package actually gets from the warehouse to your door
   - title: How airlines decide what your ticket costs
   - title: How the power grid keeps your lights on every second
   - title: How a city gets clean water to your tap
   - title: How GPS knows exactly where you are
+  - title: "How an airplane's black box survives a crash"
+  - title: "Why ships don't sink even though they're made of steel"
+  - title: "How a microwave heats food from the inside... or doesn't"
+  - title: "How a traffic light knows a car is waiting"
+  - title: "How elevators know which floor to stop at first"
+  - title: "Why ice floats and why it matters for life on Earth"
+  - title: "How a lock and key actually work (pin tumbler)"
+  - title: "How a dam makes electricity"
+  - title: "How barcodes at the supermarket work"
+  - title: "How a refrigerator moves heat out of the box"

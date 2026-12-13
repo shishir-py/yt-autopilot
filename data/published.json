@@ -1,1 +1,28 @@
-{"videos": []}
+{
+  "videos": [
+    {
+      "id": "2026-12-13-ai-tech-ai-not-hiring-young-workers",
+      "title": "AI isn't firing young workers. It's not hiring them.",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2026-12-13T10:22:13+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-13-money-credit-cards-pay-in-full",
+      "title": "You pay your card in full. The bank still gets paid.",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2026-12-13T10:25:08+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-13-how-things-work-ships-curve-toward-alaska",
+      "title": "Why Pacific cargo ships curve toward Alaska",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2026-12-13T10:25:50+00:00",
+      "status": "delivered_for_manual_posting"
+    }
+  ]
+}

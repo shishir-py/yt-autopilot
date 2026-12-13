@@ -1,5 +1,5 @@
 {
-  "id": "2026-12-14-money-credit-cards-pay-in-full",
+  "id": "2026-12-13-money-credit-cards-pay-in-full",
   "pillar": "money",
   "title": "You pay your card in full. The bank still gets paid.",
   "description": "You never pay interest, so how does your credit card company make money from you? The answer is hidden in every swipe.",
@@ -21,12 +21,10 @@
     {
       "narration": "You pay your credit card in full every month. Zero interest. So why does the bank love you?",
       "visual": {
-        "type": "photo",
-        "query": "credit card",
-        "fallback_text": "Zero interest. Bank still wins.",
-        "fallback_emoji": "💳"
-      },
-      "on_screen": "Zero interest. Still profitable."
+        "type": "icon",
+        "emoji": "💳",
+        "text": "Zero interest. Bank still wins."
+      }
     },
     {
       "narration": "Buy a 100 dollar jacket, and the store doesn't get 100 dollars. It gets about 97.",
@@ -65,7 +63,7 @@
       }
     },
     {
-      "narration": "U.S. banks collected nearly 66 billion dollars in these fees last year, whether you pay in full or not.",
+      "narration": "U.S. banks collected nearly 66 billion dollars in card swipe fees last year, whether you pay in full or not.",
       "visual": {
         "type": "number",
         "value": 66,

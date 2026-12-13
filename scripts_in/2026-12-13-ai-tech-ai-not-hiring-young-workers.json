@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-13-ai-tech-ai-not-hiring-young-workers",
+  "pillar": "ai_tech",
+  "title": "AI isn't firing young workers. It's not hiring them.",
+  "description": "Stanford economists tracked millions of U.S. paychecks to see what AI is really doing to entry-level jobs. The answer isn't layoffs.",
+  "tags": ["AI and jobs", "entry level jobs", "AI automation", "future of work", "Stanford study", "careers", "shorts"],
+  "contains_synthetic_media": false,
+  "sources": [
+    "Stanford Digital Economy Lab, Canaries in the Coal Mine? (August 2026 update): https://digitaleconomy.stanford.edu/news/canariesaug26/",
+    "Stanford Digital Economy Lab, Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence: https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine/",
+    "Stanford SIEPR working paper, Brynjolfsson, Chandar and Chen (August 2025): https://siepr.stanford.edu/publications/working-paper/canaries-coal-mine-six-facts-about-recent-employment-effects-artificial"
+  ],
+  "scenes": [
+    {
+      "narration": "AI isn't mostly firing young workers. It's quietly not hiring them.",
+      "visual": {"type": "photo", "query": "empty office desk", "fallback_text": "Not fired. Not hired.", "fallback_emoji": "💼"},
+      "on_screen": "Not fired. Not hired."
+    },
+    {
+      "narration": "Stanford economists tracked payroll data covering millions of American workers, starting from the launch of ChatGPT.",
+      "visual": {"type": "icon", "emoji": "🎓", "text": "Stanford study: millions of U.S. paychecks"}
+    },
+    {
+      "narration": "As of their August 2026 update, 22 to 25 year olds in the most AI-exposed jobs had 19 percent less employment than if they'd kept pace with less-exposed peers.",
+      "visual": {"type": "number", "value": 19, "suffix": "%", "label": "employment gap, ages 22-25, AI-exposed jobs", "emoji": "📉"}
+    },
+    {
+      "narration": "And the gap is growing. With data through July 2025, it was 15 percent.",
+      "visual": {"type": "chart", "title": "Gap for young workers in AI-exposed jobs", "labels": ["Data to Jul 2025", "Data to Jun 2026"], "values": [15, 19], "fmt": "{}%", "highlight": "Data to Jun 2026", "source": "Stanford Digital Economy Lab, 2026"}
+    },
+    {
+      "narration": "Here's the twist. It's not mass layoffs. Companies are simply hiring fewer young people.",
+      "visual": {"type": "text", "text": "Fewer hires, not more layoffs", "sub": "the door just opens less", "emoji": "🚪"}
+    },
+    {
+      "narration": "Experienced workers in the same jobs show no comparable gap. The researchers call it a pattern, not proof that AI caused it.",
+      "visual": {"type": "icon", "emoji": "👩‍💼", "text": "Experienced workers: no comparable gap"}
+    },
+    {
+      "narration": "And in jobs where AI helps people rather than replacing their tasks, employment is flat or rising. The safest job isn't one without AI. It's one where AI is your tool.",
+      "visual": {"type": "text", "text": "AI as a tool, not a replacement", "sub": "those jobs are holding up", "emoji": "🛠️"}
+    }
+  ]
+}

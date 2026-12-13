@@ -10,7 +10,7 @@ video with a ready-to-paste title, description and tags. shishir posts them by h
       set its id's date prefix to today, re-check its facts briefly, and use it.
    b. **Topic**: otherwise take the first entry in `topics/queue.yaml` for that pillar with no `used:`. Check it isn't too close
       to anything in `data/published.json`. If that pillar has fewer than 10 unused topics, research and append 10 new specific ideas.
-   c. **Research and write** `scripts_in/<id>.json` following `docs/WRITING_GUIDE.md`. id = `<date>-<pillar>-<slug>`.
+   c. **Research and write** `scripts_in/<id>.json` following `docs/WRITING_GUIDE.md`. id = `<date>-<pillar>-<slug>` with underscores in the pillar written as dashes (e.g. `ai-tech`).
       Open every source you cite.
    d. **Review**: the guide's self-review checklist, then `python -m pipeline.cli validate scripts_in/<id>.json` until PASS.
       If you can't make it accurate, move to the next topic.

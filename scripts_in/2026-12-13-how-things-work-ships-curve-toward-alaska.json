@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-13-how-things-work-ships-curve-toward-alaska",
+  "pillar": "how_things_work",
+  "title": "Why Pacific cargo ships curve toward Alaska",
+  "description": "On a flat map, ships crossing the Pacific seem to take a huge detour north. On a globe, it's the shortcut. Here's how crews stay on it.",
+  "tags": [
+    "container ships",
+    "great circle route",
+    "navigation",
+    "shipping",
+    "how things work",
+    "geography",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "National Academies, Risk of Vessel Accidents and Spills in the Aleutian Islands (2009), chapter on vessel traffic: https://www.nap.edu/read/12443/chapter/5",
+    "Australian Maritime Safety Authority, Electronic chart display and information system (SOLAS V/19): https://www.amsa.gov.au/safety-navigation/navigation-systems/electronic-chart-display-and-information-system",
+    "U.S. Code of Federal Regulations, 33 CFR 164.46 Automatic Identification System: https://www.law.cornell.edu/cfr/text/33/164.46"
+  ],
+  "scenes": [
+    {
+      "narration": "A cargo ship sailing from Shanghai to Seattle doesn't go straight across the Pacific. It swings way up north, toward Alaska.",
+      "visual": {
+        "type": "photo",
+        "query": "container ship ocean",
+        "fallback_text": "Why curve north?",
+        "fallback_emoji": "🚢"
+      },
+      "on_screen": "Why curve north?"
+    },
+    {
+      "narration": "On a flat map, that looks like a detour. On a globe, it's the shortcut.",
+      "visual": {
+        "type": "text",
+        "text": "Flat map: detour",
+        "sub": "Globe: shortcut",
+        "emoji": "🗺️"
+      }
+    },
+    {
+      "narration": "Earth is round, so the shortest path between two ports is a great circle, an arc that bends toward the pole.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🌍",
+        "text": "Shortest path = great circle"
+      }
+    },
+    {
+      "narration": "That arc runs past Alaska's Aleutian Islands. A National Academies report counted more than 4,500 ships a year through one gap there, Unimak Pass.",
+      "visual": {
+        "type": "number",
+        "value": 4500,
+        "suffix": "+",
+        "label": "ships a year through Unimak Pass, Alaska",
+        "emoji": "🚢"
+      },
+      "on_screen": "4,500+ ships a year"
+    },
+    {
+      "narration": "Crews don't eyeball the curve. Satellite positions feed an electronic chart system called ECDIS, required on new cargo ships over 3,000 gross tons.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🛰️",
+        "text": "GPS + electronic charts (ECDIS)"
+      }
+    },
+    {
+      "narration": "And every ship of 300 gross tons or more on an international voyage broadcasts its position by radio, called AIS, so other ships can see it.",
+      "visual": {
+        "type": "chart",
+        "title": "Must carry it if at least... (gross tons)",
+        "labels": [
+          "AIS",
+          "ECDIS (new cargo)"
+        ],
+        "values": [
+          300,
+          3000
+        ],
+        "fmt": "{}",
+        "highlight": "AIS",
+        "source": "SOLAS V/19"
+      }
+    },
+    {
+      "narration": "So that curve on your map isn't a detour. It's the straightest line the planet allows.",
+      "visual": {
+        "type": "text",
+        "text": "Straight on a globe",
+        "sub": "curved on a flat map",
+        "emoji": "🌐"
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-13-money-credit-cards-pay-in-full",
+  "pillar": "money",
+  "title": "You pay your card in full. The bank still gets paid.",
+  "description": "You never pay interest, so how does your credit card company make money from you? The answer is hidden in every swipe.",
+  "tags": [
+    "credit cards",
+    "interchange fees",
+    "swipe fees",
+    "credit card rewards",
+    "personal finance",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "CMSPI estimate of 2025 US swipe fees, reported by Mass Market Retailers: https://massmarketretailers.com/card-swipe-fees-rose-to-251-billion-in-2025-cmspi-estimates/",
+    "Federal Reserve Bank of St. Louis, card fees collected by banks in 2025: https://www.stlouisfed.org/on-the-economy/2026/apr/banking-analytics-credit-debit-card-fees-collected-banks-rose-2025",
+    "NBER Digest, Who Ultimately Pays Credit Card Interchange Fees?: https://www.nber.org/digest/202607/redistributive-impact-credit-card-interchange-fees"
+  ],
+  "scenes": [
+    {
+      "narration": "You pay your credit card in full every month. Zero interest. So why does the bank love you?",
+      "visual": {
+        "type": "icon",
+        "emoji": "💳",
+        "text": "Zero interest. Bank still wins."
+      }
+    },
+    {
+      "narration": "Buy a 100 dollar jacket, and the store doesn't get 100 dollars. It gets about 97.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🧥",
+        "text": "$100 jacket → store gets ~$97"
+      }
+    },
+    {
+      "narration": "That missing slice is the swipe fee. Most of it goes to the bank that issued your card.",
+      "visual": {
+        "type": "photo",
+        "query": "card payment terminal",
+        "fallback_text": "The swipe fee",
+        "fallback_emoji": "💸"
+      },
+      "on_screen": "The swipe fee"
+    },
+    {
+      "narration": "For Visa and Mastercard credit cards, it averaged about 2.9 percent in 2025, according to the payments firm CMSPI.",
+      "visual": {
+        "type": "chart",
+        "title": "Swipe fee on a $100 credit card sale",
+        "labels": [
+          "Store keeps",
+          "Fee"
+        ],
+        "values": [
+          97.1,
+          2.9
+        ],
+        "fmt": "${}",
+        "highlight": "Fee",
+        "source": "CMSPI, 2025"
+      }
+    },
+    {
+      "narration": "U.S. banks collected nearly 66 billion dollars in card swipe fees last year, whether you pay in full or not.",
+      "visual": {
+        "type": "number",
+        "value": 66,
+        "prefix": "$",
+        "suffix": "B",
+        "label": "collected by U.S. banks in 2025",
+        "emoji": "🏦"
+      },
+      "on_screen": "$66 billion in 2025"
+    },
+    {
+      "narration": "Your cash back? It's a rebate on that same fee. And because stores charge everyone the same price, cash payers help fund your rewards.",
+      "visual": {
+        "type": "text",
+        "text": "Your rewards = their fee",
+        "sub": "cash payers chip in too",
+        "emoji": "🎁"
+      }
+    },
+    {
+      "narration": "Pay in full, and you're not beating the bank. You're just getting part of your cut back.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🤝",
+        "text": "You get part of the cut back"
+      }
+    }
+  ]
+}
