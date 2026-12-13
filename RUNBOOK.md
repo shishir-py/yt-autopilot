@@ -24,5 +24,7 @@ video with a ready-to-paste title, description and tags. shishir posts them by h
    Commit everything with message `shorts: <date>` and push to `main`.
 5. **Report** in your thread with one message that attaches all 3 `.mp4` files and all 3 `.txt` files from
    `/mnt/project-files/shorts/<date>/`, and lists the 3 titles. Keep it short.
+   Attach them as files on the reply itself (post_message `attached_outputs`, kind "file", one entry per file), and also
+   list each file's full path in the text so shishir can find them in the project's Files even if an attachment doesn't show.
 
 Never upload or post anything, delete videos, change channel settings, or spend money.
