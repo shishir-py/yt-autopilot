@@ -15,14 +15,16 @@ video with a ready-to-paste title, description and tags. shishir posts them by h
    d. **Review**: the guide's self-review checklist, then `python -m pipeline.cli validate scripts_in/<id>.json` until PASS.
       If you can't make it accurate, move to the next topic.
    e. **Produce**: `python -m pipeline.cli produce scripts_in/<id>.json`. This renders (about a minute) and writes
-      `/mnt/project-files/shorts/<date>/<id>.mp4` and `<id>.txt` (title, description, hashtags, tags).
-   f. **Spot-check**: extract one frame per scene (`ffmpeg -ss T -i out/<id>/video.mp4 -frames:v 1 f.jpg`) and look at them.
+      `/mnt/project-files/shorts/<date>/<id>.mp4`, `<id>.txt` (title, description, hashtags, tags),
+      `<id>-thumbnail.jpg` (1280x720) and `<id>-cover.jpg` (1080x1920).
+   f. **Spot-check**: look at `out/<id>/thumbnail.jpg` and extract one frame per scene (`ffmpeg -ss T -i out/<id>/video.mp4 -frames:v 1 f.jpg`) and look at them.
       Re-render if captions overlap visuals, text is cut off, a frame is black, or a photo is off-topic or shows a brand logo or a
       recognisable person (change that scene's query or switch it to an icon).
    g. Mark the topic `used: <id>` in `topics/queue.yaml`.
 4. **Record**: `produce` already updated `data/published.json`, `data/used_media.json` and `data/scripts/`.
    Commit everything with message `shorts: <date>` and push to `main`.
-5. **Report** in your thread with one message that attaches all 3 `.mp4` files and all 3 `.txt` files from
+5. **Report** in your thread with one message that attaches all 3 `.mp4` files, all 3 `.txt` files and all 3
+   `-thumbnail.jpg` files (1280x720; the `-cover.jpg` 1080x1920 versions too) from
    `/mnt/project-files/shorts/<date>/`, and lists the 3 titles. Keep it short.
    Attach them as files on the reply itself (post_message `attached_outputs`, kind "file", one entry per file), and also
    list each file's full path in the text so shishir can find them in the project's Files even if an attachment doesn't show.

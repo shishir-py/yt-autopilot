@@ -83,7 +83,8 @@ def package(out, dest_root):
     desc = build_description(script, cfg, None, load_json(out / "credits.json"))
     tags = script["tags"] + cfg["channel"]["default_tags"]
     hashtags = " ".join("#" + "".join(w.capitalize() for w in t.split()) for t in tags[:3])
-    text = (f"TITLE\n{title}\n\nDESCRIPTION\n{desc}\n\n{hashtags} #Shorts\n\n"
+    text = (f"THUMBNAIL: {script['id']}-thumbnail.jpg (1280x720, YouTube custom thumbnail); "
+            f"{script['id']}-cover.jpg (1080x1920, Shorts/Reels cover)\n\nTITLE\n{title}\n\nDESCRIPTION\n{desc}\n\n{hashtags} #Shorts\n\n"
             f"TAGS (paste into YouTube's Tags box)\n{', '.join(tags)}\n")
     (out / "post.txt").write_text(text)
     date = script["id"][:10]
@@ -91,6 +92,9 @@ def package(out, dest_root):
     dest.mkdir(parents=True, exist_ok=True)
     shutil.copy(out / "video.mp4", dest / f"{script['id']}.mp4")
     (dest / f"{script['id']}.txt").write_text(text)
+    for name in ("thumbnail", "cover"):
+        if (out / f"{name}.jpg").exists():
+            shutil.copy(out / f"{name}.jpg", dest / f"{script['id']}-{name}.jpg")
     pub = load_json(DATA / "published.json", {"videos": []})
     pub["videos"] = [v for v in pub["videos"] if v["id"] != script["id"]]
     pub["videos"].append({"id": script["id"], "title": script["title"], "pillar": script["pillar"], "slot": script.get("publish_at"),
@@ -99,6 +103,19 @@ def package(out, dest_root):
     hist = DATA / "scripts"; hist.mkdir(exist_ok=True)
     (hist / f"{script['id']}.json").write_text((out / "script.json").read_text())
     print(json.dumps({"video": str(dest / f"{script['id']}.mp4"), "post_text": str(dest / f"{script['id']}.txt")}, indent=2))
+
+
+def cmd_thumbs(a):
+    """Re-make thumbnails for an already-delivered script (no photo search) and copy them to the delivery folder."""
+    import shutil
+    from .graphics import make_thumbnails
+    script = load_json(a.script)
+    out = ROOT / "out" / script["id"]; out.mkdir(parents=True, exist_ok=True)
+    make_thumbnails(script, out)
+    dest = Path(a.dest) / script["id"][:10]; dest.mkdir(parents=True, exist_ok=True)
+    for name in ("thumbnail", "cover"):
+        shutil.copy(out / f"{name}.jpg", dest / f"{script['id']}-{name}.jpg")
+        print(dest / f"{script['id']}-{name}.jpg")
 
 
 def cmd_produce(a):
@@ -123,6 +140,7 @@ def main():
             s.add_argument("--dest", default="/mnt/project-files/shorts", help="delivery folder for manual posting")
             s.add_argument("--upload", action="store_true", help="also upload as private via the YouTube API")
     s = sp.add_parser("upload"); s.add_argument("out"); s.set_defaults(fn=cmd_upload)
+    s = sp.add_parser("thumbs"); s.add_argument("script"); s.add_argument("--dest", default="/mnt/project-files/shorts"); s.set_defaults(fn=cmd_thumbs)
     a = p.parse_args()
     sys.exit(a.fn(a) or 0)
 

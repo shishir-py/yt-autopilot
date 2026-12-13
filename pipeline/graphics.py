@@ -129,25 +129,55 @@ def footer_overlay(text, path, w, h):
     return path
 
 
-def thumbnail(text, path, bg_image=None, seed="x"):
-    W, H = 1280, 720
+def _cover(img, W, H):
+    r = max(W / img.width, H / img.height)
+    img = img.resize((int(img.width * r) + 1, int(img.height * r) + 1))
+    return img.crop(((img.width - W) // 2, (img.height - H) // 2, (img.width - W) // 2 + W, (img.height - H) // 2 + H))
+
+
+def thumbnail(text, path, bg_image=None, seed="x", emoji=None, size=(1280, 720)):
+    """Bold thumbnail: photo (darkened) or gradient background, big 2-4 word text, optional emoji.
+    size=(1280, 720) for YouTube's custom thumbnail, (1080, 1920) for a Shorts/Reels cover."""
+    W, H = size
+    vertical = H > W
     top, bottom, accent = palette(seed)
     if bg_image:
-        bg = Image.open(bg_image).convert("RGB")
-        r = max(W / bg.width, H / bg.height)
-        bg = bg.resize((int(bg.width * r) + 1, int(bg.height * r) + 1))
-        bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W, (bg.height - H) // 2 + H))
-        bg = Image.blend(bg, Image.new("RGB", (W, H), (0, 0, 0)), 0.45).filter(ImageFilter.GaussianBlur(1))
+        bg = _cover(Image.open(bg_image).convert("RGB"), W, H)
+        bg = Image.blend(bg, Image.new("RGB", (W, H), (0, 0, 0)), 0.5).filter(ImageFilter.GaussianBlur(2))
     else:
         bg = _gradient(W, H, top, bottom)
+        d0 = ImageDraw.Draw(bg)
+        rnd = random.Random(seed)
+        for _ in range(10):
+            r = rnd.randint(60, 300); x = rnd.randint(0, W); y = rnd.randint(0, H)
+            d0.ellipse([x - r, y - r, x + r, y + r], outline=tuple(min(255, c + 30) for c in bottom), width=4)
+    bg = bg.convert("RGBA")
+    if emoji:
+        from .anim import emoji_image
+        es = int(W * 0.55) if vertical else int(H * 0.72)
+        em = emoji_image(emoji, es).rotate(-8, expand=True, resample=Image.BICUBIC)
+        pos = ((W - em.width) // 2, int(H * 0.12)) if vertical else (W - em.width - 30, (H - em.height) // 2)
+        bg.alpha_composite(em, pos)
     d = ImageDraw.Draw(bg)
-    f, body = _fit(d, text.upper(), FONT_DISPLAY, W * 0.62, H * 0.75, start=170)
+    max_w = W * 0.86 if vertical else (W * 0.58 if emoji else W * 0.86)
+    f, body = _fit(d, text.upper(), FONT_DISPLAY, max_w, H * (0.36 if vertical else 0.8), start=260 if vertical else 190)
     lines = body.split("\n")
-    lh = int(f.size * 1.08)
-    y = (H - lh * len(lines)) / 2
+    lh = int(f.size * 1.06)
+    y = (H * 0.62 - lh * len(lines) / 2) if vertical else (H - lh * len(lines)) / 2
     for i, line in enumerate(lines):
         fill = accent if i == len(lines) - 1 and len(lines) > 1 else (255, 255, 255)
-        d.text((60, y + i * lh), line, font=f, fill=fill, stroke_width=6, stroke_fill=(0, 0, 0))
-    d.rectangle([0, H - 16, W, H], fill=accent)
-    bg.save(path, quality=92)
+        lw = d.textlength(line, font=f)
+        x = (W - lw) / 2 if vertical else 50
+        d.text((x, y + i * lh), line, font=f, fill=fill, stroke_width=max(6, f.size // 18), stroke_fill=(0, 0, 0))
+    d.rectangle([0, H - 18, W, H], fill=accent)
+    bg.convert("RGB").save(path, quality=92)
     return path
+
+
+def make_thumbnails(script, out_dir, photo=None):
+    """thumbnail.jpg (1280x720) and cover.jpg (1080x1920) for a script."""
+    text = script.get("thumbnail_text") or " ".join(script["title"].split()[:4])
+    emoji = script.get("thumbnail_emoji") or next((s["visual"].get("emoji") or s["visual"].get("fallback_emoji")
+                                                   for s in script["scenes"] if s["visual"].get("emoji") or s["visual"].get("fallback_emoji")), None)
+    thumbnail(text, out_dir / "thumbnail.jpg", photo, script["id"], emoji, (1280, 720))
+    thumbnail(text, out_dir / "cover.jpg", photo, script["id"], emoji, (1080, 1920))

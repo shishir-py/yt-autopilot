@@ -16,7 +16,7 @@ Every Short must teach one specific, surprising, true thing that only this video
 6. **Money**: no personal advice ("you should buy X"), no promised returns, no stock picks. A "not financial advice" footer is added automatically.
 7. **AI/tech**: date-sensitive claims say when ("as of December 2026"). No rumours as fact.
 8. **No** fake urgency, clickbait the video doesn't pay off, emotional manipulation, real people's voices or likeness, medical/legal advice.
-9. **Title**: under 60 characters, curiosity plus clarity (#Shorts is appended automatically). **Description**: 1-2 sentences; sources and credits are added automatically.
+9. **Thumbnail**: `thumbnail_text` = 2 to 4 punchy words that don't repeat the title (e.g. "They Still Profit"); `thumbnail_emoji` = one emoji that shows the subject. **Title**: under 60 characters, curiosity plus clarity (#Shorts is appended automatically). **Description**: 1-2 sentences; sources and credits are added automatically.
 10. Write for the ear: short sentences, numbers as spoken ("66 billion dollars", "2.9 percent"). Avoid symbols ($ % &) in narration; they're fine in visuals.
 
 ## Visual types (`scenes[].visual`)
@@ -36,5 +36,5 @@ Every Short must teach one specific, surprising, true thing that only this video
 If any box fails, fix the script. If the topic can't be made specific and accurate, skip it.
 
 ## Script JSON
-See `examples/sample_script.json`. Top-level fields: `id` (YYYY-MM-DD-pillar-slug, date from `plan`), `pillar`,
+See `examples/sample_script.json`. Top-level fields: `thumbnail_text`, `thumbnail_emoji`, `id` (YYYY-MM-DD-pillar-slug, date from `plan`), `pillar`,
 `title`, `description`, `tags`, `sources` (2+, "Publisher, title: URL"), `contains_synthetic_media` (true only for realistic AI-made scenes), `scenes`.

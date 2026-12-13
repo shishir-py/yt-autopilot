@@ -167,12 +167,7 @@ def render(script_path, out_root=None):
     dur = probe_duration(final)
     if is_short and dur > vcfg.get("max_seconds", 59):
         raise RuntimeError(f"Short is {dur:.1f}s, over {vcfg['max_seconds']}s: shorten the script")
-    frame = None
-    if not is_short and _scene_visual.first_clip:  # stock frame as thumbnail background; text cards would clash with the title
-        frame = work / "thumb_bg.png"
-        run(["ffmpeg", "-y", "-v", "error", "-ss", "1", "-i", str(_scene_visual.first_clip), "-frames:v", "1", str(frame)])
-    if not is_short:  # Shorts don't use custom thumbnails
-        graphics.thumbnail(script.get("thumbnail_text") or script["title"], out / "thumbnail.jpg", bg_image=frame, seed=seed)
+    graphics.make_thumbnails(script, out, _scene_visual.first_clip)
     if not is_short and len(chapters) >= 3 and chapters[0]["time"] == "0:00":
         save_json(out / "chapters.json", chapters)
     save_json(out / "credits.json", credits)

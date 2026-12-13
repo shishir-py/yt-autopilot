@@ -26,7 +26,9 @@ def check(script):
         errs.append("description too long")
     if len(",".join(script["tags"])) > 450:
         errs.append("tags over 450 characters")
-    if not short and len(script.get("thumbnail_text", "").split()) > 5:
+    if not script.get("thumbnail_text"):
+        errs.append("missing thumbnail_text (2-4 punchy words)")
+    elif len(script["thumbnail_text"].split()) > 5:
         warns.append("thumbnail_text over 5 words reads poorly")
     narr = " ".join(s.get("narration", "") for s in script["scenes"])
     words = len(narr.split())
