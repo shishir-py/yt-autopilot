@@ -77,7 +77,7 @@ def chart(spec, path, seed, w=2208, h=1242):
         for x, v in zip(labels, values):
             ax.annotate(spec.get("fmt", "{}").format(v), (x, v), textcoords="offset points", xytext=(0, 18), ha="center", color="white", fontsize=22)
     else:
-        bars = ax.bar(labels, values, color=[acc if i == len(values) - 1 or spec.get("highlight") == l else (0.55, 0.62, 0.75) for i, l in enumerate(labels)], width=0.6)
+        bars = ax.bar(labels, values, color=[acc if (l == spec["highlight"] if spec.get("highlight") else i == len(values) - 1) else (0.55, 0.62, 0.75) for i, l in enumerate(labels)], width=0.6)
         for b, v in zip(bars, values):
             ax.text(b.get_x() + b.get_width() / 2, b.get_height(), spec.get("fmt", "{}").format(v), ha="center", va="bottom", color="white", fontsize=30)
     ax.set_title(spec.get("title", ""), color="white", fontsize=44, pad=40)
