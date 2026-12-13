@@ -1,0 +1,238 @@
+{
+  "id": "2026-12-15-money-credit-cards-pay-in-full",
+  "pillar": "money",
+  "publish_at": "2026-12-15T12:00:00-05:00",
+  "title": "You Pay Your Credit Card in Full. The Bank Still Makes Money. Here's How.",
+  "thumbnail_text": "They Still Profit",
+  "description": "You never pay a cent of interest, so how does your credit card company make money from you? We follow a single $100 purchase through the payment system, show where the 2 to 3 percent swipe fee goes, and explain who really pays for your cash back and travel points.",
+  "tags": [
+    "credit cards",
+    "how credit cards make money",
+    "interchange fees",
+    "swipe fees",
+    "credit card rewards",
+    "personal finance",
+    "pay in full"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "Federal Reserve Bank of New York, Household Debt and Credit Report, Q3 2026: https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+    "Federal Reserve Bank of Philadelphia via FRED, share of large-bank card accounts paying the full balance (RCCCBSHRFULL): https://fred.stlouisfed.org/data/RCCCBSHRFULL",
+    "CMSPI estimate of 2025 US swipe fees, reported by Mass Market Retailers: https://massmarketretailers.com/card-swipe-fees-rose-to-251-billion-in-2025-cmspi-estimates/",
+    "Federal Reserve Bank of St. Louis, card fees collected by banks in 2025: https://www.stlouisfed.org/on-the-economy/2026/apr/banking-analytics-credit-debit-card-fees-collected-banks-rose-2025",
+    "NBER Digest, Who Ultimately Pays Credit Card Interchange Fees? (Egan, Matvos, Seru, Wang, Yao): https://www.nber.org/digest/202607/redistributive-impact-credit-card-interchange-fees"
+  ],
+  "scenes": [
+    {
+      "narration": "Here's a puzzle. You use your credit card for everything. Groceries, gas, streaming, that late night pizza. And every single month, you pay the full balance. You have never paid a cent of interest. You even collect cash back. So by any normal logic, you should be the worst customer a bank could have. And yet the bank is very happy to keep you. In fact, it wants more people exactly like you.",
+      "visual": {
+        "type": "stock",
+        "query": "paying with credit card contactless",
+        "fallback_text": "You pay in full. They still profit."
+      },
+      "on_screen": "Zero interest. Still profitable.",
+      "chapter": "The puzzle"
+    },
+    {
+      "narration": "To see why, we need two numbers. Americans owed about 1.29 trillion dollars on credit cards in the third quarter of 2026, according to the New York Fed. That's the part everyone talks about. But here's the number people miss. At large banks, only about 37 percent of active card accounts paid their full balance in a recent quarter. That means roughly one in three accounts behaves like you, and the bank still earns money on every one of them.",
+      "visual": {
+        "type": "chart",
+        "kind": "bar",
+        "title": "Share of large-bank card accounts paying in full",
+        "labels": [
+          "Pay in full",
+          "Carry a balance or pay less"
+        ],
+        "values": [
+          37,
+          63
+        ],
+        "fmt": "{}%",
+        "highlight": "Pay in full",
+        "source": "Philadelphia Fed via FRED, 2026"
+      }
+    },
+    {
+      "narration": "The secret is not in your statement at all. It's hidden inside every swipe, tap and click. So let's follow a single purchase. You buy a 100 dollar jacket at a store and tap your card. The jacket costs you exactly 100 dollars. But the store does not receive 100 dollars.",
+      "visual": {
+        "type": "stock",
+        "query": "clothing store checkout",
+        "fallback_text": "Follow one $100 purchase"
+      },
+      "on_screen": "One $100 purchase",
+      "chapter": "Following one $100 purchase"
+    },
+    {
+      "narration": "Somewhere between two and three dollars disappears on the way. That slice is called the merchant discount, and most people have never heard of it. The biggest piece of it is the interchange fee. That goes to the bank that issued your card. A smaller piece goes to the card network, like Visa or Mastercard, for running the rails. And another small piece goes to the payment processor that set up the store's card machine.",
+      "visual": {
+        "type": "text",
+        "text": "$100 in, about $97 to $98 out",
+        "sub": "the gap is the swipe fee"
+      }
+    },
+    {
+      "narration": "It helps to picture the path the money takes. When you tap your card, the store's processor sends the request through the card network to your bank. Your bank checks your account, approves the charge, and a moment later the store sees an approval. The jacket leaves the store with you. A day or two later, the money settles. Your bank pays the store's bank 100 dollars minus its interchange cut. The network charges its own small assessment. And the processor takes its markup before the rest lands in the store's account. Nobody in this chain sends you a bill for any of it, so it never shows up on your statement.",
+      "visual": {
+        "type": "text",
+        "text": "Store → Processor → Network → Your bank",
+        "sub": "each one takes a slice"
+      }
+    },
+    {
+      "narration": "How big is this? The payments consultancy CMSPI estimates that American merchants paid about 251 billion dollars in card fees in 2025. For Visa and Mastercard credit cards alone, it puts the total near 129 billion dollars, at an average of about 2.9 percent of each purchase. Another industry source, the Nilson Report, puts that credit figure lower, closer to 119 billion dollars. Either way, the scale is enormous.",
+      "visual": {
+        "type": "chart",
+        "kind": "bar",
+        "title": "Visa and Mastercard credit card fees paid by US merchants, 2025",
+        "labels": [
+          "Nilson estimate",
+          "CMSPI estimate"
+        ],
+        "values": [
+          119,
+          129
+        ],
+        "fmt": "${}B",
+        "source": "CMSPI, Nilson Report"
+      }
+    },
+    {
+      "narration": "Banks keep a large share of this. The St. Louis Fed reports that U.S. banks collected nearly 66 billion dollars in interchange fees in 2025, across credit and debit cards. That's about 11 percent of all the income banks earn outside of interest. And here's the key point. The bank earns that fee whether you pay your bill in full or not. Your perfect payment history does not change it at all.",
+      "visual": {
+        "type": "stock",
+        "query": "bank building city skyline",
+        "fallback_text": "$66 billion in interchange"
+      },
+      "on_screen": "~$66B to banks in 2025"
+    },
+    {
+      "narration": "That's why the bank loves you. You are a steady source of transaction volume. The more you spend on the card, the more fees flow back to the issuer. Someone who puts 3,000 dollars a month on a rewards card can generate hundreds of dollars a year in interchange for their bank, without ever paying interest.",
+      "visual": {
+        "type": "stock",
+        "query": "online shopping laptop card",
+        "fallback_text": "More spending, more fees"
+      }
+    },
+    {
+      "narration": "Now, you might be thinking, fine, but the bank gives me cash back. Isn't that money just going back to me? Partly, yes. Your rewards are funded mostly by that same interchange fee. The bank takes in roughly two percent, hands you back one or one and a half percent as points or cash, and keeps the difference. Rewards are not a gift. They are a rebate on a fee you never see.",
+      "visual": {
+        "type": "text",
+        "text": "Rewards are a rebate",
+        "sub": "on a fee you never see"
+      },
+      "chapter": "Who pays for your rewards"
+    },
+    {
+      "narration": "So who really pays the fee? Not the bank, and not exactly the store either. Most stores charge the same price no matter how you pay. So the cost of card fees gets built into the prices everyone pays. Including people who pay with cash or debit cards, and who get no rewards at all.",
+      "visual": {
+        "type": "stock",
+        "query": "grocery store shelves prices",
+        "fallback_text": "Prices include the fee"
+      },
+      "on_screen": "Everyone pays the higher price"
+    },
+    {
+      "narration": "Economists have measured this. A study summarized by the National Bureau of Economic Research estimates that interchange fees shift roughly 30 billion dollars a year from cash and debit users to credit card users. Cash users lose purchasing power equal to about 0.96 percent of what they spend, while premium credit card users gain about 0.59 percent. And because higher earners use rewards cards more, about 9.2 billion dollars a year flows from households earning under 150,000 dollars to those earning more.",
+      "visual": {
+        "type": "chart",
+        "kind": "bar",
+        "title": "Gain or loss in purchasing power by payment type",
+        "labels": [
+          "Cash",
+          "Regulated debit",
+          "Basic credit",
+          "Premium credit"
+        ],
+        "values": [
+          -0.96,
+          -0.47,
+          0.48,
+          0.59
+        ],
+        "fmt": "{:+.2f}%",
+        "highlight": "Premium credit",
+        "source": "NBER Digest, Egan et al."
+      }
+    },
+    {
+      "narration": "Premium cards make this stronger. According to that same research, premium cards grew from 15 percent of credit card spending in 2006 to 60 percent in 2022. Premium cards usually carry higher interchange rates, which pay for the airport lounges, the travel credits and the big signup bonuses.",
+      "visual": {
+        "type": "chart",
+        "kind": "line",
+        "title": "Premium cards' share of credit card spending",
+        "labels": [
+          "2006",
+          "2022"
+        ],
+        "values": [
+          15,
+          60
+        ],
+        "fmt": "{}%",
+        "source": "NBER Digest, Egan et al."
+      }
+    },
+    {
+      "narration": "There is one more reason the fee matters. Store owners know exactly what card payments cost them. Some add a checkout surcharge for credit cards, which is allowed in most U.S. states with limits. Others offer a small cash discount, which is why some gas stations show two different prices. Small businesses feel this the most, because a three percent fee can be a big share of a thin profit margin. When a cafe owner asks you to pay with cash, this is usually why.",
+      "visual": {
+        "type": "stock",
+        "query": "gas station price sign",
+        "fallback_text": "Why some stores charge more for cards"
+      },
+      "on_screen": "Card price vs cash price"
+    },
+    {
+      "narration": "Interchange is the big one, but banks have other ways to earn from people who pay in full. Annual fees are the most obvious. A premium card can cost several hundred dollars a year, and the bank is betting you won't use every credit and perk that justified it.",
+      "visual": {
+        "type": "stock",
+        "query": "airport lounge travel",
+        "fallback_text": "Annual fees"
+      },
+      "on_screen": "Annual fees",
+      "chapter": "The other ways banks earn"
+    },
+    {
+      "narration": "Then there are fees that catch careful people too. Foreign transaction fees, often around three percent, on cards that don't waive them. Cash advance fees if you ever use the card at an ATM. And late fees, if a single payment slips through the cracks during a busy month. One forgotten due date can turn a free card into an expensive one.",
+      "visual": {
+        "type": "stock",
+        "query": "atm cash withdrawal",
+        "fallback_text": "The fees that catch careful people"
+      }
+    },
+    {
+      "narration": "There's also the long game. Banks know that life changes. A job loss, a medical bill, or a big move can turn someone who always pays in full into someone who carries a balance. When that happens, card interest rates are commonly above 20 percent. Banks keep low risk customers on the books partly because some of them will eventually pay interest. And they gain data, too. Your spending history helps them decide what to offer you next.",
+      "visual": {
+        "type": "stock",
+        "query": "worried person bills paperwork",
+        "fallback_text": "The long game"
+      },
+      "on_screen": "Today's payer, tomorrow's borrower"
+    },
+    {
+      "narration": "So what does this mean for you? First, if you pay in full, you are not cheating the system. You're getting a share of fees that are already built into prices. Using a rewards card responsibly simply means you collect a rebate that cash payers don't get.",
+      "visual": {
+        "type": "text",
+        "text": "Paying in full is smart",
+        "sub": "you're collecting a rebate"
+      },
+      "chapter": "What this means for you"
+    },
+    {
+      "narration": "Second, match the card to your life. An annual fee only makes sense if the rewards and perks you actually use are worth more than the fee. Third, automate the full payment, so one busy month never turns into a late fee and a 20 percent interest charge. And fourth, watch the small print on foreign transactions and cash advances.",
+      "visual": {
+        "type": "stock",
+        "query": "person using banking app phone",
+        "fallback_text": "Automate the full payment"
+      },
+      "on_screen": "Automate the full payment"
+    },
+    {
+      "narration": "To recap. Your bank makes money when you pay in full mainly through the interchange fee, a slice of every purchase paid by the store and passed on to everyone through prices. Your rewards are a rebate on that fee. And the bank keeps you because your spending is valuable, and because one day, you might borrow. This video is for education only and is not financial advice. If you want to see how other everyday things really make money, check out the next video on screen. Thanks for watching.",
+      "visual": {
+        "type": "text",
+        "text": "The swipe pays the bank",
+        "sub": "not your interest"
+      }
+    }
+  ]
+}

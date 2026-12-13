@@ -1,0 +1,25 @@
+# Topic backlog. The scheduled run takes the first unused topic for the slot's pillar,
+# then marks it `used: <video id>`. Add ideas anywhere; order = priority.
+money:
+  - title: How credit card companies make money when you pay in full
+    used: 2026-12-15-money-credit-cards-pay-in-full
+  - title: "Why your salary feels smaller every year: inflation explained with real 2026 prices"
+  - title: "Index funds vs savings accounts: what $100 a month becomes in 20 years"
+  - title: The hidden economics of a $5 coffee
+  - title: How buy now, pay later companies actually make money
+  - title: Why rent keeps rising faster than wages
+  - title: How a 401(k) match works and why it's the best return you'll ever get
+ai_tech:
+  - title: How AI agents are changing entry-level jobs, and the skills that still pay
+  - title: What actually happens when you type a question into a chatbot
+  - title: Why AI needs so much electricity, in real numbers
+  - title: How your phone's face unlock works
+  - title: What a data center really is, and why towns are fighting over them
+  - title: How spam filters learned to read your email
+how_things_work:
+  - title: How a container ship crosses the Pacific without getting lost
+  - title: How your package actually gets from the warehouse to your door
+  - title: How airlines decide what your ticket costs
+  - title: How the power grid keeps your lights on every second
+  - title: How a city gets clean water to your tap
+  - title: How GPS knows exactly where you are

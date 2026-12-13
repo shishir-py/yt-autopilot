@@ -1,0 +1,36 @@
+channel:
+  name: "How It Actually Works"   # placeholder until the channel name is final
+  language: en
+  default_tags: [explained, education]
+voice:
+  name: am_michael     # Kokoro voice; alternatives: af_heart, bm_george, am_adam
+  lang: en-us
+  speed: 1.0
+video:
+  width: 1920
+  height: 1080
+  fps: 30
+  crf: 21
+  preset: veryfast
+  target_words: [1300, 1900]   # ~8-12 min at ~155 words/min
+schedule:
+  timezone: America/New_York
+  publish_time: "12:00"
+  slots:                       # weekday -> pillar
+    Tuesday: money
+    Thursday: ai_tech
+    Saturday: how_things_work
+review:
+  # private: upload stays private; shishir watches it in YouTube Studio and taps Publish/Schedule.
+  # scheduled: upload private with publishAt = slot time; goes public automatically unless pulled.
+  mode: private
+stock:
+  providers: [pexels, pixabay]  # used in order when the API key env var is set
+pillars:
+  money:
+    playlist_title: "Money, Explained"
+    disclaimer: "This video is for education only and is not financial advice."
+  ai_tech:
+    playlist_title: "AI and Tech, Explained"
+  how_things_work:
+    playlist_title: "How Things Actually Work"
