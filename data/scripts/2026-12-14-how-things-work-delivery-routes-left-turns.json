@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-14-how-things-work-delivery-routes-left-turns",
+  "pillar": "how_things_work",
+  "title": "Why UPS trucks rarely turn left",
+  "description": "A delivery driver's day can be ordered in more ways than anyone could ever count. Here's how the route to your door actually gets picked.",
+  "tags": [
+    "package delivery",
+    "UPS",
+    "route optimization",
+    "logistics",
+    "how things work",
+    "left turns",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "UPS press release, UPS to enhance ORION with continuous delivery route optimization: https://about.ups.com/ae/en/newsroom/press-releases/innovation-driven/ups-to-enhance-orion-with-continuous-delivery-route-optimization.html",
+    "INFORMS, O.R. and analytics success story, UPS ORION: https://www.informs.org/Impact/O.R.-Analytics-Success-Stories/UPS",
+    "TIME, Why UPS trucks don't turn left (2017): https://time.com/4727707/ups-no-left-turns/"
+  ],
+  "scenes": [
+    {
+      "narration": "A UPS driver makes about 135 stops a day. The number of ways to order them is 231 digits long.",
+      "visual": {
+        "type": "photo",
+        "query": "cardboard parcels pile",
+        "fallback_text": "135 stops a day",
+        "fallback_emoji": "📦"
+      },
+      "on_screen": "135 stops a day"
+    },
+    {
+      "narration": "That's UPS's own figure for a typical route. And any stop could come first, second, or last.",
+      "visual": {
+        "type": "number",
+        "value": 135,
+        "label": "stops per UPS driver, per day",
+        "emoji": "🚚"
+      }
+    },
+    {
+      "narration": "Multiply out every possible order and you get a number with 231 digits. No computer could check them all.",
+      "visual": {
+        "type": "text",
+        "text": "135 × 134 × 133 × ...",
+        "sub": "a 231-digit number of routes",
+        "emoji": "🤯"
+      }
+    },
+    {
+      "narration": "So UPS built a routing system called ORION. It uses operations research math to find a very good route instead of the perfect one.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🧭",
+        "text": "ORION picks a great route"
+      }
+    },
+    {
+      "narration": "UPS routes also avoid left turns. Waiting to cross traffic wastes time and fuel, and raises the chance of a crash.",
+      "visual": {
+        "type": "icon",
+        "emoji": "↪️",
+        "text": "Skip the left turn"
+      }
+    },
+    {
+      "narration": "UPS has said left turns make up less than 10 percent of its truck turns.",
+      "visual": {
+        "type": "text",
+        "text": "Left turns: under 10%",
+        "sub": "of all UPS truck turns",
+        "emoji": "⬅️"
+      }
+    },
+    {
+      "narration": "UPS estimated that ORION would cut about 10 million gallons of fuel every year.",
+      "visual": {
+        "type": "number",
+        "value": 10,
+        "suffix": "M",
+        "label": "gallons of fuel saved a year (UPS estimate)",
+        "emoji": "⛽"
+      }
+    },
+    {
+      "narration": "So your package's last few miles were picked from more possible routes than anyone could ever count.",
+      "visual": {
+        "type": "text",
+        "text": "1 route",
+        "sub": "out of a 231-digit number",
+        "emoji": "🏠"
+      }
+    }
+  ],
+  "thumbnail_text": "The 231-Digit Route",
+  "thumbnail_emoji": "🚚"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-14-money-raise-smaller-than-inflation",
+  "pillar": "money",
+  "title": "You got a 3% raise. You're still poorer.",
+  "description": "Average US pay rose 3 percent in the year to November 2026, but prices rose 3.7 percent. Here's what that does to what your paycheck actually buys.",
+  "tags": [
+    "inflation",
+    "real wages",
+    "cost of living",
+    "CPI",
+    "salary",
+    "personal finance",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "U.S. Bureau of Labor Statistics, Real Earnings, November 2026 (released Dec 10, 2026): https://www.bls.gov/news.release/archives/realer_12102026.htm",
+    "U.S. Bureau of Labor Statistics, Consumer Price Index, November 2026 (released Dec 10, 2026): https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+  ],
+  "scenes": [
+    {
+      "narration": "You got a 3 percent raise this year. You're still poorer than last year. Here's the math.",
+      "visual": {
+        "type": "icon",
+        "emoji": "💸",
+        "text": "A raise... and poorer?"
+      }
+    },
+    {
+      "narration": "Across America, average hourly pay rose 3 percent from November 2025 to November 2026.",
+      "visual": {
+        "type": "number",
+        "value": 3.0,
+        "decimals": 1,
+        "suffix": "%",
+        "label": "US pay growth, Nov 2025 to Nov 2026",
+        "emoji": "💵"
+      }
+    },
+    {
+      "narration": "But prices rose faster. The Consumer Price Index climbed 3.7 percent over the same twelve months.",
+      "visual": {
+        "type": "chart",
+        "title": "12 months to November 2026",
+        "labels": [
+          "Pay",
+          "Prices"
+        ],
+        "values": [
+          3.0,
+          3.7
+        ],
+        "fmt": "{}%",
+        "highlight": "Prices",
+        "source": "BLS, Dec 2026"
+      }
+    },
+    {
+      "narration": "So after inflation, the average hourly paycheck buys 0.7 percent less. Economists call that a fall in real wages.",
+      "visual": {
+        "type": "text",
+        "text": "Real pay: -0.7%",
+        "sub": "what your paycheck actually buys",
+        "emoji": "📉"
+      }
+    },
+    {
+      "narration": "And prices didn't rise evenly. Gasoline was up 22 percent in a single year.",
+      "visual": {
+        "type": "photo",
+        "query": "gasoline pump nozzle",
+        "fallback_text": "Gas: +22% in a year",
+        "fallback_emoji": "⛽"
+      },
+      "on_screen": "Gas: +22.2%"
+    },
+    {
+      "narration": "Meanwhile eggs got cheaper, down almost 12 percent. Your personal inflation rate depends on what you buy.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🥚",
+        "text": "Eggs: -11.8%"
+      }
+    },
+    {
+      "narration": "So the number that matters isn't your raise. It's your raise minus inflation. This year, for the average worker, that's below zero.",
+      "visual": {
+        "type": "text",
+        "text": "Raise minus inflation",
+        "sub": "that's your real raise",
+        "emoji": "🧮"
+      }
+    }
+  ],
+  "thumbnail_text": "Real Pay Fell",
+  "thumbnail_emoji": "📉"
+}

@@ -23,6 +23,30 @@
       "slot": null,
       "made_at": "2026-12-13T10:25:50+00:00",
       "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-14-ai-tech-how-chatbots-write-answers",
+      "title": "Your chatbot doesn't read words. It reads this.",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2026-12-13T23:32:33+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-14-how-things-work-delivery-routes-left-turns",
+      "title": "Why UPS trucks rarely turn left",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2026-12-13T23:33:20+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-14-money-raise-smaller-than-inflation",
+      "title": "You got a 3% raise. You're still poorer.",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2026-12-13T23:34:00+00:00",
+      "status": "delivered_for_manual_posting"
     }
   ]
 }

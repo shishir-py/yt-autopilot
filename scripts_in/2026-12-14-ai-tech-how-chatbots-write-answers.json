@@ -1,0 +1,102 @@
+{
+  "id": "2026-12-14-ai-tech-how-chatbots-write-answers",
+  "pillar": "ai_tech",
+  "title": "Your chatbot doesn't read words. It reads this.",
+  "description": "What really happens between pressing enter and seeing a chatbot's answer: tokens, odds, and one guess at a time.",
+  "tags": [
+    "AI",
+    "chatbot",
+    "large language models",
+    "tokens",
+    "how AI works",
+    "tech explained",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "OpenAI Help Center, What are tokens and how to count them?: https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them",
+    "Hugging Face Transformers documentation, Generation with LLMs: https://huggingface.co/docs/transformers/v4.44.2/llm_tutorial"
+  ],
+  "scenes": [
+    {
+      "narration": "A chatbot doesn't see your question as words. It sees chunks called tokens.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🤖",
+        "text": "Not words. Tokens."
+      }
+    },
+    {
+      "narration": "First, your message gets chopped up. In English, one token is about four characters of text.",
+      "visual": {
+        "type": "text",
+        "text": "1 token ≈ 4 characters",
+        "sub": "in English",
+        "emoji": "✂️"
+      }
+    },
+    {
+      "narration": "OpenAI says the quote, you miss 100 percent of the shots you don't take, is 11 tokens.",
+      "visual": {
+        "type": "number",
+        "value": 11,
+        "label": "tokens in \"You miss 100% of the shots you don't take\"",
+        "emoji": "🏒"
+      }
+    },
+    {
+      "narration": "Then the model does one job. It calculates the odds for what the next token should be, and picks one.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🎲",
+        "text": "Odds for the next token"
+      }
+    },
+    {
+      "narration": "That token is added to the text, and everything goes back in to guess the next one. Over and over.",
+      "visual": {
+        "type": "text",
+        "text": "Guess. Add. Repeat.",
+        "sub": "one token at a time",
+        "emoji": "🔁"
+      }
+    },
+    {
+      "narration": "OpenAI's rule of thumb is 100 tokens for about 75 words. So a 300 word answer takes around 400 of these guesses.",
+      "visual": {
+        "type": "chart",
+        "title": "A 300-word answer",
+        "labels": [
+          "Words",
+          "Tokens"
+        ],
+        "values": [
+          300,
+          400
+        ],
+        "fmt": "{}",
+        "highlight": "Tokens",
+        "source": "OpenAI rule of thumb"
+      }
+    },
+    {
+      "narration": "It stops when it predicts a special end token, or when it hits a length limit.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🛑",
+        "text": "Until the end token"
+      }
+    },
+    {
+      "narration": "So it isn't looking up an answer. It's predicting the next piece of text, hundreds of times in a row.",
+      "visual": {
+        "type": "text",
+        "text": "Not looking it up",
+        "sub": "predicting, piece by piece",
+        "emoji": "🧩"
+      }
+    }
+  ],
+  "thumbnail_text": "One Guess at a Time",
+  "thumbnail_emoji": "🤖"
+}
