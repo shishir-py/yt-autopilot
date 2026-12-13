@@ -31,7 +31,7 @@ Every script must be something only this video could say.
 If any box fails, fix the script. If the topic can't be made specific and accurate, skip it and pick the next one in the queue.
 
 ## Script JSON
-See `examples/2026-12-15-money-credit-cards-pay-in-full.json`. Fields:
+See `examples/sample_script.json`. Fields:
 `id` (YYYY-MM-DD-pillar-slug), `pillar`, `publish_at` (from `next-slot`), `title`, `thumbnail_text`, `description` (2-3 sentences; sources, chapters and disclaimer are added automatically), `tags`, `sources` (3+, "Publisher, title: URL"), `contains_synthetic_media` (true only for realistic AI-made scenes), `scenes[]`:
 - `narration` (required), `visual`: `{"type":"stock","query":..,"fallback_text":..}` | `{"type":"chart","kind":"bar|line","title":..,"labels":[..],"values":[..],"fmt":"{}%","highlight":label,"source":..}` | `{"type":"text","text":..,"sub":..}`
 - optional `on_screen` (short label over stock footage), optional `chapter`.
