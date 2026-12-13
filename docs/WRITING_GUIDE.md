@@ -36,5 +36,5 @@ Every Short must teach one specific, surprising, true thing that only this video
 If any box fails, fix the script. If the topic can't be made specific and accurate, skip it.
 
 ## Script JSON
-See `examples/sample_script.json`. Top-level fields: `id` (YYYY-MM-DD-pillar-slug), `pillar`, `publish_at` (from `next-slot`),
+See `examples/sample_script.json`. Top-level fields: `id` (YYYY-MM-DD-pillar-slug, date from `plan`), `pillar`,
 `title`, `description`, `tags`, `sources` (2+, "Publisher, title: URL"), `contains_synthetic_media` (true only for realistic AI-made scenes), `scenes`.

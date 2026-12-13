@@ -1,4 +1,6 @@
-# One-time setup (about 15 minutes)
+# Optional: automatic upload setup (about 15 minutes)
+
+Not needed while Shorts are posted by hand. Only for `produce --upload`.
 
 ## 1. YouTube upload access
 1. Go to https://console.cloud.google.com/ and create a project (e.g. "yt-autopilot").

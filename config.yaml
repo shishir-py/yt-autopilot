@@ -16,15 +16,11 @@ video:
   target_words: [90, 150]      # ~35-58 seconds of narration
   max_seconds: 59
 schedule:
-  timezone: America/New_York
-  publish_time: "12:00"
-  slots:                       # weekday -> pillar
-    Tuesday: money
-    Thursday: ai_tech
-    Saturday: how_things_work
+  timezone: Asia/Kathmandu     # shishir's day; delivery folder is named by this date
+  per_day: [money, ai_tech, how_things_work]   # 3 Shorts a day, one per pillar
 review:
-  # private: upload stays private; shishir watches it in YouTube Studio and taps Publish/Schedule.
-  # scheduled: upload private with publishAt = slot time; goes public automatically unless pulled.
+  # Default: no upload. Each Short goes to /mnt/project-files/shorts/<date>/ with a .txt holding title,
+  # description and tags, and shishir posts it by hand. (`produce --upload` still supports private API uploads.)
   mode: private
 photos:
   # Openverse / Wikimedia Commons, no key. Rate-limited from shared cloud IPs, so scenes fall back to animated graphics.

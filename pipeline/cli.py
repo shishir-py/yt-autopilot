@@ -1,4 +1,4 @@
-"""Usage: python -m pipeline.cli {doctor|next-slot|validate|render|upload|produce} [script.json]"""
+"""Usage: python -m pipeline.cli {doctor|plan|validate|render|produce|upload} [script.json]"""
 import argparse, json, os, sys
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -8,24 +8,12 @@ from .common import ROOT, DATA, config, load_json, save_json
 DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 
 
-def next_slot(after=None):
-    """Next publish slot (pillar, ISO datetime) that has no video in data/published.json yet."""
+def plan(now=None):
+    """Today's date (in the schedule's time zone) and the pillars that still need a Short today."""
     cfg = config()["schedule"]
-    tz = ZoneInfo(cfg["timezone"])
-    hh, mm = map(int, cfg["publish_time"].split(":"))
-    taken = {v.get("slot") for v in load_json(DATA / "published.json", {"videos": []})["videos"]}
-    now = after or datetime.now(tz)
-    d = now.date()
-    for k in range(0, 60):
-        day = d + timedelta(days=k)
-        name = DAYS[day.weekday()]
-        if name in cfg["slots"]:
-            t = datetime(day.year, day.month, day.day, hh, mm, tzinfo=tz)
-            if t - now < timedelta(hours=6):  # too close to make and review
-                continue
-            if t.isoformat() not in taken:
-                return cfg["slots"][name], t.isoformat()
-    raise RuntimeError("no slot found")
+    today = (now or datetime.now(ZoneInfo(cfg["timezone"]))).date().isoformat()
+    done = {v["pillar"] for v in load_json(DATA / "published.json", {"videos": []})["videos"] if v["id"].startswith(today)}
+    return today, [p for p in cfg["per_day"] if p not in done]
 
 
 def cmd_doctor(_):
@@ -46,9 +34,9 @@ def cmd_doctor(_):
     return 0 if ok else 1
 
 
-def cmd_next(_):
-    pillar, when = next_slot()
-    print(json.dumps({"pillar": pillar, "publish_at": when}))
+def cmd_plan(_):
+    today, todo = plan()
+    print(json.dumps({"date": today, "pillars_to_make": todo}))
 
 
 def cmd_validate(a):
@@ -85,27 +73,55 @@ def cmd_upload(a):
     print(json.dumps({"youtube_id": vid, "studio_url": f"https://studio.youtube.com/video/{vid}/edit", "notes": notes}, indent=2))
 
 
+def package(out, dest_root):
+    """Write post.txt (title, description, tags) and copy the video to the delivery folder for manual posting."""
+    import shutil
+    from .upload import build_description
+    cfg = config()
+    script = load_json(out / "script.json")
+    title = script["title"] + (" #Shorts" if "#shorts" not in script["title"].lower() else "")
+    desc = build_description(script, cfg, None, load_json(out / "credits.json"))
+    tags = script["tags"] + cfg["channel"]["default_tags"]
+    hashtags = " ".join("#" + "".join(w.capitalize() for w in t.split()) for t in tags[:3])
+    text = (f"TITLE\n{title}\n\nDESCRIPTION\n{desc}\n\n{hashtags} #Shorts\n\n"
+            f"TAGS (paste into YouTube's Tags box)\n{', '.join(tags)}\n")
+    (out / "post.txt").write_text(text)
+    date = script["id"][:10]
+    dest = Path(dest_root) / date
+    dest.mkdir(parents=True, exist_ok=True)
+    shutil.copy(out / "video.mp4", dest / f"{script['id']}.mp4")
+    (dest / f"{script['id']}.txt").write_text(text)
+    pub = load_json(DATA / "published.json", {"videos": []})
+    pub["videos"] = [v for v in pub["videos"] if v["id"] != script["id"]]
+    pub["videos"].append({"id": script["id"], "title": script["title"], "pillar": script["pillar"], "slot": script.get("publish_at"),
+                          "made_at": datetime.now(ZoneInfo("UTC")).isoformat(timespec="seconds"), "status": "delivered_for_manual_posting"})
+    save_json(DATA / "published.json", pub)
+    hist = DATA / "scripts"; hist.mkdir(exist_ok=True)
+    (hist / f"{script['id']}.json").write_text((out / "script.json").read_text())
+    print(json.dumps({"video": str(dest / f"{script['id']}.mp4"), "post_text": str(dest / f"{script['id']}.txt")}, indent=2))
+
+
 def cmd_produce(a):
     if cmd_validate(a):
         sys.exit("script failed validation; fix it first")
     from .render import render
     out = render(a.script)
-    if a.no_upload or not os.environ.get("YT_REFRESH_TOKEN"):
-        print(f"rendered only (no upload): {out}")
-        return
-    a.out = str(out)
-    cmd_upload(a)
+    package(out, a.dest)
+    if a.upload:
+        a.out = str(out)
+        cmd_upload(a)
 
 
 def main():
     p = argparse.ArgumentParser()
     sp = p.add_subparsers(dest="cmd", required=True)
     sp.add_parser("doctor").set_defaults(fn=cmd_doctor)
-    sp.add_parser("next-slot").set_defaults(fn=cmd_next)
+    sp.add_parser("plan").set_defaults(fn=cmd_plan)
     for name, fn in [("validate", cmd_validate), ("render", cmd_render), ("produce", cmd_produce)]:
         s = sp.add_parser(name); s.add_argument("script"); s.set_defaults(fn=fn)
         if name == "produce":
-            s.add_argument("--no-upload", action="store_true")
+            s.add_argument("--dest", default="/mnt/project-files/shorts", help="delivery folder for manual posting")
+            s.add_argument("--upload", action="store_true", help="also upload as private via the YouTube API")
     s = sp.add_parser("upload"); s.add_argument("out"); s.set_defaults(fn=cmd_upload)
     a = p.parse_args()
     sys.exit(a.fn(a) or 0)
