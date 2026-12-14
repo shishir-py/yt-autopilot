@@ -1,0 +1,105 @@
+{
+  "id": "2026-12-15-ai-tech-ai-electricity-numbers",
+  "pillar": "ai_tech",
+  "title": "One AI server rack, the power of 65 homes",
+  "description": "Data centres used 17 percent more electricity in 2025, and AI-focused ones 50 percent more. Here's where all that power goes, in the IEA's numbers.",
+  "tags": [
+    "AI",
+    "data centers",
+    "electricity",
+    "energy",
+    "IEA",
+    "technology",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "International Energy Agency, Key questions on energy and AI: Executive summary (2026): https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+    "International Energy Agency, Energy and AI: Executive summary (2025): https://www.iea.org/reports/energy-and-ai/executive-summary",
+    "International Energy Agency, Data centre electricity use surged in 2025 (news, 16 April 2026): https://iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions"
+  ],
+  "scenes": [
+    {
+      "narration": "By 2027, a single rack of AI servers could draw as much power at its peak as 65 homes.",
+      "visual": {
+        "type": "icon",
+        "emoji": "⚡",
+        "text": "1 rack = 65 homes?"
+      }
+    },
+    {
+      "narration": "In 2025, the world's data centres used about 485 terawatt hours of electricity, up 17 percent in one year.",
+      "visual": {
+        "type": "number",
+        "value": 485,
+        "suffix": " TWh",
+        "label": "data centre electricity, 2025",
+        "emoji": "🏭"
+      }
+    },
+    {
+      "narration": "AI-focused ones grew fastest, up 50 percent, says the International Energy Agency.",
+      "visual": {
+        "type": "chart",
+        "title": "Growth in 2025",
+        "labels": [
+          "All",
+          "AI-focused"
+        ],
+        "values": [
+          17,
+          50
+        ],
+        "fmt": "{}%",
+        "highlight": "AI-focused",
+        "source": "IEA, 2026"
+      }
+    },
+    {
+      "narration": "Why? AI chips are packed tight and run hard. One rack can outweigh a pickup truck.",
+      "visual": {
+        "type": "text",
+        "text": "Heavier than a pickup",
+        "sub": "one AI server rack",
+        "emoji": "🛻"
+      }
+    },
+    {
+      "narration": "And all that power turns into heat. Each rack must shed as much heat as 30 gas boilers.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🔥",
+        "text": "Heat of 30 boilers"
+      }
+    },
+    {
+      "narration": "A typical AI data centre uses as much power as 100 thousand homes. The biggest being built will use 20 times that.",
+      "visual": {
+        "type": "text",
+        "text": "100,000 homes",
+        "sub": "the biggest new ones: 20x that",
+        "emoji": "🏘️"
+      }
+    },
+    {
+      "narration": "The IEA expects around 950 terawatt hours by 2030, about 3 percent of all electricity on Earth.",
+      "visual": {
+        "type": "number",
+        "value": 950,
+        "suffix": " TWh",
+        "label": "IEA outlook for 2030",
+        "emoji": "🌍"
+      }
+    },
+    {
+      "narration": "So as of December 2026, AI's appetite for power is still climbing.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🔌",
+        "text": "Still climbing"
+      }
+    }
+  ],
+  "thumbnail_text": "AI's Power Bill",
+  "thumbnail_emoji": "⚡"
+}

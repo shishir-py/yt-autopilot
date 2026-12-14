@@ -6,6 +6,7 @@ money:
   - title: "Why your salary feels smaller every year: inflation explained with real 2026 prices"
     used: 2026-12-14-money-raise-smaller-than-inflation
   - title: "Index funds vs savings accounts: what $100 a month becomes in 20 years"
+    used: 2026-12-15-money-savings-vs-index-fund
   - title: The hidden economics of a $5 coffee
   - title: How buy now, pay later companies actually make money
   - title: Why rent keeps rising faster than wages
@@ -26,6 +27,7 @@ ai_tech:
   - title: What actually happens when you type a question into a chatbot
     used: 2026-12-14-ai-tech-how-chatbots-write-answers
   - title: Why AI needs so much electricity, in real numbers
+    used: 2026-12-15-ai-tech-ai-electricity-numbers
   - title: How your phone's face unlock works
   - title: What a data center really is, and why towns are fighting over them
   - title: How spam filters learned to read your email
@@ -45,6 +47,7 @@ how_things_work:
   - title: How your package actually gets from the warehouse to your door
     used: 2026-12-14-how-things-work-delivery-routes-left-turns
   - title: How airlines decide what your ticket costs
+    used: 2026-12-15-how-things-work-airline-fare-buckets
   - title: How the power grid keeps your lights on every second
   - title: How a city gets clean water to your tap
   - title: How GPS knows exactly where you are

@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-15-money-savings-vs-index-fund",
+  "pillar": "money",
+  "title": "Same $100 a month. $25K or $80K?",
+  "description": "Saving 100 dollars a month for 20 years puts in the same 24,000 dollars either way. Here's how much the account you choose changed the result, using the FDIC's savings rate and the S&P 500's 2006 to 2025 record.",
+  "tags": [
+    "compound interest",
+    "index funds",
+    "savings account",
+    "S&P 500",
+    "investing basics",
+    "personal finance",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "FRED (St. Louis Fed), National Rate: Savings (FDIC series SNDR), November 2026 = 0.39%: https://fred.stlouisfed.org/series/SNDR",
+    "Fidelity, S&P 500 average return (11% average annual total return, Jan 2006 to Dec 2025): https://www.fidelity.com/learning-center/trading-investing/sp-500-average-return"
+  ],
+  "scenes": [
+    {
+      "narration": "100 dollars a month for 20 years. Depending on where it sits, that's 25 thousand dollars, or about 80 thousand.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🐷",
+        "text": "$100 a month, 20 years"
+      }
+    },
+    {
+      "narration": "Either way, you put in the same 24 thousand.",
+      "visual": {
+        "type": "number",
+        "value": 24000,
+        "prefix": "$",
+        "label": "deposited over 240 months",
+        "emoji": "💵"
+      }
+    },
+    {
+      "narration": "The average U.S. savings account paid 0.39 percent in November 2026, per the FDIC.",
+      "visual": {
+        "type": "number",
+        "value": 0.39,
+        "decimals": 2,
+        "suffix": "%",
+        "label": "avg US savings rate, Nov 2026",
+        "emoji": "🏦"
+      }
+    },
+    {
+      "narration": "At that rate, you'd have about 25 thousand. Interest adds under a thousand dollars.",
+      "visual": {
+        "type": "text",
+        "text": "About $25,000",
+        "sub": "interest earned: under $1,000",
+        "emoji": "😐"
+      }
+    },
+    {
+      "narration": "The S&P 500 averaged about 11 percent a year from 2006 through 2025, dividends included, per Fidelity.",
+      "visual": {
+        "type": "chart",
+        "title": "Yearly return",
+        "labels": [
+          "Savings",
+          "S&P 500"
+        ],
+        "values": [
+          0.39,
+          11
+        ],
+        "fmt": "{}%",
+        "highlight": "S&P 500",
+        "source": "FDIC Nov 2026; Fidelity 2006-25"
+      }
+    },
+    {
+      "narration": "At 11 percent a year, the same deposits grow to roughly 80 thousand dollars.",
+      "visual": {
+        "type": "number",
+        "value": 80854,
+        "prefix": "$",
+        "label": "at 11% a year, 20 years",
+        "emoji": "📈"
+      }
+    },
+    {
+      "narration": "The catch: that stretch included the 2008 crash. Stocks can fall hard, and past returns aren't a promise.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🎢",
+        "text": "Not a promise"
+      }
+    },
+    {
+      "narration": "The gap is compounding: returns earning their own returns, for 240 months.",
+      "visual": {
+        "type": "text",
+        "text": "Returns on returns",
+        "sub": "that's the whole gap",
+        "emoji": "🔁"
+      }
+    }
+  ],
+  "thumbnail_text": "Same Money In",
+  "thumbnail_emoji": "🐷"
+}

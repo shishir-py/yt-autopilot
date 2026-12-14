@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-15-how-things-work-airline-fare-buckets",
+  "pillar": "how_things_work",
+  "title": "Why your airfare jumps: the letter on your ticket",
+  "description": "Airlines sell the same economy seat in lettered fare buckets, and the cheap ones close first. American Airlines put its gain from this system at 1.4 billion dollars in three years.",
+  "tags": ["airfare", "airlines", "flight prices", "fare classes", "revenue management", "travel", "shorts"],
+  "contains_synthetic_media": false,
+  "sources": [
+    "Smith, Leimkuhler and Darrow, Yield Management at American Airlines, Interfaces 22(1), 1992: https://ideas.repec.org/a/inm/orinte/v22y1992i1p8-31.html",
+    "Migflug Afterburner, How Airlines Price Tickets: Fare Classes, Buckets and Yield Management: https://migflug.com/afterburner/how-airlines-price-tickets-fare-classes-buckets-yield-management/",
+    "OAG, The Story of Airline Pricing Strategies: https://www.oag.com/blog/the-story-of-airline-pricing-strategies"
+  ],
+  "scenes": [
+    {"narration": "Two people in the same cabin, on the same flight, can pay very different prices. The reason is one letter on the ticket.",
+     "visual": {"type": "photo", "query": "airplane cabin seats", "fallback_text": "Same flight, different price", "fallback_emoji": "✈️"}, "on_screen": "Same seat, new price"},
+    {"narration": "Airlines split economy into booking classes, single letters like Y, B, M or Q. Each letter is a bucket of seats at one fare.",
+     "visual": {"type": "icon", "emoji": "🔤", "text": "Y  B  M  Q"}},
+    {"narration": "As the flight fills, the cheapest buckets close first. When one sells out, the lowest price jumps to the next letter up.",
+     "visual": {"type": "text", "text": "Cheap buckets close first", "sub": "then the price steps up", "emoji": "🪣"}},
+    {"narration": "But if sales are slow, the airline can reopen a cheaper bucket, and the price drops again.",
+     "visual": {"type": "icon", "emoji": "🔁", "text": "Buckets can reopen"}},
+    {"narration": "Software decides how many seats go in each bucket, holding some back for late bookers who pay more.",
+     "visual": {"type": "text", "text": "Seats held back", "sub": "for late, high-paying travellers", "emoji": "🧠"}},
+    {"narration": "American Airlines made this a science. Its system, called DINAMO, was fully running by 1988.",
+     "visual": {"type": "icon", "emoji": "🛫", "text": "DINAMO, 1988"}},
+    {"narration": "American estimated the benefit at 1.4 billion dollars over three years.",
+     "visual": {"type": "number", "value": 1.4, "decimals": 1, "prefix": "$", "suffix": "B", "label": "American's estimate, 3 years", "emoji": "💰"}},
+    {"narration": "So you're not really paying for a seat. You're paying for whichever bucket is still open when you click buy.",
+     "visual": {"type": "text", "text": "You buy a bucket", "sub": "not a seat", "emoji": "🎟️"}}
+  ],
+  "thumbnail_text": "Pick The Bucket",
+  "thumbnail_emoji": "✈️"
+}
