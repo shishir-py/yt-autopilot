@@ -8,6 +8,7 @@ money:
   - title: "Index funds vs savings accounts: what $100 a month becomes in 20 years"
     used: 2026-12-15-money-savings-vs-index-fund
   - title: The hidden economics of a $5 coffee
+    used: 2026-12-16-money-coffee-cost-breakdown
   - title: How buy now, pay later companies actually make money
   - title: Why rent keeps rising faster than wages
   - title: How a 401(k) match works and why it's the best return you'll ever get
@@ -29,6 +30,7 @@ ai_tech:
   - title: Why AI needs so much electricity, in real numbers
     used: 2026-12-15-ai-tech-ai-electricity-numbers
   - title: How your phone's face unlock works
+    used: 2026-12-16-ai-tech-face-unlock-dots
   - title: What a data center really is, and why towns are fighting over them
   - title: How spam filters learned to read your email
   - title: "Why chatbots sometimes make things up (hallucinations), explained simply"
@@ -49,6 +51,7 @@ how_things_work:
   - title: How airlines decide what your ticket costs
     used: 2026-12-15-how-things-work-airline-fare-buckets
   - title: How the power grid keeps your lights on every second
+    used: 2026-12-16-how-things-work-grid-60-hertz
   - title: How a city gets clean water to your tap
   - title: How GPS knows exactly where you are
   - title: "How an airplane's black box survives a crash"

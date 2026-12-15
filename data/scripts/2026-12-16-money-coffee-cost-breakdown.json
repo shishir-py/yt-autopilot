@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-16-money-coffee-cost-breakdown",
+  "pillar": "money",
+  "title": "Your €3.50 coffee: the café keeps 26 cents",
+  "description": "An Irish café owner itemised every cent of a 3.50 euro coffee. The beans are a small slice; wages, tax and rent are most of the price.",
+  "tags": [
+    "coffee prices",
+    "cost breakdown",
+    "small business",
+    "cafe economics",
+    "inflation",
+    "personal finance",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "The Irish Times, Here's how the cost of your 'expensive' cup of coffee breaks down (May 2024, figures from cafe owner Jamie O'Connell): https://www.irishtimes.com/food/drink/2024/05/26/heres-how-the-cost-of-your-expensive-cup-of-coffee-breaks-down",
+    "Toast, How to price coffee (labor about 30% of revenue): https://pos.toasttab.com/blog/on-the-line/how-to-price-coffee"
+  ],
+  "scenes": [
+    {
+      "narration": "In a 3 euro 50 coffee, the beans cost just 41 cents. So where does the rest go?",
+      "visual": {
+        "type": "icon",
+        "emoji": "☕",
+        "text": "€3.50 coffee"
+      }
+    },
+    {
+      "narration": "An Irish café owner itemised every cent for the Irish Times in 2024.",
+      "visual": {
+        "type": "text",
+        "text": "Every cent, itemised",
+        "sub": "Irish café, 2024",
+        "emoji": "🧾"
+      }
+    },
+    {
+      "narration": "The biggest cost isn't coffee. It's staff wages: 1 euro 19, about a third of the price.",
+      "visual": {
+        "type": "number",
+        "value": 119,
+        "suffix": "c",
+        "label": "staff wages per cup",
+        "emoji": "🧑‍🍳"
+      }
+    },
+    {
+      "narration": "Then VAT at 47 cents, beans at 41, and rent at 21.",
+      "visual": {
+        "type": "chart",
+        "title": "Cost per cup",
+        "labels": [
+          "Wages",
+          "VAT",
+          "Beans",
+          "Rent"
+        ],
+        "values": [
+          119,
+          47,
+          41,
+          21
+        ],
+        "fmt": "{}c",
+        "highlight": "Beans",
+        "source": "Irish Times, 2024"
+      }
+    },
+    {
+      "narration": "Add milk, the cup, power, repairs and loan payments, and costs reach 3 euro 20.",
+      "visual": {
+        "type": "number",
+        "value": 3.2,
+        "decimals": 2,
+        "prefix": "€",
+        "label": "total cost per cup",
+        "emoji": "📦"
+      }
+    },
+    {
+      "narration": "After corporation tax, the café keeps about 26 cents. That's under 8 percent.",
+      "visual": {
+        "type": "number",
+        "value": 26,
+        "suffix": "c",
+        "label": "profit per cup",
+        "emoji": "🪙"
+      }
+    },
+    {
+      "narration": "And in the US, restaurant software firm Toast says labor typically runs about 30 percent of revenue.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🇺🇸",
+        "text": "Labor: about 30% of revenue"
+      }
+    },
+    {
+      "narration": "So the markup is real. But most of it pays the barista, not the bean.",
+      "visual": {
+        "type": "text",
+        "text": "You pay for people",
+        "sub": "not the beans",
+        "emoji": "🫘"
+      }
+    }
+  ],
+  "thumbnail_text": "Not The Beans",
+  "thumbnail_emoji": "☕"
+}

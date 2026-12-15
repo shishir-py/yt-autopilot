@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-16-how-things-work-grid-60-hertz",
+  "pillar": "how_things_work",
+  "title": "Texas was 4 minutes from losing its whole grid",
+  "description": "The power grid has to match supply and demand moment to moment, and frequency is how you can tell. In February 2021 it nearly failed in Texas.",
+  "tags": [
+    "power grid",
+    "electricity",
+    "texas blackout",
+    "ercot",
+    "60 hertz",
+    "how things work",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "Texas Public Radio, Texas power grid was 4 minutes and 37 seconds away from collapsing (Feb 2021): https://www.tpr.org/environment/2021-02-24/texas-power-grid-was-4-minutes-and-37-seconds-away-from-collapsing-heres-how-it-happened",
+    "S&P Global, ERCOT lost almost half of generation capacity in storm, causing 20 GW load shed (Feb 2021): https://www.spglobal.com/commodity-insights/en/news-research/latest-news/electric-power/022421-ercot-lost-almost-half-of-generation-capacity-in-storm-causing-20-gw-load-shed"
+  ],
+  "scenes": [
+    {
+      "narration": "In February 2021, Texas came 4 minutes and 37 seconds from a grid collapse that could have lasted weeks.",
+      "visual": {
+        "type": "icon",
+        "emoji": "⚡",
+        "text": "4 min 37 s from collapse"
+      }
+    },
+    {
+      "narration": "The warning sign was a number you never see: 60 hertz, the steady rhythm of the power in your walls.",
+      "visual": {
+        "type": "number",
+        "value": 60,
+        "suffix": " Hz",
+        "label": "normal grid frequency",
+        "emoji": "🔌"
+      }
+    },
+    {
+      "narration": "Power plants have to keep up with what everyone uses, moment to moment. When supply falls short, that frequency drops.",
+      "visual": {
+        "type": "text",
+        "text": "Supply must match demand",
+        "sub": "moment to moment",
+        "emoji": "⚖️"
+      }
+    },
+    {
+      "narration": "That night, freezing weather knocked out about a third of the state's generating capacity.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🥶",
+        "text": "A third of power, gone"
+      }
+    },
+    {
+      "narration": "Frequency fell to about 59.3 hertz. Grid operator ERCOT says 9 minutes below 59.4 triggers cascading failure.",
+      "visual": {
+        "type": "number",
+        "value": 59.3,
+        "decimals": 1,
+        "suffix": " Hz",
+        "label": "lowest point, Feb 15",
+        "emoji": "📉"
+      }
+    },
+    {
+      "narration": "It stayed under that line for 4 minutes and 23 seconds.",
+      "visual": {
+        "type": "chart",
+        "title": "Seconds below 59.4 Hz",
+        "labels": [
+          "Actual",
+          "Limit"
+        ],
+        "values": [
+          263,
+          540
+        ],
+        "fmt": "{}s",
+        "highlight": "Actual",
+        "source": "ERCOT via TPR"
+      }
+    },
+    {
+      "narration": "Operators saved it with rolling blackouts, cutting as much as 20 gigawatts of demand.",
+      "visual": {
+        "type": "number",
+        "value": 20,
+        "suffix": " GW",
+        "label": "demand cut by blackouts",
+        "emoji": "🔦"
+      }
+    },
+    {
+      "narration": "Those outages were miserable. But they were the grid choosing dark homes over a total collapse.",
+      "visual": {
+        "type": "text",
+        "text": "Dark on purpose",
+        "sub": "to save the whole grid",
+        "emoji": "💡"
+      }
+    }
+  ],
+  "thumbnail_text": "Minutes From Dark",
+  "thumbnail_emoji": "⚡"
+}

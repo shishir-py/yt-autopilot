@@ -71,6 +71,30 @@
       "slot": null,
       "made_at": "2026-12-14T23:37:00+00:00",
       "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-16-ai-tech-face-unlock-dots",
+      "title": "Face unlock fires 30,000 dots at your face",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2026-12-15T23:31:41+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-16-how-things-work-grid-60-hertz",
+      "title": "Texas was 4 minutes from losing its whole grid",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2026-12-15T23:32:21+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-16-money-coffee-cost-breakdown",
+      "title": "Your €3.50 coffee: the café keeps 26 cents",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2026-12-15T23:33:00+00:00",
+      "status": "delivered_for_manual_posting"
     }
   ]
 }

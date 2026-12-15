@@ -1,0 +1,103 @@
+{
+  "id": "2026-12-16-ai-tech-face-unlock-dots",
+  "pillar": "ai_tech",
+  "title": "Face unlock fires 30,000 dots at your face",
+  "description": "Face ID doesn't look at a photo of you. It projects invisible infrared dots, builds a 3D map of your face, and lets a neural network do the matching.",
+  "tags": [
+    "face id",
+    "face unlock",
+    "how it works",
+    "iphone",
+    "neural network",
+    "biometrics",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "Apple, Face ID Security Guide (November 2017): https://apple.com/business-docs/FaceID_Security_Guide.pdf",
+    "Apple Support, About Face ID advanced technology: https://support.apple.com/102381"
+  ],
+  "scenes": [
+    {
+      "narration": "When an iPhone unlocks with your face, it fires over 30 thousand invisible dots at you.",
+      "visual": {
+        "type": "icon",
+        "emoji": "📱",
+        "text": "30,000+ invisible dots"
+      }
+    },
+    {
+      "narration": "That's from Apple's 2017 Face ID security guide. The dots are infrared, invisible to your eyes.",
+      "visual": {
+        "type": "text",
+        "text": "Infrared dots",
+        "sub": "invisible to your eyes",
+        "emoji": "🔴"
+      }
+    },
+    {
+      "narration": "A camera reads where they land and builds a 3D depth map of your face.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🗺️",
+        "text": "3D depth map"
+      }
+    },
+    {
+      "narration": "A neural network compares that map to your saved face. Apple trained it on over a billion images.",
+      "visual": {
+        "type": "number",
+        "value": 1,
+        "suffix": "B+",
+        "label": "training images",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "narration": "Because it measures depth, a flat photo shouldn't fool it. It also checks your eyes are open.",
+      "visual": {
+        "type": "text",
+        "text": "A photo won't work",
+        "sub": "it checks depth and attention",
+        "emoji": "👀"
+      }
+    },
+    {
+      "narration": "Apple puts the odds of a stranger unlocking it at 1 in a million. Touch ID was 1 in 50 thousand.",
+      "visual": {
+        "type": "chart",
+        "title": "Stranger odds: 1 in...",
+        "labels": [
+          "Touch ID",
+          "Face ID"
+        ],
+        "values": [
+          50000,
+          1000000
+        ],
+        "fmt": "{:,.0f}",
+        "highlight": "Face ID",
+        "source": "Apple, 2017"
+      }
+    },
+    {
+      "narration": "The catch: those odds get worse for twins, siblings, and kids under 13.",
+      "visual": {
+        "type": "icon",
+        "emoji": "👯",
+        "text": "Twins can fool it"
+      }
+    },
+    {
+      "narration": "So it isn't recognizing a picture of you. It's measuring the shape of your face.",
+      "visual": {
+        "type": "text",
+        "text": "It measures shape",
+        "sub": "not your photo",
+        "emoji": "📐"
+      }
+    }
+  ],
+  "thumbnail_text": "You Can't See It",
+  "thumbnail_emoji": "👀"
+}
