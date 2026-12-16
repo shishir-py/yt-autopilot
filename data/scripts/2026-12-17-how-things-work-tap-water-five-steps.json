@@ -1,0 +1,102 @@
+{
+  "id": "2026-12-17-how-things-work-tap-water-five-steps",
+  "pillar": "how_things_work",
+  "title": "How a muddy river becomes your tap water",
+  "description": "Cities clean drinking water in five steps, starting by gluing the dirt together on purpose. Then it has to survive the pipes.",
+  "tags": [
+    "tap water",
+    "water treatment",
+    "drinking water",
+    "infrastructure",
+    "how it works",
+    "science",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "CDC, How Water Treatment Works: https://cdc.gov/drinking-water/about/how-water-treatment-works.html",
+    "ASCE, 2025 Report Card for America's Infrastructure, Drinking Water: https://infrastructurereportcard.org/wp-content/uploads/2025/03/Drinking-Water.pdf"
+  ],
+  "scenes": [
+    {
+      "narration": "Your tap water may have started in a muddy river. The first step to clean it? Make the dirt stick together.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🚰",
+        "text": "Muddy river to tap"
+      }
+    },
+    {
+      "narration": "Step one, coagulation. Workers add chemicals, like aluminum or iron salts, that bind tiny bits of dirt.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🧪",
+        "text": "1. Coagulation"
+      }
+    },
+    {
+      "narration": "Step two, flocculation. Gentle mixing turns those specks into heavier clumps called flocs.",
+      "visual": {
+        "type": "text",
+        "text": "2. Clumping",
+        "sub": "flocculation",
+        "emoji": "🌀"
+      }
+    },
+    {
+      "narration": "Step three, sedimentation. The heavy flocs sink, and clearer water moves on from the top.",
+      "visual": {
+        "type": "icon",
+        "emoji": "⬇️",
+        "text": "3. Sedimentation"
+      }
+    },
+    {
+      "narration": "Step four, filtration. Sand, gravel or charcoal catch germs, dust and bad smells.",
+      "visual": {
+        "type": "text",
+        "text": "4. Filters",
+        "sub": "sand, gravel, charcoal",
+        "emoji": "🏖️"
+      }
+    },
+    {
+      "narration": "Step five, disinfection. Chlorine or chloramine kills the germs that are left.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🦠",
+        "text": "5. Disinfection"
+      }
+    },
+    {
+      "narration": "Then the water travels through more than 2 million miles of underground pipe in the US.",
+      "visual": {
+        "type": "number",
+        "value": 2,
+        "suffix": "M+",
+        "label": "miles of US water pipe",
+        "emoji": "🛠️"
+      }
+    },
+    {
+      "narration": "And those pipes break about 240,000 times a year. That's roughly one break every two minutes.",
+      "visual": {
+        "type": "number",
+        "value": 240000,
+        "label": "water main breaks a year",
+        "emoji": "💥"
+      }
+    },
+    {
+      "narration": "So cleaning the water is the easy part. The hard part is the trip.",
+      "visual": {
+        "type": "text",
+        "text": "The trip is harder",
+        "sub": "than the cleaning",
+        "emoji": "🚰"
+      }
+    }
+  ],
+  "thumbnail_text": "Dirt Glue",
+  "thumbnail_emoji": "🚰"
+}

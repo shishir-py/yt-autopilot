@@ -95,6 +95,30 @@
       "slot": null,
       "made_at": "2026-12-15T23:33:00+00:00",
       "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-17-ai-tech-spam-filter-word-odds",
+      "title": "How your spam filter learned to read email",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2026-12-16T23:32:43+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-17-money-bnpl-who-pays",
+      "title": "Pay in 4 with zero interest? The store pays the lender",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2026-12-16T23:34:28+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-17-how-things-work-tap-water-five-steps",
+      "title": "How a muddy river becomes your tap water",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2026-12-16T23:35:48+00:00",
+      "status": "delivered_for_manual_posting"
     }
   ]
 }

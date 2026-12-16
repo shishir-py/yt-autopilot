@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-17-ai-tech-spam-filter-word-odds",
+  "pillar": "ai_tech",
+  "title": "How your spam filter learned to read email",
+  "description": "In 2002 a programmer showed that scoring every word for how spammy it is beats hand-written rules. Gmail's filters today still learn from the words.",
+  "tags": ["spam filter", "Bayesian filter", "email", "Gmail", "machine learning", "how tech works", "shorts"],
+  "contains_synthetic_media": false,
+  "sources": [
+    "Paul Graham, A Plan for Spam (August 2002): https://www.paulgraham.com/spam.html",
+    "Google Keyword blog, Email scams surge over the holiday, here's how Gmail keeps you safe (Dec 18, 2024): https://blog.google/products/gmail/gmail-holidays-2024-spam-scam/"
+  ],
+  "scenes": [
+    {"narration": "In 2002, one programmer beat spam with an old rule of probability.",
+     "visual": {"type": "icon", "emoji": "📧", "text": "2002: spam vs. math"}},
+    {"narration": "In an essay called A Plan for Spam, Paul Graham gave every word a score: how often it shows up in spam versus real mail.",
+     "visual": {"type": "text", "text": "Every word gets a score", "sub": "A Plan for Spam, 2002", "emoji": "🔤"}},
+    {"narration": "He trained it on about 4,000 spam emails and 4,000 good ones.",
+     "visual": {"type": "number", "value": 4000, "label": "spam emails to learn from", "emoji": "📥"}},
+    {"narration": "For each new email, the filter picks the 15 most telling words and combines their odds.",
+     "visual": {"type": "icon", "emoji": "🔍", "text": "15 most telling words"}},
+    {"narration": "Old rules were blunt. Just flagging the word click caught under 80 percent of spam.",
+     "visual": {"type": "chart", "title": "Spam caught", "labels": ["Rule", "Scores"], "values": [79.7, 99.5], "fmt": "{}%", "highlight": "Scores", "source": "Paul Graham, 2002"}},
+    {"narration": "Word scores missed fewer than 5 spams in 1,000, and flagged zero good emails.",
+     "visual": {"type": "text", "text": "Under 5 in 1,000 missed", "sub": "zero false alarms", "emoji": "🎯"}},
+    {"narration": "As of a December 2024 post, Google says Gmail blocks over 99.9 percent of spam, phishing and malware.",
+     "visual": {"type": "number", "value": 99.9, "decimals": 1, "suffix": "%", "label": "spam blocked by Gmail", "emoji": "🛡️"}},
+    {"narration": "Its newest helper is a large language model trained on spam and scams. Same idea: your inbox plays the odds.",
+     "visual": {"type": "icon", "emoji": "🤖", "text": "It plays the odds"}}
+  ],
+  "thumbnail_text": "Words Have Odds",
+  "thumbnail_emoji": "📧"
+}

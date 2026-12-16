@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-17-money-bnpl-who-pays",
+  "pillar": "money",
+  "title": "Pay in 4 with zero interest? The store pays the lender",
+  "description": "Buy now, pay later loans charge you no interest, so how do the lenders make money? US regulator data shows most of it comes from the shop, not from late fees.",
+  "tags": ["buy now pay later", "BNPL", "pay in 4", "how companies make money", "personal finance", "shopping", "shorts"],
+  "contains_synthetic_media": false,
+  "sources": [
+    "CFPB, Buy Now, Pay Later: Market Trends and Consumer Impacts (Sept 2022, 2021 data on merchant fees and lender revenue): https://files.consumerfinance.gov/f/documents/cfpb_buy-now-pay-later-market-trends-consumer-impacts_report_2022-09.pdf",
+    "CFPB, The Buy Now, Pay Later Market (Dec 2025, 2023 loan counts and late fees): https://files.consumerfinance.gov/f/documents/cfpb_bnpl-market-report_2025-12.pdf"
+  ],
+  "scenes": [
+    {"narration": "Pay in 4, zero interest. So who pays the lender? Mostly, the store does.",
+     "visual": {"type": "icon", "emoji": "🛍️", "text": "Pay in 4, 0% interest"}},
+    {"narration": "When you split a purchase, the shop hands the lender a cut of the sale, called a merchant discount fee.",
+     "visual": {"type": "text", "text": "The store pays a cut", "sub": "merchant discount fee", "emoji": "🏪"}},
+    {"narration": "The US consumer watchdog, the CFPB, found that fee averaged about 3 percent of each sale in 2021.",
+     "visual": {"type": "number", "value": 3.08, "decimals": 2, "suffix": "%", "label": "average store fee, 2021", "emoji": "🧾"}},
+    {"narration": "That's roughly 3 dollars on every 100 dollar order, before you've paid a cent.",
+     "visual": {"type": "icon", "emoji": "💵", "text": "About $3 per $100 order"}},
+    {"narration": "Those store fees made up 62 percent of the lenders' revenue. Late fees? Just 7 percent.",
+     "visual": {"type": "chart", "title": "Lender revenue, 2021", "labels": ["Stores", "Late fees"], "values": [62, 7], "fmt": "{}%", "highlight": "Stores", "source": "CFPB, 2022"}},
+    {"narration": "By 2023, six big lenders made 336 million of these loans in a single year.",
+     "visual": {"type": "number", "value": 336, "suffix": "M", "label": "BNPL loans in 2023", "emoji": "📈"}},
+    {"narration": "And among lenders that charge late fees, only about 4 percent of loans got one.",
+     "visual": {"type": "text", "text": "4.1% got a late fee", "sub": "2023, CFPB data", "emoji": "⏰"}},
+    {"narration": "So zero interest isn't free money. The store is quietly paying for your split.",
+     "visual": {"type": "icon", "emoji": "🤝", "text": "The store pays"}}
+  ],
+  "thumbnail_text": "Shops Pay It",
+  "thumbnail_emoji": "🛍️"
+}
