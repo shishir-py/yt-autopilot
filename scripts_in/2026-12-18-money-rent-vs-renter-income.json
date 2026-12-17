@@ -1,0 +1,105 @@
+{
+  "id": "2026-12-18-money-rent-vs-renter-income",
+  "pillar": "money",
+  "title": "Rent rose 30%. Renters' pay rose 9%.",
+  "description": "Since 2001, US rents have grown more than three times faster than renters' incomes, even after inflation. Here's what Harvard's housing researchers found.",
+  "tags": [
+    "rent",
+    "renting",
+    "housing costs",
+    "cost of living",
+    "personal finance",
+    "housing crisis",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "Harvard Joint Center for Housing Studies, Six Takeaways from America's Rental Housing 2026: https://jchs.harvard.edu/blog/six-takeaways-americas-rental-housing-2026",
+    "NLIHC, Joint Center for Housing Studies rental housing report finds worsening affordability (March 2026): https://nlihc.org/resource/joint-center-housing-studies-rental-housing-report-finds-worsening-affordability-despite"
+  ],
+  "scenes": [
+    {
+      "narration": "Since 2001, American rents have grown more than three times faster than renters' paychecks, even after inflation.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🏠",
+        "text": "Rent vs paychecks"
+      }
+    },
+    {
+      "narration": "Harvard's housing researchers found that from 2001 to 2024, renter incomes rose 9 percent. Rents rose 30 percent.",
+      "visual": {
+        "type": "chart",
+        "title": "Real growth, 2001-2024",
+        "labels": [
+          "Rent",
+          "Income"
+        ],
+        "values": [
+          30,
+          9
+        ],
+        "fmt": "+{}%",
+        "highlight": "Rent",
+        "source": "Harvard JCHS, 2026"
+      }
+    },
+    {
+      "narration": "That gap adds up. In 2024, a record 22.7 million renter households spent more than 30 percent of their income on housing.",
+      "visual": {
+        "type": "number",
+        "value": 22.7,
+        "decimals": 1,
+        "suffix": "M",
+        "label": "cost-burdened renters, 2024",
+        "emoji": "🧾"
+      }
+    },
+    {
+      "narration": "That's 49 percent, almost half of all renters.",
+      "visual": {
+        "type": "text",
+        "text": "Almost half",
+        "sub": "49% of renter households",
+        "emoji": "🏘️"
+      }
+    },
+    {
+      "narration": "For lower-income renters, the money left after paying for housing has fallen 60 percent since 2001, to a record low.",
+      "visual": {
+        "type": "number",
+        "value": 60,
+        "suffix": "%",
+        "label": "drop in money left over",
+        "emoji": "💸"
+      }
+    },
+    {
+      "narration": "Why? Harvard points to high building costs, and more higher-income households choosing to rent.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🏗️",
+        "text": "Costly to build"
+      }
+    },
+    {
+      "narration": "Rent growth has been near zero since mid-2023. But that doesn't erase a twenty-year gap.",
+      "visual": {
+        "type": "text",
+        "text": "Flat since 2023",
+        "sub": "the gap is still there",
+        "emoji": "📉"
+      }
+    },
+    {
+      "narration": "So if rent feels heavier than it used to, it is. Thirty versus nine.",
+      "visual": {
+        "type": "icon",
+        "emoji": "⚖️",
+        "text": "30% vs 9%"
+      }
+    }
+  ],
+  "thumbnail_text": "The Gap Grew",
+  "thumbnail_emoji": "🏠"
+}

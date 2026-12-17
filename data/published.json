@@ -119,6 +119,30 @@
       "slot": null,
       "made_at": "2026-12-16T23:35:48+00:00",
       "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-18-ai-tech-why-chatbots-guess",
+      "title": "Why chatbots make things up: we graded them wrong",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2026-12-17T23:32:06+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-18-money-rent-vs-renter-income",
+      "title": "Rent rose 30%. Renters' pay rose 9%.",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2026-12-17T23:34:58+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-18-how-things-work-gps-einstein-clocks",
+      "title": "Without Einstein, GPS would be 10 km off daily",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2026-12-17T23:35:40+00:00",
+      "status": "delivered_for_manual_posting"
     }
   ]
 }

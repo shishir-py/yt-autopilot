@@ -1,0 +1,102 @@
+{
+  "id": "2026-12-18-ai-tech-why-chatbots-guess",
+  "pillar": "ai_tech",
+  "title": "Why chatbots make things up: we graded them wrong",
+  "description": "AI hallucinations aren't a mystery. OpenAI researchers showed in 2025 that most AI tests reward a confident guess over saying 'I don't know'.",
+  "tags": [
+    "AI hallucinations",
+    "chatbot",
+    "ChatGPT",
+    "artificial intelligence",
+    "how AI works",
+    "tech explained",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "OpenAI, Why language models hallucinate (Sept 5, 2025): https://openai.com/index/why-language-models-hallucinate/",
+    "Kalai, Nachum, Vempala, Zhang, Why Language Models Hallucinate, arXiv:2509.04664 (Sept 2025): https://arxiv.org/abs/2509.04664"
+  ],
+  "scenes": [
+    {
+      "narration": "Why do chatbots make things up? Because we trained them like students who never leave a test blank.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🤖",
+        "text": "Confidently wrong"
+      }
+    },
+    {
+      "narration": "Most AI benchmarks only count right answers. Saying I don't know scores zero, exactly like a wrong answer.",
+      "visual": {
+        "type": "text",
+        "text": "Blank = wrong",
+        "sub": "on most AI tests",
+        "emoji": "📝"
+      }
+    },
+    {
+      "narration": "So guessing always looks smarter. A lucky guess earns points. Honesty never does.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🎯",
+        "text": "Guessing pays"
+      }
+    },
+    {
+      "narration": "OpenAI showed this in September 2025. On a fact quiz, its older o4-mini model was wrong 75 percent of the time.",
+      "visual": {
+        "type": "chart",
+        "title": "Wrong answers, fact quiz",
+        "labels": [
+          "o4-mini",
+          "GPT-5 mini"
+        ],
+        "values": [
+          75,
+          26
+        ],
+        "fmt": "{}%",
+        "highlight": "o4-mini",
+        "source": "OpenAI, 2025"
+      }
+    },
+    {
+      "narration": "A newer GPT-5 thinking mini model said I don't know 52 percent of the time. Its error rate? 26 percent.",
+      "visual": {
+        "type": "number",
+        "value": 52,
+        "suffix": "%",
+        "label": "said I don't know",
+        "emoji": "🤷"
+      }
+    },
+    {
+      "narration": "The twist? Their accuracy was nearly the same, 24 versus 22 percent. The older model just guessed more.",
+      "visual": {
+        "type": "text",
+        "text": "24% vs 22% right",
+        "sub": "almost the same",
+        "emoji": "🔍"
+      }
+    },
+    {
+      "narration": "The researchers' fix: change the scoring, so a confident wrong answer costs more than admitting uncertainty.",
+      "visual": {
+        "type": "icon",
+        "emoji": "⚖️",
+        "text": "Punish bad guesses"
+      }
+    },
+    {
+      "narration": "So hallucinations aren't magic. Models guess because we rewarded guessing.",
+      "visual": {
+        "type": "text",
+        "text": "We rewarded it",
+        "emoji": "🧠"
+      }
+    }
+  ],
+  "thumbnail_text": "Guessing Pays",
+  "thumbnail_emoji": "🤖"
+}

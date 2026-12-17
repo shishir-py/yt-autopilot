@@ -12,6 +12,7 @@ money:
   - title: How buy now, pay later companies actually make money
     used: 2026-12-17-money-bnpl-who-pays
   - title: Why rent keeps rising faster than wages
+    used: 2026-12-18-money-rent-vs-renter-income
   - title: How a 401(k) match works and why it's the best return you'll ever get
   - title: "Why gift cards are a quiet goldmine for retailers (unspent balances)"
   - title: "How the 'minimum payment' on a credit card is calculated, and how long it takes to clear"
@@ -36,6 +37,7 @@ ai_tech:
   - title: How spam filters learned to read your email
     used: 2026-12-17-ai-tech-spam-filter-word-odds
   - title: "Why chatbots sometimes make things up (hallucinations), explained simply"
+    used: 2026-12-18-ai-tech-why-chatbots-guess
   - title: "How a QR code still works when part of it is torn"
   - title: "Why your phone battery wears out, and what the percentage really measures"
   - title: "How noise-cancelling headphones create silence with sound"
@@ -57,6 +59,7 @@ how_things_work:
   - title: How a city gets clean water to your tap
     used: 2026-12-17-how-things-work-tap-water-five-steps
   - title: How GPS knows exactly where you are
+    used: 2026-12-18-how-things-work-gps-einstein-clocks
   - title: "How an airplane's black box survives a crash"
   - title: "Why ships don't sink even though they're made of steel"
   - title: "How a microwave heats food from the inside... or doesn't"

@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-18-how-things-work-gps-einstein-clocks",
+  "pillar": "how_things_work",
+  "title": "Without Einstein, GPS would be 10 km off daily",
+  "description": "GPS satellite clocks run 38 microseconds a day fast because of relativity. Here's why that matters and how engineers fixed it.",
+  "tags": [
+    "GPS",
+    "how GPS works",
+    "relativity",
+    "Einstein",
+    "satellites",
+    "science explained",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "Ohio State University (Richard Pogge), Real-World Relativity: The GPS Navigation System: https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps",
+    "GPS.gov, GPS Space Segment: https://www.gps.gov/systems/gps/space"
+  ],
+  "scenes": [
+    {
+      "narration": "Without Einstein's relativity, your phone's map would drift about 10 kilometers off. Every single day.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🛰️",
+        "text": "GPS needs Einstein"
+      }
+    },
+    {
+      "narration": "GPS satellites orbit about 20,000 kilometers up, moving at roughly 14,000 kilometers an hour.",
+      "visual": {
+        "type": "number",
+        "value": 20000,
+        "suffix": " km",
+        "label": "up in orbit",
+        "emoji": "🛰️"
+      }
+    },
+    {
+      "narration": "Your phone finds itself by comparing time signals from at least four of them. So everything depends on their clocks.",
+      "visual": {
+        "type": "text",
+        "text": "It's all timing",
+        "sub": "4+ satellites",
+        "emoji": "⏱️"
+      }
+    },
+    {
+      "narration": "Because they move so fast, their clocks fall behind ours by about 7 microseconds a day.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🚀",
+        "text": "Speed: 7 behind"
+      }
+    },
+    {
+      "narration": "But up there, Earth's gravity is weaker, so their clocks run ahead by about 45 microseconds a day.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🌍",
+        "text": "Gravity: 45 ahead"
+      }
+    },
+    {
+      "narration": "Net result: satellite clocks gain about 38 microseconds every day.",
+      "visual": {
+        "type": "number",
+        "value": 38,
+        "label": "microseconds fast per day",
+        "emoji": "⏰"
+      }
+    },
+    {
+      "narration": "That sounds tiny, but GPS needs timing accurate to 20 to 30 billionths of a second.",
+      "visual": {
+        "type": "text",
+        "text": "Under 30 ns",
+        "sub": "billionths of a second",
+        "emoji": "🎯"
+      }
+    },
+    {
+      "narration": "So engineers built the satellite clocks to tick slightly slower before launch. Einstein, quietly keeping you on the map.",
+      "visual": {
+        "type": "icon",
+        "emoji": "📍",
+        "text": "Fixed before launch"
+      }
+    }
+  ],
+  "thumbnail_text": "Clocks Run Fast",
+  "thumbnail_emoji": "🛰️"
+}
