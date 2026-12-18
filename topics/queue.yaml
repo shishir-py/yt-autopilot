@@ -14,6 +14,7 @@ money:
   - title: Why rent keeps rising faster than wages
     used: 2026-12-18-money-rent-vs-renter-income
   - title: How a 401(k) match works and why it's the best return you'll ever get
+    used: 2026-12-19-money-401k-match-formula
   - title: "Why gift cards are a quiet goldmine for retailers (unspent balances)"
   - title: "How the 'minimum payment' on a credit card is calculated, and how long it takes to clear"
   - title: "Why stores end prices in .99"
@@ -39,6 +40,7 @@ ai_tech:
   - title: "Why chatbots sometimes make things up (hallucinations), explained simply"
     used: 2026-12-18-ai-tech-why-chatbots-guess
   - title: "How a QR code still works when part of it is torn"
+    used: 2026-12-19-ai-tech-torn-qr-code-scans
   - title: "Why your phone battery wears out, and what the percentage really measures"
   - title: "How noise-cancelling headphones create silence with sound"
   - title: "How a deepfake detector looks for clues"
@@ -47,6 +49,16 @@ ai_tech:
   - title: "Why AI image generators struggled with hands and text"
   - title: "How your phone knows which way is up"
   - title: "What actually happens to a deleted file"
+  - title: "How two-factor codes on your phone are generated without internet"
+  - title: "Why your phone's camera takes better photos than its lens should allow"
+  - title: "How autocorrect guesses the word you meant"
+  - title: "How a captcha decides you're human"
+  - title: "Why streaming video uses less data than you'd think (compression)"
+  - title: "How contactless card payments work in under a second"
+  - title: "How robot vacuums map your home"
+  - title: "How voice assistants hear their wake word"
+  - title: "Why old USB sticks and SSDs slowly lose data"
+  - title: "How undersea internet cables carry most of the world's traffic"
 how_things_work:
   - title: How a container ship crosses the Pacific without getting lost
     used: 2026-12-13-how-things-work-ships-curve-toward-alaska
@@ -61,6 +73,7 @@ how_things_work:
   - title: How GPS knows exactly where you are
     used: 2026-12-18-how-things-work-gps-einstein-clocks
   - title: "How an airplane's black box survives a crash"
+    used: 2026-12-19-how-things-work-black-box-survives
   - title: "Why ships don't sink even though they're made of steel"
   - title: "How a microwave heats food from the inside... or doesn't"
   - title: "How a traffic light knows a car is waiting"
@@ -70,3 +83,13 @@ how_things_work:
   - title: "How a dam makes electricity"
   - title: "How barcodes at the supermarket work"
   - title: "How a refrigerator moves heat out of the box"
+  - title: "How a smoke detector senses smoke"
+  - title: "Why airplane windows are round"
+  - title: "How a toilet flushes without a pump"
+  - title: "How noise barriers on highways block sound"
+  - title: "How a zipper actually works"
+  - title: "How an escalator handrail keeps moving"
+  - title: "Why bridges have expansion joints"
+  - title: "How a thermostat keeps a room at one temperature"
+  - title: "How a parachute slows you down"
+  - title: "How tire treads stop cars from hydroplaning"

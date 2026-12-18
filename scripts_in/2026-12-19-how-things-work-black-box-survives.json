@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-19-how-things-work-black-box-survives",
+  "pillar": "how_things_work",
+  "title": "Why the black box survives when the plane doesn't",
+  "description": "Flight recorders must survive 3,400 G, a 1,100 degree fire and the deep sea. And they aren't even black.",
+  "tags": ["black box", "flight recorder", "aviation", "how planes work", "plane crash investigation", "science explained", "shorts"],
+  "contains_synthetic_media": false,
+  "sources": [
+    "NTSB, Cockpit Voice Recorders (CVR) and Flight Data Recorders (FDR): https://www.ntsb.gov/news/Pages/CVR_FDR.aspx",
+    "Australian Transport Safety Bureau, Black box flight recorders: https://www.atsb.gov.au/node/2244"
+  ],
+  "scenes": [
+    {"narration": "The black box is built to survive the crash that destroys the plane. And it isn't even black.",
+     "visual": {"type": "icon", "emoji": "✈️", "text": "Built to survive"}},
+    {"narration": "Flight recorders are painted bright orange, so searchers can spot them in the wreckage.",
+     "visual": {"type": "text", "text": "Bright orange", "sub": "easier to find", "emoji": "🟧"}},
+    {"narration": "The memory inside is built to survive an impact of 3,400 times the force of gravity.",
+     "visual": {"type": "number", "value": 3400, "suffix": " G", "label": "crash impact", "emoji": "💥"}},
+    {"narration": "Then a fire of 1,100 degrees Celsius, for at least 30 minutes.",
+     "visual": {"type": "icon", "emoji": "🔥", "text": "1,100°C fire"}},
+    {"narration": "They're mounted in the most survivable part of the plane, usually the tail.",
+     "visual": {"type": "text", "text": "In the tail", "sub": "safest spot on board", "emoji": "🛩️"}},
+    {"narration": "If the plane goes into the sea, they're rated to survive submerged at 20,000 feet.",
+     "visual": {"type": "number", "value": 20000, "suffix": " ft", "label": "under the sea", "emoji": "🌊"}},
+    {"narration": "And a beacon starts pinging when it touches water, for at least 30 days, so ships can listen for it.",
+     "visual": {"type": "icon", "emoji": "📡", "text": "Pings for 30 days"}},
+    {"narration": "So the box that survives almost anything is really a bright orange box that's hard to lose.",
+     "visual": {"type": "text", "text": "Orange, not black", "sub": "made to be found", "emoji": "📦"}}
+  ],
+  "thumbnail_text": "It's Orange",
+  "thumbnail_emoji": "✈️"
+}

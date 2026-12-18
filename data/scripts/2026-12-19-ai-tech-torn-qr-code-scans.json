@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-19-ai-tech-torn-qr-code-scans",
+  "pillar": "ai_tech",
+  "title": "Why a torn QR code still scans",
+  "description": "Every QR code carries hidden backup data. Here's the math that lets your phone read a scuffed or damaged code.",
+  "tags": ["QR code", "how QR codes work", "error correction", "Reed-Solomon", "tech explained", "technology", "shorts"],
+  "contains_synthetic_media": false,
+  "sources": [
+    "KEYENCE, What Is a QR Code?: https://www.keyence.com/resources/types-of-2d-codes_689112002.jsp",
+    "Scandit, How QR code personalization works: an in-depth look at QR code error correction: https://www.scandit.com/blog/how-qr-code-personalization-works-an-in-depth-look-at-qr-code-error-correction/"
+  ],
+  "scenes": [
+    {"narration": "Rip off part of a QR code, and your phone can often still read it. That's on purpose.",
+     "visual": {"type": "icon", "emoji": "📱", "text": "Torn, still works"}},
+    {"narration": "The QR code was developed in 1994 by the Japanese company Denso Wave.",
+     "visual": {"type": "text", "text": "Since 1994", "sub": "Denso Wave, Japan", "emoji": "🇯🇵"}},
+    {"narration": "Hidden inside every code is extra backup data, calculated with math called Reed-Solomon error correction.",
+     "visual": {"type": "icon", "emoji": "🧮", "text": "Backup data inside"}},
+    {"narration": "Codes come in four levels. The lowest can rebuild about 7 percent of damaged data. The highest, about 30 percent.",
+     "visual": {"type": "chart", "title": "Damage it can fix", "labels": ["L", "M", "Q", "H"], "values": [7, 15, 25, 30], "fmt": "{}%", "highlight": "H", "source": "KEYENCE"}},
+    {"narration": "The catch: more backup means a bigger, denser code, with less room for your actual data.",
+     "visual": {"type": "text", "text": "Safety costs space", "sub": "more backup, less data", "emoji": "⚖️"}},
+    {"narration": "Those three big squares in the corners do a different job. They tell the scanner where the code is and which way it's turned.",
+     "visual": {"type": "icon", "emoji": "🎯", "text": "Corners find it"}},
+    {"narration": "So when a scuffed code still scans, thank the backup math. Up to 30 percent can be damaged, and the message survives.",
+     "visual": {"type": "number", "value": 30, "suffix": "%", "label": "can be damaged", "emoji": "📱"}}
+  ],
+  "thumbnail_text": "Still Scans",
+  "thumbnail_emoji": "📱"
+}

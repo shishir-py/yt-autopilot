@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-19-money-401k-match-formula",
+  "pillar": "money",
+  "title": "What 'we match 50% up to 6%' really means",
+  "description": "The most common 401(k) match formula in Vanguard plans, explained with real numbers, and why your own contribution decides how much of it you get.",
+  "tags": ["401k", "401k match", "employer match", "retirement savings", "personal finance", "money explained", "shorts"],
+  "contains_synthetic_media": false,
+  "sources": [
+    "Vanguard, How America Saves 2026 (2025 plan data): https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf",
+    "Vanguard, New 401(k) match formulas can unlock retirement gains: https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/new-401k-match-formulas-can-unlock-retirement-gains.html"
+  ],
+  "scenes": [
+    {"narration": "Your employer's free money hides in one confusing sentence: we match 50 percent, up to 6 percent.",
+     "visual": {"type": "icon", "emoji": "🤝", "text": "50% up to 6%"}},
+    {"narration": "It means for every dollar you put in, they add 50 cents, but only on the first 6 percent of your pay.",
+     "visual": {"type": "text", "text": "$1 in, 50 cents added", "sub": "on the first 6% of pay", "emoji": "💵"}},
+    {"narration": "Earn 50,000 dollars and put in 6 percent. That's 3,000, and they add 1,500.",
+     "visual": {"type": "chart", "title": "On a $50,000 salary", "labels": ["You", "Employer"], "values": [3000, 1500], "fmt": "${}", "highlight": "Employer", "source": "Example math"}},
+    {"narration": "Put in only 3 percent, and they add just 750. The other 750 is never paid.",
+     "visual": {"type": "number", "value": 750, "prefix": "$", "label": "match never paid", "emoji": "💸"}},
+    {"narration": "Vanguard says this is the most common match formula in its plans. The average promised match is 4.7 percent of pay.",
+     "visual": {"type": "number", "value": 4.7, "suffix": "%", "label": "average promised match", "emoji": "🏦"}},
+    {"narration": "That full 1,500 is like a 3 percent raise, paid into your retirement account.",
+     "visual": {"type": "icon", "emoji": "📈", "text": "Like a 3% raise"}},
+    {"narration": "So the number that matters isn't the match. It's how much you have to put in to get all of it.",
+     "visual": {"type": "text", "text": "Read the formula", "sub": "what you put in decides", "emoji": "🔎"}}
+  ],
+  "thumbnail_text": "Get It All",
+  "thumbnail_emoji": "💵"
+}

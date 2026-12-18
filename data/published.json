@@ -143,6 +143,30 @@
       "slot": null,
       "made_at": "2026-12-17T23:35:40+00:00",
       "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-19-ai-tech-torn-qr-code-scans",
+      "title": "Why a torn QR code still scans",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2026-12-18T23:31:51+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-19-how-things-work-black-box-survives",
+      "title": "Why the black box survives when the plane doesn't",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2026-12-18T23:32:18+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-19-money-401k-match-formula",
+      "title": "What 'we match 50% up to 6%' really means",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2026-12-18T23:32:46+00:00",
+      "status": "delivered_for_manual_posting"
     }
   ]
 }
