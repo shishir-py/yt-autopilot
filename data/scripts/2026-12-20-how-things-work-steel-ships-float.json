@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-20-how-things-work-steel-ships-float",
+  "pillar": "how_things_work",
+  "title": "Steel sinks. So why does a 100,000-ton ship float?",
+  "description": "Steel is 7.8 times denser than water, yet the USS Gerald R. Ford floats. Archimedes explains it with one rule.",
+  "tags": ["why ships float", "buoyancy", "archimedes principle", "aircraft carrier", "physics explained", "science explained", "shorts"],
+  "contains_synthetic_media": false,
+  "sources": [
+    "OpenStax, College Physics for AP Courses 2e, 11.7 Archimedes' Principle: https://openstax.org/books/college-physics-ap-courses-2e/pages/11-7-archimedes-principle",
+    "U.S. Navy, USS Gerald R. Ford (CVN 78) command history and specs: https://www.airlant.usff.navy.mil/Organization/Aircraft-Carriers/USS-Gerald-R-Ford-CVN-78/Command-History/"
+  ],
+  "scenes": [
+    {"narration": "A 100,000 ton aircraft carrier is built from steel. So why doesn't it sink?",
+     "visual": {"type": "icon", "emoji": "🚢", "text": "Why no sink?"}},
+    {"narration": "Steel is 7.8 times denser than water. A solid block of it sinks instantly.",
+     "visual": {"type": "number", "value": 7.8, "suffix": "x", "label": "denser than water", "emoji": "🔩"}},
+    {"narration": "Archimedes found the rule: water pushes up with a force equal to the weight of the water you shove aside.",
+     "visual": {"type": "text", "text": "Push water aside", "sub": "it pushes back up", "emoji": "🌊"}},
+    {"narration": "Squash a lump of clay and it sinks. Shape it into a boat, and it floats, because it displaces more water.",
+     "visual": {"type": "icon", "emoji": "🥣", "text": "Same clay, new shape"}},
+    {"narration": "A ship works the same way. Its hull is a steel shell full of air, so its average density is less than water.",
+     "visual": {"type": "text", "text": "Mostly air", "sub": "lighter on average", "emoji": "🫧"}},
+    {"narration": "So the Gerald R. Ford settles until it has pushed aside about 100,000 tons of water, its own weight. Then it stops.",
+     "visual": {"type": "number", "value": 100000, "suffix": " t", "label": "water pushed aside", "emoji": "⚓"}},
+    {"narration": "It's not the material that floats. It's the shape, and all the air it holds.",
+     "visual": {"type": "text", "text": "Shape wins", "sub": "not the material", "emoji": "💡"}}
+  ],
+  "thumbnail_text": "It's the Shape",
+  "thumbnail_emoji": "🚢"
+}

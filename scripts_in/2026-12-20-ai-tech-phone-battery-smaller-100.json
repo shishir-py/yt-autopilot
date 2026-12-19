@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-20-ai-tech-phone-battery-smaller-100",
+  "pillar": "ai_tech",
+  "title": "Your old phone's 100% isn't the same 100%",
+  "description": "Why phone batteries wear out, what a charge cycle really is, and why the percentage on screen hides it.",
+  "tags": ["phone battery", "battery health", "iphone battery", "charge cycles", "lithium ion", "tech explained", "shorts"],
+  "contains_synthetic_media": false,
+  "sources": [
+    "Apple Support, iPhone battery and performance: https://support.apple.com/en-sa/101575",
+    "Apple Support, About the battery and performance of iPhone 11 and later: https://support.apple.com/en-sa/106348",
+    "Apple, Why Lithium-ion?: https://www.apple.com/batteries/why-lithium-ion",
+    "Apple, Battery Service and Recycling: https://apple.com/batteries/service-and-recycling"
+  ],
+  "scenes": [
+    {"narration": "Your old phone still charges to 100 percent. It's just a smaller 100 percent than when it was new.",
+     "visual": {"type": "icon", "emoji": "🔋", "text": "A smaller 100%"}},
+    {"narration": "That percentage is a share of what the battery can hold today, not what it held on day one.",
+     "visual": {"type": "text", "text": "Today's tank", "sub": "not day one's", "emoji": "📱"}},
+    {"narration": "Apple counts wear in charge cycles. Use 75 percent one day and 25 percent the next, and that's one cycle.",
+     "visual": {"type": "text", "text": "75% + 25%", "sub": "= one charge cycle", "emoji": "🔄"}},
+    {"narration": "As of December 2026, Apple says older iPhones keep 80 percent of their original capacity after 500 cycles. iPhone 15 and later, after 1,000.",
+     "visual": {"type": "chart", "title": "Cycles to hit 80%", "labels": ["iPhone 14", "iPhone 15+"], "values": [500, 1000], "fmt": "{}", "highlight": "iPhone 15+", "source": "Apple, 2026"}},
+    {"narration": "Why? Lithium-ion capacity shrinks a little with every cycle, and Apple warns against heat.",
+     "visual": {"type": "icon", "emoji": "🌡️", "text": "Heat hurts"}},
+    {"narration": "So at 80 percent battery health, a full charge holds about four fifths of what it used to.",
+     "visual": {"type": "number", "value": 80, "suffix": "%", "label": "of the original tank", "emoji": "🪫"}},
+    {"narration": "The number on screen looks the same. The fuel tank behind it got smaller.",
+     "visual": {"type": "text", "text": "Same number", "sub": "smaller tank", "emoji": "⛽"}}
+  ],
+  "thumbnail_text": "Not Full",
+  "thumbnail_emoji": "🔋"
+}

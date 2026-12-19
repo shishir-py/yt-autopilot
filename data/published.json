@@ -167,6 +167,30 @@
       "slot": null,
       "made_at": "2026-12-18T23:32:46+00:00",
       "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-20-ai-tech-phone-battery-smaller-100",
+      "title": "Your old phone's 100% isn't the same 100%",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2026-12-19T23:32:52+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-20-how-things-work-steel-ships-float",
+      "title": "Steel sinks. So why does a 100,000-ton ship float?",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2026-12-19T23:33:38+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-20-money-gift-card-breakage",
+      "title": "Why stores love the gift card you forgot about",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2026-12-19T23:34:25+00:00",
+      "status": "delivered_for_manual_posting"
     }
   ]
 }

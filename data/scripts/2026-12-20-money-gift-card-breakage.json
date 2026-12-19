@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-20-money-gift-card-breakage",
+  "pillar": "money",
+  "title": "Why stores love the gift card you forgot about",
+  "description": "Americans were sitting on about 27 billion dollars in unused gift cards in 2024. Here's why that money is so good for the stores that sold them.",
+  "tags": [
+    "gift cards",
+    "unused gift cards",
+    "breakage",
+    "retail business",
+    "personal finance",
+    "money explained",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "Bankrate, 43% of Americans have at least one unused gift card (survey, Sept 2024): https://www.bankrate.com/credit-cards/news/gift-cards-survey/",
+    "Bankrate, Gift card survey press release (Sept 23, 2024): https://bankrate.com/f/102997/x/c53caa68d4/gift-card-survey-press-release.pdf",
+    "Starbucks stored value card and loyalty liability, fiscal 2025-2026 (from SEC filings): https://app.edgar.tools/companies/SBUX/disclosures/revenue",
+    "CFPB, Giving or receiving gift cards? Know the terms and avoid surprises: https://www.consumerfinance.gov/about-us/blog/giving-or-receiving-gift-cards-know-the-terms-and-avoid-surprises/"
+  ],
+  "scenes": [
+    {
+      "narration": "That gift card in your drawer? The store already has your money, and might never give anything back.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🎁",
+        "text": "Already paid"
+      }
+    },
+    {
+      "narration": "In a 2024 Bankrate survey, 43 percent of U.S. adults had at least one unused gift card.",
+      "visual": {
+        "type": "text",
+        "text": "43% of adults",
+        "sub": "have an unused gift card",
+        "emoji": "🗂️"
+      }
+    },
+    {
+      "narration": "The average unspent amount was 244 dollars. That's about 27 billion dollars nationwide.",
+      "visual": {
+        "type": "number",
+        "value": 244,
+        "prefix": "$",
+        "label": "average unspent, 2024",
+        "emoji": "💳"
+      }
+    },
+    {
+      "narration": "The store gets your cash the day the card is sold, but only hands over goods when it's spent.",
+      "visual": {
+        "type": "text",
+        "text": "Cash now",
+        "sub": "goods later, maybe",
+        "emoji": "💵"
+      }
+    },
+    {
+      "narration": "Starbucks alone held about 1.7 billion dollars in card and rewards balances in September 2026.",
+      "visual": {
+        "type": "number",
+        "value": 1.7,
+        "prefix": "$",
+        "suffix": "B",
+        "label": "Starbucks card balances",
+        "emoji": "☕"
+      }
+    },
+    {
+      "narration": "And the money nobody ever spends? It's called breakage, and it gets booked as revenue.",
+      "visual": {
+        "type": "icon",
+        "emoji": "📒",
+        "text": "Breakage = revenue"
+      }
+    },
+    {
+      "narration": "By federal law, most gift cards can't expire for at least five years.",
+      "visual": {
+        "type": "text",
+        "text": "5 years",
+        "sub": "minimum before expiry",
+        "emoji": "⏳"
+      }
+    },
+    {
+      "narration": "So until you spend it, that card is a gift to the store, not to you.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🛒",
+        "text": "Spend it"
+      }
+    }
+  ],
+  "thumbnail_text": "Their Free Money",
+  "thumbnail_emoji": "🎁"
+}

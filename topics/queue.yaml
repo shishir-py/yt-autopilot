@@ -16,6 +16,7 @@ money:
   - title: How a 401(k) match works and why it's the best return you'll ever get
     used: 2026-12-19-money-401k-match-formula
   - title: "Why gift cards are a quiet goldmine for retailers (unspent balances)"
+    used: 2026-12-20-money-gift-card-breakage
   - title: "How the 'minimum payment' on a credit card is calculated, and how long it takes to clear"
   - title: "Why stores end prices in .99"
   - title: "How credit scores are actually calculated: the five FICO factors"
@@ -25,6 +26,16 @@ money:
   - title: "How 'free' stock trading apps make money (payment for order flow)"
   - title: "Why compound interest beats a pay raise over 30 years, with real numbers"
   - title: "How a mortgage's first payments are mostly interest (amortization)"
+  - title: "Why grocery store milk is at the back of the store"
+  - title: "How restaurants price menus: the 3x food cost rule"
+  - title: "Why a car loses value the moment you drive it off the lot (depreciation numbers)"
+  - title: "How sales tax differs by state, and why some states have none"
+  - title: "Why the U.S. penny costs more than a cent to make"
+  - title: "How cash-back credit cards are paid for by merchants (interchange fees)"
+  - title: "Why streaming subscriptions keep raising prices"
+  - title: "How tipping prompts on payment screens changed what people tip"
+  - title: "Why emergency funds are measured in months of expenses"
+  - title: "How a 30-year vs 15-year mortgage changes total interest paid"
 ai_tech:
   - title: How AI agents are changing entry-level jobs, and the skills that still pay
     used: 2026-12-13-ai-tech-ai-not-hiring-young-workers
@@ -42,6 +53,7 @@ ai_tech:
   - title: "How a QR code still works when part of it is torn"
     used: 2026-12-19-ai-tech-torn-qr-code-scans
   - title: "Why your phone battery wears out, and what the percentage really measures"
+    used: 2026-12-20-ai-tech-phone-battery-smaller-100
   - title: "How noise-cancelling headphones create silence with sound"
   - title: "How a deepfake detector looks for clues"
   - title: "Why Wi-Fi gets slow when everyone's home"
@@ -75,6 +87,7 @@ how_things_work:
   - title: "How an airplane's black box survives a crash"
     used: 2026-12-19-how-things-work-black-box-survives
   - title: "Why ships don't sink even though they're made of steel"
+    used: 2026-12-20-how-things-work-steel-ships-float
   - title: "How a microwave heats food from the inside... or doesn't"
   - title: "How a traffic light knows a car is waiting"
   - title: "How elevators know which floor to stop at first"
