@@ -191,6 +191,30 @@
       "slot": null,
       "made_at": "2026-12-19T23:34:25+00:00",
       "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-21-ai-tech-noise-cancelling-add-sound",
+      "title": "Noise-cancelling headphones add sound to make quiet",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2026-12-20T23:32:57+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-21-money-minimum-payment-math",
+      "title": "Pay only the minimum? 11.5 years to clear $3,000",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2026-12-20T23:34:05+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-21-how-things-work-microwave-outside-in",
+      "title": "Microwaves don't cook from the inside out",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2026-12-20T23:34:58+00:00",
+      "status": "delivered_for_manual_posting"
     }
   ]
 }

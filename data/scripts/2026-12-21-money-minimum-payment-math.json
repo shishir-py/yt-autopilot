@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-21-money-minimum-payment-math",
+  "pillar": "money",
+  "title": "Pay only the minimum? 11.5 years to clear $3,000",
+  "description": "How big banks calculate your credit card minimum payment, and why paying only that stretches a 3,000 dollar balance over more than a decade.",
+  "tags": [
+    "credit card",
+    "minimum payment",
+    "credit card debt",
+    "interest",
+    "APR",
+    "personal finance",
+    "money explained",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "Brookings (Tescher and Stone, Financial Health Network), Revolving debt's challenge to financial health, June 2022: https://www.brookings.edu/articles/revolving-debts-challenge-to-financial-health-and-one-way-to-help-consumers-pay-it-off",
+    "Chase, How to calculate your minimum credit card payment: https://www.chase.com/personal/credit-cards/education/basics/how-to-calculate-your-minimum-credit-card-payment",
+    "Federal Reserve, G.19 Consumer Credit release, Dec 7 2026: https://www.federalreserve.gov/Releases/g19/Current/",
+    "CFPB, Regulation Z 1026.7(b)(12) repayment disclosures: https://www.consumerfinance.gov/rules-policy/regulations/1026/2026-01-01/7/"
+  ],
+  "scenes": [
+    {
+      "narration": "Your card's minimum payment isn't built to get you out of debt.",
+      "visual": {
+        "type": "icon",
+        "emoji": "💳",
+        "text": "Minimum due"
+      }
+    },
+    {
+      "narration": "Big banks often charge one percent of your balance plus that month's interest, with a 25 to 40 dollar floor.",
+      "visual": {
+        "type": "text",
+        "text": "1% + interest",
+        "sub": "the big-bank formula",
+        "emoji": "🏦"
+      }
+    },
+    {
+      "narration": "On a 3,000 dollar balance at 18 percent, that first minimum is 75 dollars.",
+      "visual": {
+        "type": "number",
+        "value": 75,
+        "prefix": "$",
+        "label": "first minimum on $3,000",
+        "emoji": "🧾"
+      }
+    },
+    {
+      "narration": "But as the balance drops, so does the payment, barely denting the debt.",
+      "visual": {
+        "type": "text",
+        "text": "Shrinking",
+        "sub": "payments get smaller too",
+        "emoji": "📉"
+      }
+    },
+    {
+      "narration": "In a Financial Health Network example, that takes eleven and a half years and 3,154 dollars in interest. More than you borrowed.",
+      "visual": {
+        "type": "chart",
+        "title": "Minimum only, $3,000",
+        "labels": [
+          "Borrowed",
+          "Interest"
+        ],
+        "values": [
+          3000,
+          3154
+        ],
+        "fmt": "${}",
+        "highlight": "Interest",
+        "source": "Brookings, 2022"
+      }
+    },
+    {
+      "narration": "And the Federal Reserve says the average rate on cards charging interest is now over 22 percent.",
+      "visual": {
+        "type": "number",
+        "value": 22.36,
+        "suffix": "%",
+        "label": "avg card rate, Q3 2026",
+        "emoji": "📈"
+      }
+    },
+    {
+      "narration": "That's why your statement must show a minimum payment warning, with the years it would take.",
+      "visual": {
+        "type": "icon",
+        "emoji": "⚠️",
+        "text": "Read the warning"
+      }
+    },
+    {
+      "narration": "The minimum keeps your account in good standing. It's just the slowest way out.",
+      "visual": {
+        "type": "text",
+        "text": "Slowest exit",
+        "sub": "not a payoff plan",
+        "emoji": "🐢"
+      }
+    }
+  ],
+  "thumbnail_text": "The Slow Trap",
+  "thumbnail_emoji": "💳"
+}

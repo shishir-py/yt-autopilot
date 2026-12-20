@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-21-ai-tech-noise-cancelling-add-sound",
+  "pillar": "ai_tech",
+  "title": "Noise-cancelling headphones add sound to make quiet",
+  "description": "Noise cancelling fights sound with an opposite sound wave, an idea patented in 1936. Here's why it kills engine drone but not voices.",
+  "tags": [
+    "noise cancelling",
+    "ANC",
+    "headphones",
+    "earbuds",
+    "how it works",
+    "sound waves",
+    "tech explained",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "Google Patents, US2043416A Process of silencing sound oscillations (Paul Lueg, granted June 9 1936): https://patents.google.com/patent/US2043416",
+    "Kuo et al., Development and Evaluation of Light-Weight Active Noise Cancellation Earphones, Applied Sciences 8(7):1178, 2018: https://www.mdpi.com/2076-3417/8/7/1178",
+    "Wikipedia, Noise-cancelling headphones: https://en.wikipedia.org/wiki/Noise-cancelling_headphones"
+  ],
+  "scenes": [
+    {
+      "narration": "Noise-cancelling headphones don't just block noise. They fight it by adding more sound.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🎧",
+        "text": "More sound, less noise"
+      }
+    },
+    {
+      "narration": "A tiny microphone listens to the noise outside, and a chip creates the opposite wave. Every peak becomes a dip.",
+      "visual": {
+        "type": "text",
+        "text": "Flip the wave",
+        "sub": "peaks become dips",
+        "emoji": "🎤"
+      }
+    },
+    {
+      "narration": "Play both into your ear at once, and they cancel out. Quiet, made from sound.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🔇",
+        "text": "Peak + dip = quiet"
+      }
+    },
+    {
+      "narration": "The idea isn't new. Paul Lueg patented it in 1936, with a microphone and a loudspeaker in a pipe.",
+      "visual": {
+        "type": "text",
+        "text": "Patented 1936",
+        "sub": "mic + speaker in a pipe",
+        "emoji": "📜"
+      }
+    },
+    {
+      "narration": "But there are limits. In a 2018 test, three commercial earphones stopped cutting noise above 1,000 to 2,200 hertz.",
+      "visual": {
+        "type": "chart",
+        "title": "ANC stops working above",
+        "labels": [
+          "Type A",
+          "Type B",
+          "Type C"
+        ],
+        "values": [
+          1000,
+          1500,
+          2200
+        ],
+        "fmt": "{} Hz",
+        "highlight": "Type A",
+        "source": "Kuo et al., 2018"
+      }
+    },
+    {
+      "narration": "Higher pitches have shorter waves, much harder to cancel. So engine drone fades, but voices get through.",
+      "visual": {
+        "type": "text",
+        "text": "Hum: gone",
+        "sub": "voices: still there",
+        "emoji": "✈️"
+      }
+    },
+    {
+      "narration": "For those, the ear cushions and seals do the blocking the old-fashioned way.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🛋️",
+        "text": "Cushions do the rest"
+      }
+    },
+    {
+      "narration": "So the quiet you hear is part electronics, part foam.",
+      "visual": {
+        "type": "text",
+        "text": "Sound vs sound",
+        "sub": "plus a little foam",
+        "emoji": "🎶"
+      }
+    }
+  ],
+  "thumbnail_text": "Silence From Sound",
+  "thumbnail_emoji": "🎧"
+}

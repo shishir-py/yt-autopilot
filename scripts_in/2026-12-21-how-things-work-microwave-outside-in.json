@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-21-how-things-work-microwave-outside-in",
+  "pillar": "how_things_work",
+  "title": "Microwaves don't cook from the inside out",
+  "description": "Why reheated food is scorching at the edges and cold in the middle: microwaves only reach about an inch into food.",
+  "tags": [
+    "microwave",
+    "microwave oven",
+    "cooking science",
+    "food science",
+    "how things work",
+    "kitchen",
+    "science explained",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "U.S. FDA, Microwave Ovens: https://www.fda.gov/radiation-emittingproducts/resourcesforyouradiationemittingproducts/ucm252762.htm",
+    "USDA FSIS, Cooking Safely in the Microwave Oven: https://www.fsis.usda.gov/es/node/3532",
+    "TU Delft, Show the Physics: Hot spots in the microwave: https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo49/demo49.html"
+  ],
+  "scenes": [
+    {
+      "narration": "Scorching edges, frozen middle. Didn't microwaves cook from the inside out?",
+      "visual": {
+        "type": "icon",
+        "emoji": "🍲",
+        "text": "Hot edge, cold middle"
+      }
+    },
+    {
+      "narration": "No. The U.S. Food and Drug Administration says it plainly: they don't.",
+      "visual": {
+        "type": "text",
+        "text": "Not inside out",
+        "sub": "per the FDA",
+        "emoji": "🚫"
+      }
+    },
+    {
+      "narration": "Waves at about 2,450 megahertz make the water in your food jiggle, and that motion is heat.",
+      "visual": {
+        "type": "number",
+        "value": 2450,
+        "suffix": " MHz",
+        "label": "typical oven frequency",
+        "emoji": "📡"
+      }
+    },
+    {
+      "narration": "But the USDA says those waves only reach 1 to 1 and a half inches deep.",
+      "visual": {
+        "type": "number",
+        "value": 1.5,
+        "suffix": " in",
+        "label": "how deep waves reach",
+        "emoji": "📏"
+      }
+    },
+    {
+      "narration": "Anything deeper heats the slow way, by conduction, with warmth creeping inward from the outer layer.",
+      "visual": {
+        "type": "text",
+        "text": "Heat spreads",
+        "sub": "by conduction, inward",
+        "emoji": "🐌"
+      }
+    },
+    {
+      "narration": "That's why you're told to stir halfway: it moves hot outside food into the cold center.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🥄",
+        "text": "Stir halfway"
+      }
+    },
+    {
+      "narration": "And why the USDA says let it stand at least 3 minutes. The temperature keeps rising by several degrees.",
+      "visual": {
+        "type": "number",
+        "value": 3,
+        "suffix": " min",
+        "label": "USDA standing time",
+        "emoji": "⏱️"
+      }
+    },
+    {
+      "narration": "So it's outside in after all. The microwave just starts an inch deep instead of at the surface.",
+      "visual": {
+        "type": "text",
+        "text": "Outside in",
+        "sub": "from an inch deep",
+        "emoji": "🔥"
+      }
+    }
+  ],
+  "thumbnail_text": "Why It's Cold",
+  "thumbnail_emoji": "🥶"
+}

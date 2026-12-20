@@ -18,6 +18,7 @@ money:
   - title: "Why gift cards are a quiet goldmine for retailers (unspent balances)"
     used: 2026-12-20-money-gift-card-breakage
   - title: "How the 'minimum payment' on a credit card is calculated, and how long it takes to clear"
+    used: 2026-12-21-money-minimum-payment-math
   - title: "Why stores end prices in .99"
   - title: "How credit scores are actually calculated: the five FICO factors"
   - title: "Why airline miles lose value over time"
@@ -55,6 +56,7 @@ ai_tech:
   - title: "Why your phone battery wears out, and what the percentage really measures"
     used: 2026-12-20-ai-tech-phone-battery-smaller-100
   - title: "How noise-cancelling headphones create silence with sound"
+    used: 2026-12-21-ai-tech-noise-cancelling-add-sound
   - title: "How a deepfake detector looks for clues"
   - title: "Why Wi-Fi gets slow when everyone's home"
   - title: "How passkeys replace passwords"
@@ -89,6 +91,7 @@ how_things_work:
   - title: "Why ships don't sink even though they're made of steel"
     used: 2026-12-20-how-things-work-steel-ships-float
   - title: "How a microwave heats food from the inside... or doesn't"
+    used: 2026-12-21-how-things-work-microwave-outside-in
   - title: "How a traffic light knows a car is waiting"
   - title: "How elevators know which floor to stop at first"
   - title: "Why ice floats and why it matters for life on Earth"
