@@ -1,0 +1,105 @@
+{
+  "id": "2026-12-22-how-things-work-traffic-light-knows-car",
+  "pillar": "how_things_work",
+  "title": "How a red light knows you're there (it's not weight)",
+  "description": "Many traffic lights sense your car with a loop of wire in the road. It works like a metal detector, which is why bikes can get stuck at red.",
+  "tags": [
+    "traffic lights",
+    "how it works",
+    "inductive loop",
+    "engineering",
+    "cars",
+    "cycling",
+    "how things work",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "FHWA, Traffic Detector Handbook, Chapter 2: https://www.fhwa.dot.gov/publications/research/operations/its/06108/02.cfm",
+    "City of Cincinnati, Loop detector markings: https://cincinnati-oh.gov/bikes/bike-infrastructure/loop-detector-markings",
+    "City of San Diego, Bicycle detection at signals: https://www.sandiego.gov/sites/default/files/bicycle-detection-at-signals-informational.pdf"
+  ],
+  "scenes": [
+    {
+      "narration": "That red light knows your car is waiting. But it isn't weighing you.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🚦",
+        "text": "It knows you're here"
+      }
+    },
+    {
+      "narration": "Look for thin cuts in the road near the stop line. Many hide a loop of wire.",
+      "visual": {
+        "type": "text",
+        "text": "Wire in the road",
+        "sub": "look for the cut lines",
+        "emoji": "🛣️"
+      }
+    },
+    {
+      "narration": "Electricity runs through it, switching direction over ten thousand times a second.",
+      "visual": {
+        "type": "number",
+        "value": 10000,
+        "label": "cycles per second, minimum",
+        "emoji": "⚡"
+      }
+    },
+    {
+      "narration": "Roll over it, and its magnetic field stirs up currents in your car's metal.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🧲",
+        "text": "Currents in the metal"
+      }
+    },
+    {
+      "narration": "Those currents change the loop's signal. The control box notices, and knows a car is here.",
+      "visual": {
+        "type": "text",
+        "text": "Signal shifts",
+        "sub": "car detected",
+        "emoji": "📡"
+      }
+    },
+    {
+      "narration": "It's basically a metal detector. A car shifts the loop about 3 percent. A small motorcycle, just 0.13.",
+      "visual": {
+        "type": "chart",
+        "title": "Shift in the loop",
+        "labels": [
+          "Car",
+          "Big moto",
+          "Small moto"
+        ],
+        "values": [
+          3.2,
+          0.32,
+          0.13
+        ],
+        "fmt": "{}%",
+        "highlight": "Car"
+      }
+    },
+    {
+      "narration": "Height matters too. A tall truck can be harder to detect, because its metal sits farther away.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🚚",
+        "text": "Tall = harder to spot"
+      }
+    },
+    {
+      "narration": "So on a bike, stop with your wheels right over the cut line. Weight won't turn it green. Metal will.",
+      "visual": {
+        "type": "text",
+        "text": "Metal, not weight",
+        "sub": "line up with the cut",
+        "emoji": "🚲"
+      }
+    }
+  ],
+  "thumbnail_text": "Not Your Weight",
+  "thumbnail_emoji": "🚦"
+}

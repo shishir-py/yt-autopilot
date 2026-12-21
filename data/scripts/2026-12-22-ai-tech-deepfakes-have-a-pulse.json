@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-22-ai-tech-deepfakes-have-a-pulse",
+  "pillar": "ai_tech",
+  "title": "Deepfakes now have a heartbeat",
+  "description": "Some deepfake detectors look for a pulse in your skin. Then researchers found that fakes can carry one too.",
+  "tags": [
+    "deepfake",
+    "deepfake detection",
+    "AI video",
+    "artificial intelligence",
+    "how it works",
+    "cybersecurity",
+    "tech explained",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "Intel, Intel Introduces Real-Time Deepfake Detector, Nov 2022: https://www.intel.com/content/www/us/en/newsroom/news/intel-introduces-real-time-deepfake-detector.html",
+    "Frontiers, Deepfakes feature a pulse, April 30 2025: https://frontiersin.org/news/2025/04/30/frontiers-imaging-deepfakes-feature-a-pulse",
+    "Frontiers in Imaging, heartbeat signals in deepfakes study, 2025: https://frontiersin.org/journals/imaging/articles/10.3389/fimag.2025.1504551/full",
+    "Deepfake-Eval-2024 benchmark, arXiv 2503.02857: https://arxiv.org/html/2503.02857v4"
+  ],
+  "scenes": [
+    {
+      "narration": "Your face flickers with every heartbeat. You can't see it, but a camera can.",
+      "visual": {
+        "type": "icon",
+        "emoji": "💓",
+        "text": "Your face flickers"
+      }
+    },
+    {
+      "narration": "Blood pumping under your skin shifts its color, very slightly.",
+      "visual": {
+        "type": "text",
+        "text": "Tiny color shifts",
+        "sub": "caused by blood flow",
+        "emoji": "🩸"
+      }
+    },
+    {
+      "narration": "So in 2022, Intel announced a deepfake detector that looks for blood flow in the pixels. It claimed 96 percent accuracy.",
+      "visual": {
+        "type": "number",
+        "value": 96,
+        "suffix": "%",
+        "label": "accuracy Intel claimed, 2022",
+        "emoji": "🔍"
+      }
+    },
+    {
+      "narration": "The logic was simple. Real people have a pulse. Fakes don't.",
+      "visual": {
+        "type": "text",
+        "text": "No pulse? Fake.",
+        "sub": "that was the idea",
+        "emoji": "🤖"
+      }
+    },
+    {
+      "narration": "Then, in 2025, researchers found that high-quality deepfakes can show a realistic heartbeat. Nobody added it on purpose.",
+      "visual": {
+        "type": "icon",
+        "emoji": "😳",
+        "text": "The fakes had one too"
+      }
+    },
+    {
+      "narration": "It leaked in from the real person whose video drives the fake. Copy the face, and the tiny color changes can come along.",
+      "visual": {
+        "type": "text",
+        "text": "A borrowed pulse",
+        "sub": "from the real person on camera",
+        "emoji": "🎥"
+      }
+    },
+    {
+      "narration": "And detectors still struggle. On deepfakes collected in 2024, the best commercial tool got 78 percent of videos right.",
+      "visual": {
+        "type": "chart",
+        "title": "Best commercial tools",
+        "labels": [
+          "Video",
+          "Image",
+          "Audio"
+        ],
+        "values": [
+          78,
+          82,
+          89
+        ],
+        "fmt": "{}%",
+        "highlight": "Video",
+        "source": "Deepfake-Eval-2024"
+      }
+    },
+    {
+      "narration": "The next clue? Not whether there's a pulse, but whether blood flows naturally across the face.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🔬",
+        "text": "Follow the flow"
+      }
+    }
+  ],
+  "thumbnail_text": "It Has A Pulse",
+  "thumbnail_emoji": "💓"
+}

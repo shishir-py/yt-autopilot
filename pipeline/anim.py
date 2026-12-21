@@ -54,9 +54,14 @@ def _text_layer(text, font_path, max_w, max_h, color=(255, 255, 255), start=200,
         size -= 8
     img = Image.new("RGBA", (int(w) + 40, lh * len(lines) + 40), (0, 0, 0, 0))
     dd = ImageDraw.Draw(img)
+    stroke = max(3, size // 30)
+    y0 = 20
+    if lines:  # tall fonts: move the block up if descenders (g, p, y) would be cut off at the bottom
+        bottom = dd.textbbox((0, y0 + (len(lines) - 1) * lh), lines[-1], font=f, stroke_width=stroke)[3]
+        y0 -= max(0, bottom + 2 - img.height)
     for i, l in enumerate(lines):
         lw = dd.textlength(l, font=f)
-        dd.text(((img.width - lw) / 2, 20 + i * lh), l, font=f, fill=color, stroke_width=max(3, size // 30), stroke_fill=(0, 0, 0))
+        dd.text(((img.width - lw) / 2, y0 + i * lh), l, font=f, fill=color, stroke_width=stroke, stroke_fill=(0, 0, 0))
     return img
 
 

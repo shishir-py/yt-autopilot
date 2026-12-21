@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-22-money-prices-end-in-99",
+  "pillar": "money",
+  "title": "Why $4.99 feels 20 cents cheaper than $5",
+  "description": "One cent off a price can feel like more than 20. Here's what studies of real store prices and a catalog experiment found about .99 endings.",
+  "tags": [
+    "99 cent pricing",
+    "pricing psychology",
+    "left digit bias",
+    "shopping",
+    "retail",
+    "consumer psychology",
+    "money explained",
+    "shorts"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "Strulov-Shlain, More than a Penny's Worth: Left-Digit Bias and Firm Pricing, Review of Economic Studies, 2023: https://www.restud.com/more-than-a-pennys-worth-left-digit-bias-and-firm-pricing/",
+    "Chicago Booth Review, Retailers underestimate the power of penny pricing: https://www.chicagobooth.edu/review/retailers-underestimate-power-penny-pricing",
+    "Strulov-Shlain, working paper PDF: https://escholarship.org/content/qt9tt6j17q/qt9tt6j17q.pdf",
+    "Chicago Booth Review, Yours for only $19.99 (Anderson and Simester catalog tests): https://www.chicagobooth.edu/review/yours-only-1999"
+  ],
+  "scenes": [
+    {
+      "narration": "Going from four ninety-nine to five dollars costs one cent. Your brain feels a lot more.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🏷️",
+        "text": "$4.99 or $5.00?"
+      }
+    },
+    {
+      "narration": "An economist studied 3,500 products at 25 American store chains.",
+      "visual": {
+        "type": "number",
+        "value": 3500,
+        "label": "products studied, 25 US chains",
+        "emoji": "🛒"
+      }
+    },
+    {
+      "narration": "Shoppers reacted to that last penny as if the price had jumped by more than twenty cents.",
+      "visual": {
+        "type": "text",
+        "text": "1¢ feels like 20¢",
+        "sub": "when the dollar digit changes",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "narration": "It's called left-digit bias. We mostly read the first number.",
+      "visual": {
+        "type": "icon",
+        "emoji": "👀",
+        "text": "The 4 does the work"
+      }
+    },
+    {
+      "narration": "In a clothing catalog test, the same item was priced at 44, 49 or 54 dollars. 49 sold best, even beating the cheaper price.",
+      "visual": {
+        "type": "text",
+        "text": "$49 beat $44",
+        "sub": "same item, higher price",
+        "emoji": "👗"
+      }
+    },
+    {
+      "narration": "Here's the twist. Stores know the trick, but underrate it. They priced as if that penny felt like three cents at most.",
+      "visual": {
+        "type": "chart",
+        "title": "How a 1¢ rise feels",
+        "labels": [
+          "Real",
+          "Stores",
+          "Shoppers"
+        ],
+        "values": [
+          1,
+          3,
+          20
+        ],
+        "fmt": "{}¢",
+        "highlight": "Shoppers",
+        "source": "Strulov-Shlain, Chicago Booth"
+      }
+    },
+    {
+      "narration": "The study estimates that mistake costs them one to four percent of potential gross profit.",
+      "visual": {
+        "type": "number",
+        "value": 4,
+        "prefix": "up to ",
+        "suffix": "%",
+        "label": "of gross profit missed",
+        "emoji": "📉"
+      }
+    },
+    {
+      "narration": "So ninety-nine cents isn't a discount. It's a five wearing a four.",
+      "visual": {
+        "type": "text",
+        "text": "A 5 dressed as a 4",
+        "sub": "check the next dollar up",
+        "emoji": "🎭"
+      }
+    }
+  ],
+  "thumbnail_text": "One Sneaky Penny",
+  "thumbnail_emoji": "🏷️"
+}

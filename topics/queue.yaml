@@ -20,6 +20,7 @@ money:
   - title: "How the 'minimum payment' on a credit card is calculated, and how long it takes to clear"
     used: 2026-12-21-money-minimum-payment-math
   - title: "Why stores end prices in .99"
+    used: 2026-12-22-money-prices-end-in-99
   - title: "How credit scores are actually calculated: the five FICO factors"
   - title: "Why airline miles lose value over time"
   - title: "How overdraft fees became a multi-billion dollar business, and what changed"
@@ -58,6 +59,7 @@ ai_tech:
   - title: "How noise-cancelling headphones create silence with sound"
     used: 2026-12-21-ai-tech-noise-cancelling-add-sound
   - title: "How a deepfake detector looks for clues"
+    used: 2026-12-22-ai-tech-deepfakes-have-a-pulse
   - title: "Why Wi-Fi gets slow when everyone's home"
   - title: "How passkeys replace passwords"
   - title: "Why AI image generators struggled with hands and text"
@@ -93,6 +95,7 @@ how_things_work:
   - title: "How a microwave heats food from the inside... or doesn't"
     used: 2026-12-21-how-things-work-microwave-outside-in
   - title: "How a traffic light knows a car is waiting"
+    used: 2026-12-22-how-things-work-traffic-light-knows-car
   - title: "How elevators know which floor to stop at first"
   - title: "Why ice floats and why it matters for life on Earth"
   - title: "How a lock and key actually work (pin tumbler)"
