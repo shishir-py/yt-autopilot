@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-23-how-things-work-elevator-ignores-first",
+  "pillar": "how_things_work",
+  "title": "You pressed first. The elevator doesn't care.",
+  "description": "Elevators don't serve calls in the order you press. They follow a simple direction rule that hard drives later used too.",
+  "tags": [
+    "elevators",
+    "lift",
+    "how it works",
+    "engineering",
+    "algorithms",
+    "destination dispatch",
+    "how things work",
+    "shorts"
+  ],
+  "sources": [
+    "Designing Buildings, The mechanics of lift routing: https://www.designingbuildings.co.uk/wiki/The_mechanics_of_lift_routing",
+    "Elevator World, The History of Operatorless Elevators: Traffic Control Systems (Part Two): https://elevatorworld.com/?p=70076",
+    "Wikipedia, Elevator algorithm: https://en.wikipedia.org/wiki/Elevator_algorithm",
+    "FMLink, Elevators are getting smarter (written by a Schindler manager, 2007): https://www.fmlink.com/elevators-are-getting-smarter/"
+  ],
+  "scenes": [
+    {
+      "narration": "You pressed the elevator button first. That doesn't mean it's coming to you first.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🛗",
+        "text": "First? So what."
+      }
+    },
+    {
+      "narration": "Serving calls in order would send the car bouncing up, down, and up again.",
+      "visual": {
+        "type": "text",
+        "text": "Up, down, up",
+        "sub": "the slow way",
+        "emoji": "🥴"
+      }
+    },
+    {
+      "narration": "So the classic rule is simple. Keep going the same way until nobody ahead needs a ride. Then turn around.",
+      "visual": {
+        "type": "icon",
+        "emoji": "⬆️",
+        "text": "Finish this way first"
+      }
+    },
+    {
+      "narration": "Going up, it collects people going up. Down calls wait for the way back.",
+      "visual": {
+        "type": "text",
+        "text": "Same way only",
+        "sub": "down calls wait",
+        "emoji": "↕️"
+      }
+    },
+    {
+      "narration": "Otis engineers finished a push-button system that worked this way in 1925.",
+      "visual": {
+        "type": "text",
+        "text": "1925",
+        "sub": "Otis finishes its system",
+        "emoji": "🏙️"
+      }
+    },
+    {
+      "narration": "Hard drives later moved their reading arm the same way. It's called the elevator algorithm.",
+      "visual": {
+        "type": "icon",
+        "emoji": "💾",
+        "text": "Same rule, tiny arm"
+      }
+    },
+    {
+      "narration": "Some newer towers ask your floor before you get in, then group similar trips.",
+      "visual": {
+        "type": "text",
+        "text": "Floor first",
+        "sub": "then you get a car",
+        "emoji": "🔢"
+      }
+    },
+    {
+      "narration": "In one 15-story office study, cited by an elevator company, that cut stops per trip roughly in half.",
+      "visual": {
+        "type": "chart",
+        "title": "Stops per trip",
+        "labels": [
+          "Classic",
+          "Grouped"
+        ],
+        "values": [
+          100,
+          50
+        ],
+        "fmt": "{}%",
+        "highlight": "Grouped"
+      }
+    },
+    {
+      "narration": "So it isn't ignoring you. You're just not on its way yet.",
+      "visual": {
+        "type": "icon",
+        "emoji": "😌",
+        "text": "Not on its way yet"
+      }
+    }
+  ],
+  "thumbnail_text": "It Skips You",
+  "thumbnail_emoji": "🛗",
+  "contains_synthetic_media": false
+}

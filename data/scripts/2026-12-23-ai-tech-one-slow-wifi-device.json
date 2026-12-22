@@ -1,0 +1,103 @@
+{
+  "id": "2026-12-23-ai-tech-one-slow-wifi-device",
+  "pillar": "ai_tech",
+  "title": "One slow gadget can drag down your whole Wi-Fi",
+  "description": "Wi-Fi devices take turns on the same air, and a slow one takes far longer turns. Researchers measured how much that costs everyone else.",
+  "tags": [
+    "wifi",
+    "slow wifi",
+    "home network",
+    "router",
+    "airtime fairness",
+    "tech explained",
+    "internet speed",
+    "shorts"
+  ],
+  "sources": [
+    "Høiland-Jørgensen et al., Ending the Anomaly: Achieving Low Latency and Airtime Fairness in WiFi (USENIX ATC 2017): https://ar5iv.labs.arxiv.org/html/1703.00064",
+    "USENIX ATC 2017, paper page: https://www.usenix.org/conference/atc17/technical-sessions/presentation/hoilan-jorgesen",
+    "University of Waterloo, Wireless: what you need to know: https://uwaterloo.ca/information-systems-technology/services/eduroam-wireless-network/wireless-what-you-need-know",
+    "Cisco Meraki, Wireless throughput calculations and limitations: https://documentation.meraki.com/Wireless/Design_and_Configure/Architecture_and_Best_Practices/Wireless_Throughput_Calculations_and_Limitations"
+  ],
+  "scenes": [
+    {
+      "narration": "Your Wi-Fi crawls when everyone's home. The culprit might be one gadget in the far bedroom.",
+      "visual": {
+        "type": "icon",
+        "emoji": "📶",
+        "text": "One slow gadget"
+      }
+    },
+    {
+      "narration": "Devices on one channel share the air. If two talk at once, it's garbled. So they take turns.",
+      "visual": {
+        "type": "text",
+        "text": "One at a time",
+        "sub": "everyone shares the air",
+        "emoji": "🗣️"
+      }
+    },
+    {
+      "narration": "But the turns aren't equal. A device on a slow connection needs far longer to send the same data.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🐌",
+        "text": "Slow = long turns"
+      }
+    },
+    {
+      "narration": "In a 2017 study, researchers put two fast devices and one slow one on the same Wi-Fi.",
+      "visual": {
+        "type": "number",
+        "value": 3,
+        "label": "devices, one of them slow",
+        "emoji": "🧪"
+      }
+    },
+    {
+      "narration": "The slow one used about 80 percent of the airtime. The two fast ones split what was left.",
+      "visual": {
+        "type": "chart",
+        "title": "Share of airtime",
+        "labels": [
+          "Slow one",
+          "Fast two"
+        ],
+        "values": [
+          80,
+          20
+        ],
+        "fmt": "{}%",
+        "highlight": "Slow one"
+      }
+    },
+    {
+      "narration": "Their fix? Share time equally, not data. Total speed rose up to five times.",
+      "visual": {
+        "type": "text",
+        "text": "Equal time",
+        "sub": "up to 5x total speed",
+        "emoji": "⚖️"
+      }
+    },
+    {
+      "narration": "That fix is now built into Linux. It's called airtime fairness.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🐧",
+        "text": "Airtime fairness"
+      }
+    },
+    {
+      "narration": "So before blaming your internet plan, find the slowest gadget. Everyone may be waiting on it.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🏠",
+        "text": "Who's hogging the air?"
+      }
+    }
+  ],
+  "thumbnail_text": "One Device Hogs It",
+  "thumbnail_emoji": "📶",
+  "contains_synthetic_media": false
+}

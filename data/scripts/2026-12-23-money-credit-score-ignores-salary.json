@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-23-money-credit-score-ignores-salary",
+  "pillar": "money",
+  "title": "A raise won't add one point to your credit score",
+  "description": "Your FICO Score never looks at your salary. Here are the five things it does look at, and how much each one counts.",
+  "tags": [
+    "credit score",
+    "FICO score",
+    "credit utilization",
+    "payment history",
+    "personal finance",
+    "money explained",
+    "credit cards",
+    "shorts"
+  ],
+  "sources": [
+    "myFICO, What's in my FICO Scores: https://www.myfico.com/crediteducation/whatsinyourscore.aspx",
+    "myFICO, What's not in my FICO Scores: https://www.myfico.com/CreditEducation/WhatsNotInYourScore.aspx",
+    "myFICO, Traits of the 800+ FICO Score holder: https://www.myfico.com/credit-education/blog/traits-of-the-800-fico-credit-score-holder",
+    "Federal Reserve Bank of St. Louis, The truth about common credit score myths (Sept 2026): https://www.stlouisfed.org/open-vault/2026/sep/truth-about-common-credit-score-myths"
+  ],
+  "scenes": [
+    {
+      "narration": "Double your salary tomorrow, and your credit score won't gain a point.",
+      "visual": {
+        "type": "icon",
+        "emoji": "💼",
+        "text": "Salary: not counted"
+      }
+    },
+    {
+      "narration": "FICO, the big American score, ignores your pay, your job, and your age.",
+      "visual": {
+        "type": "text",
+        "text": "It can't see",
+        "sub": "pay, job or age",
+        "emoji": "🙈"
+      }
+    },
+    {
+      "narration": "So what counts? The biggest piece, about 35 percent, is whether you've paid your bills on time.",
+      "visual": {
+        "type": "number",
+        "value": 35,
+        "suffix": "%",
+        "label": "paying on time",
+        "emoji": "📅"
+      }
+    },
+    {
+      "narration": "What you owe is 30. Length of history, 15. New credit and account mix split the last 20.",
+      "visual": {
+        "type": "chart",
+        "title": "What makes a FICO Score",
+        "labels": [
+          "On time",
+          "Owed",
+          "History",
+          "New + mix"
+        ],
+        "values": [
+          35,
+          30,
+          15,
+          20
+        ],
+        "fmt": "{}%",
+        "highlight": "On time"
+      }
+    },
+    {
+      "narration": "What you owe includes how much of your card limits you're using.",
+      "visual": {
+        "type": "icon",
+        "emoji": "💳",
+        "text": "How much is used?"
+      }
+    },
+    {
+      "narration": "People with exceptional scores use about 7 percent on average.",
+      "visual": {
+        "type": "number",
+        "value": 7,
+        "suffix": "%",
+        "label": "of available credit used, on average",
+        "emoji": "🏆"
+      }
+    },
+    {
+      "narration": "And no, you don't need to carry a balance. Paying in full still builds credit.",
+      "visual": {
+        "type": "text",
+        "text": "Paid in full",
+        "sub": "still builds credit",
+        "emoji": "✅"
+      }
+    },
+    {
+      "narration": "The weights vary a bit by person. But the score never asks what you earn. Only how you've handled borrowing.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🔍",
+        "text": "Borrowing, not earning"
+      }
+    }
+  ],
+  "thumbnail_text": "Salary? Not Counted",
+  "thumbnail_emoji": "💳",
+  "contains_synthetic_media": false
+}
