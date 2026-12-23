@@ -24,6 +24,7 @@ money:
   - title: "How credit scores are actually calculated: the five FICO factors"
     used: 2026-12-23-money-credit-score-ignores-salary
   - title: "Why airline miles lose value over time"
+    used: 2026-12-24-money-airline-miles-lose-value
   - title: "How overdraft fees became a multi-billion dollar business, and what changed"
   - title: "Why insurance companies invest your premiums before paying claims"
   - title: "How 'free' stock trading apps make money (payment for order flow)"
@@ -64,6 +65,7 @@ ai_tech:
   - title: "Why Wi-Fi gets slow when everyone's home"
     used: 2026-12-23-ai-tech-one-slow-wifi-device
   - title: "How passkeys replace passwords"
+    used: 2026-12-24-ai-tech-passkeys-nothing-to-steal
   - title: "Why AI image generators struggled with hands and text"
   - title: "How your phone knows which way is up"
   - title: "What actually happens to a deleted file"
@@ -101,6 +103,7 @@ how_things_work:
   - title: "How elevators know which floor to stop at first"
     used: 2026-12-23-how-things-work-elevator-ignores-first
   - title: "Why ice floats and why it matters for life on Earth"
+    used: 2026-12-24-how-things-work-ice-floats-fish-live
   - title: "How a lock and key actually work (pin tumbler)"
   - title: "How a dam makes electricity"
   - title: "How barcodes at the supermarket work"

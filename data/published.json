@@ -263,6 +263,30 @@
       "slot": null,
       "made_at": "2026-12-22T23:32:49+00:00",
       "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-24-money-airline-miles-lose-value",
+      "title": "Your airline miles can shrink while you save them",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2026-12-23T23:33:03+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-24-ai-tech-passkeys-nothing-to-steal",
+      "title": "Passkeys: the login a fake website can't steal",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2026-12-23T23:33:03+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-24-how-things-work-ice-floats-fish-live",
+      "title": "If ice sank, winter could kill a whole lake",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2026-12-23T23:33:03+00:00",
+      "status": "delivered_for_manual_posting"
     }
   ]
 }

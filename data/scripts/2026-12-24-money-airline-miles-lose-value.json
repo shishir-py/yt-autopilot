@@ -1,0 +1,109 @@
+{
+  "id": "2026-12-24-money-airline-miles-lose-value",
+  "pillar": "money",
+  "title": "Your airline miles can shrink while you save them",
+  "description": "Miles feel like money, but the airline sets what they buy. Here's what happened to award prices between 2019 and 2025.",
+  "tags": [
+    "airline miles",
+    "frequent flyer",
+    "skymiles",
+    "travel rewards",
+    "points and miles",
+    "inflation",
+    "personal finance",
+    "money explained",
+    "shorts"
+  ],
+  "sources": [
+    "Delta, SkyMiles Membership Guide and Program Rules: https://www.delta.com/us/en/skymiles/program-resources/program-rules",
+    "View from the Wing, on IdeaWorks' 2025 US Domestic Reward Report: https://viewfromthewing.com/frequent-flyer-study-award-ticket-prices-are-soaring-except-at-american-airlines/",
+    "Investing.com (Reuters), Credit-card cash reshapes US airline loyalty: https://www.investing.com/news/stock-market-news/creditcard-cash-reshapes-us-airline-loyalty--and-profit-4559355",
+    "NerdWallet, How Points and Miles Values Changed in 2026: https://www.nerdwallet.com/travel/learn/how-points-and-miles-values-changed-in-2026"
+  ],
+  "scenes": [
+    {
+      "narration": "You're saving airline miles for a big trip. The price of that trip can climb while you save.",
+      "visual": {
+        "type": "icon",
+        "emoji": "✈️",
+        "text": "Saving up miles?"
+      }
+    },
+    {
+      "narration": "One study priced domestic award tickets on six U.S. airlines. From 2019 to 2025, they rose 36 percent.",
+      "visual": {
+        "type": "number",
+        "value": 36,
+        "prefix": "+",
+        "suffix": "%",
+        "label": "award ticket prices, 2019 to 2025",
+        "emoji": "🎟️"
+      }
+    },
+    {
+      "narration": "Prices across the wider economy rose 24 percent.",
+      "visual": {
+        "type": "chart",
+        "title": "Rise since 2019",
+        "labels": [
+          "Awards",
+          "Inflation"
+        ],
+        "values": [
+          36,
+          24
+        ],
+        "fmt": "{}%",
+        "highlight": "Awards"
+      }
+    },
+    {
+      "narration": "Why? The airline runs the whole currency. It issues the miles, and sets what they buy.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🏦",
+        "text": "Its own currency"
+      }
+    },
+    {
+      "narration": "Delta's rules say award prices can change at any time, without notice. They also say your miles aren't your property.",
+      "visual": {
+        "type": "text",
+        "text": "Not yours",
+        "sub": "says Delta's rule book",
+        "emoji": "📜"
+      }
+    },
+    {
+      "narration": "And miles are big business. In 2025, American Express paid Delta 8.2 billion dollars.",
+      "visual": {
+        "type": "number",
+        "value": 8.2,
+        "prefix": "$",
+        "suffix": "B",
+        "label": "Amex paid Delta in 2025",
+        "emoji": "💳"
+      }
+    },
+    {
+      "narration": "It isn't always bad news. In that study, American's award tickets got 21 percent cheaper.",
+      "visual": {
+        "type": "icon",
+        "emoji": "📉",
+        "text": "American: 21% less"
+      }
+    },
+    {
+      "narration": "But cash in a savings account can earn interest. Miles just sit there, and someone else sets the price.",
+      "visual": {
+        "type": "text",
+        "text": "No interest",
+        "sub": "and no fixed price",
+        "emoji": "⏳"
+      }
+    }
+  ],
+  "thumbnail_text": "They Set the Price",
+  "thumbnail_emoji": "✈️",
+  "contains_synthetic_media": false
+}

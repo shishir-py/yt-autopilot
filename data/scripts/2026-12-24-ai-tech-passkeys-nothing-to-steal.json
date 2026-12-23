@@ -1,0 +1,113 @@
+{
+  "id": "2026-12-24-ai-tech-passkeys-nothing-to-steal",
+  "pillar": "ai_tech",
+  "title": "Passkeys: the login a fake website can't steal",
+  "description": "A passkey swaps your password for a pair of keys, and the website only ever gets one of them. Here's why that stops phishing.",
+  "tags": [
+    "passkeys",
+    "passwords",
+    "phishing",
+    "cybersecurity",
+    "online security",
+    "how passkeys work",
+    "tech explained",
+    "shorts"
+  ],
+  "sources": [
+    "Passkey Central (FIDO Alliance), How passkeys work: https://www.passkeycentral.org/introduction-to-passkeys/how-passkeys-work",
+    "Trail of Bits, The cryptography behind passkeys: https://blog.trailofbits.com/2025/05/14/the-cryptography-behind-passkeys/",
+    "FIDO Alliance, Passkey Index October 2026: https://fidoalliance.org/wp-content/uploads/2026/10/Passkey-Index-October-2026.pdf",
+    "FIDO Alliance, 7 billion passkeys and counting: https://fidoalliance.org/7-billion-passkeys-and-counting-the-next-chapter-of-passwordless-authentication/"
+  ],
+  "scenes": [
+    {
+      "narration": "A perfect copy of your bank's website can steal your password. It can't steal your passkey.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🎣",
+        "text": "Fake site, no catch"
+      }
+    },
+    {
+      "narration": "A password is a shared secret. You hand it over every time you log in.",
+      "visual": {
+        "type": "text",
+        "text": "Shared secret",
+        "sub": "typed in every time",
+        "emoji": "🤫"
+      }
+    },
+    {
+      "narration": "A passkey is two matching keys. The website gets the public one. The private one stays in your device or password manager.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🔑",
+        "text": "Two keys, one stays"
+      }
+    },
+    {
+      "narration": "At login, the site sends a random challenge. Your private key signs it. The public key checks it.",
+      "visual": {
+        "type": "text",
+        "text": "Sign this",
+        "sub": "a new challenge each time",
+        "emoji": "✍️"
+      }
+    },
+    {
+      "narration": "So hackers who raid the website only get public keys. Those can't log in as you.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🗄️",
+        "text": "Useless loot"
+      }
+    },
+    {
+      "narration": "And each passkey is tied to one site. On a lookalike, it won't work.",
+      "visual": {
+        "type": "text",
+        "text": "Wrong site",
+        "sub": "so no login",
+        "emoji": "🚫"
+      }
+    },
+    {
+      "narration": "The industry group behind passkeys reports 93 percent of those sign-ins succeed, versus 78 for older methods.",
+      "visual": {
+        "type": "chart",
+        "title": "Sign-ins that work",
+        "labels": [
+          "Passkey",
+          "Older"
+        ],
+        "values": [
+          93,
+          78
+        ],
+        "fmt": "{}%",
+        "highlight": "Passkey"
+      }
+    },
+    {
+      "narration": "By its estimate, 7 billion were in use by October 2026.",
+      "visual": {
+        "type": "number",
+        "value": 7,
+        "suffix": "B",
+        "label": "passkeys in use, FIDO estimate",
+        "emoji": "🌍"
+      }
+    },
+    {
+      "narration": "You can't be tricked into typing a secret you never type.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🔒",
+        "text": "Never typed"
+      }
+    }
+  ],
+  "thumbnail_text": "Nothing to Steal",
+  "thumbnail_emoji": "🔑",
+  "contains_synthetic_media": false
+}

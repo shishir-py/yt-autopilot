@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-24-how-things-work-ice-floats-fish-live",
+  "pillar": "how_things_work",
+  "title": "If ice sank, winter could kill a whole lake",
+  "description": "Water does something odd just before it freezes. That quirk puts the ice on top and leaves room for fish underneath.",
+  "tags": [
+    "why ice floats",
+    "water",
+    "ice",
+    "physics",
+    "lakes in winter",
+    "science explained",
+    "how things work",
+    "shorts"
+  ],
+  "sources": [
+    "USGS Water Science School, Water Density: https://www.usgs.gov/water-science-school/science/water-density",
+    "University of Alaska Fairbanks Geophysical Institute, Surprises in ice: https://www.gi.alaska.edu/alaska-science-forum/surprises-ice",
+    "Maine DEP, lake lesson on seasonal temperature: https://www1.maine.gov/dep/water/lakes/lessons/seasonalmagic.pdf",
+    "West Texas A&M University, Why does ice form on the top of a lake?: https://wtamu.edu/~cbaird/sq/2013/12/05/why-does-ice-form-on-the-top-of-a-lake/",
+    "WorldAtlas, Why Does Ice Float?: https://www.worldatlas.com/science/why-does-ice-float-2026.html"
+  ],
+  "scenes": [
+    {
+      "narration": "The ice cube floating in your drink is breaking a rule. And fish depend on it.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🧊",
+        "text": "The rule breaker"
+      }
+    },
+    {
+      "narration": "Most liquids get denser when they freeze, so the solid sinks. Water does the opposite.",
+      "visual": {
+        "type": "text",
+        "text": "Backwards",
+        "sub": "ice is lighter",
+        "emoji": "🙃"
+      }
+    },
+    {
+      "narration": "As it freezes, its molecules lock into a roomy six-sided pattern. That makes ice about 9 percent less dense.",
+      "visual": {
+        "type": "number",
+        "value": 9,
+        "suffix": "%",
+        "label": "less dense than liquid water",
+        "emoji": "❄️"
+      }
+    },
+    {
+      "narration": "But the trick starts before freezing. Water is densest at about 39 degrees Fahrenheit, or 4 Celsius.",
+      "visual": {
+        "type": "text",
+        "text": "39°F",
+        "sub": "water at its densest",
+        "emoji": "🌡️"
+      }
+    },
+    {
+      "narration": "So in winter, that water sinks to the bottom. Colder water stays on top, and freezes there.",
+      "visual": {
+        "type": "chart",
+        "title": "Lake in winter",
+        "labels": [
+          "Top",
+          "Bottom"
+        ],
+        "values": [
+          32,
+          39
+        ],
+        "fmt": "{}°F",
+        "highlight": "Bottom"
+      }
+    },
+    {
+      "narration": "The ice becomes a floating lid. In a deep enough lake, the water below stays liquid all winter.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🐟",
+        "text": "Liquid all winter"
+      }
+    },
+    {
+      "narration": "If ice sank instead, lakes could freeze solid from the bottom up. Little would survive in them.",
+      "visual": {
+        "type": "text",
+        "text": "Solid lake",
+        "sub": "from the bottom up",
+        "emoji": "🥶"
+      }
+    },
+    {
+      "narration": "So that floating ice cube is the same quirk that gets fish through winter.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🥤",
+        "text": "Same quirk"
+      }
+    }
+  ],
+  "thumbnail_text": "Fish Need This",
+  "thumbnail_emoji": "🧊",
+  "contains_synthetic_media": false
+}
