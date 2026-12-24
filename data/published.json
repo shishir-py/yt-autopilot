@@ -287,6 +287,30 @@
       "slot": null,
       "made_at": "2026-12-23T23:33:03+00:00",
       "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-25-ai-tech-six-fingers-gibberish",
+      "title": "Why AI drew six fingers and gibberish signs",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2026-12-24T23:33:30+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-25-how-things-work-key-fits-other-homes",
+      "title": "Your house key probably fits a stranger's door",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2026-12-24T23:33:30+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-25-money-overdraft-fee-math",
+      "title": "The $34 fee for being $24 short",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2026-12-24T23:33:30+00:00",
+      "status": "delivered_for_manual_posting"
     }
   ]
 }

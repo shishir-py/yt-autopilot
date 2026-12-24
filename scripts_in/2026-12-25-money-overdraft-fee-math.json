@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-25-money-overdraft-fee-math",
+  "pillar": "money",
+  "title": "The $34 fee for being $24 short",
+  "description": "Overdraft fees brought larger U.S. banks billions a year. Here's the math on one fee, who paid most, and what changed.",
+  "tags": [
+    "overdraft fees",
+    "bank fees",
+    "banking",
+    "checking account",
+    "personal finance",
+    "money explained",
+    "how banks make money",
+    "shorts"
+  ],
+  "sources": [
+    "CFPB, Small debit purchases lead to expensive overdraft charges: https://www.consumerfinance.gov/archive/newsroom/cfpb-finds-small-debit-purchases-lead-to-expensive-overdraft-charges/",
+    "Congressional Research Service, Overdraft policy brief: https://www.congress.gov/crs_external_products/IF/PDF/IF11460/IF11460.7.pdf",
+    "St. Louis Fed, Is the Era of Overdraft Fees Over?: https://www.stlouisfed.org/publications/regional-economist/2023/mar/is-era-overdraft-fees-over",
+    "Motley Fool Money, Overdraft fee statistics: https://www.fool.com/money/research/overdraft-fee-statistics"
+  ],
+  "scenes": [
+    {
+      "narration": "Spend 24 dollars you don't have, and your bank could charge you 34 dollars for it.",
+      "visual": {
+        "type": "icon",
+        "emoji": "💳",
+        "text": "$24 short, $34 fee"
+      }
+    },
+    {
+      "narration": "In 2014, a U.S. regulator found most debit card overdraft fees came from purchases of 24 dollars or less.",
+      "visual": {
+        "type": "text",
+        "text": "$24 or less",
+        "sub": "most debit overdrafts, 2014",
+        "emoji": "🧾"
+      }
+    },
+    {
+      "narration": "The typical fee was 34 dollars. Treat that as a three-day loan, and the interest rate is 17,000 percent a year.",
+      "visual": {
+        "type": "number",
+        "value": 17000,
+        "prefix": "",
+        "suffix": "%",
+        "label": "yearly rate on a 3-day, $24 loan",
+        "emoji": "🤯"
+      }
+    },
+    {
+      "narration": "A small group paid most of it. 9 percent of accounts paid 79 percent of the fees.",
+      "visual": {
+        "type": "chart",
+        "title": "The 9% who overdraw most",
+        "labels": [
+          "Accounts",
+          "Fees paid"
+        ],
+        "values": [
+          9,
+          79
+        ],
+        "fmt": "{}%",
+        "highlight": "Fees paid"
+      }
+    },
+    {
+      "narration": "In 2019, larger banks collected 11.7 billion dollars from overdrafts and bounced payments. Then some cut back.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🏦",
+        "text": "$11.7 billion in 2019"
+      }
+    },
+    {
+      "narration": "Bank of America went from 35 dollars to 10. Citi dropped the fee completely.",
+      "visual": {
+        "type": "text",
+        "text": "$35 to $10",
+        "sub": "Bank of America's cut",
+        "emoji": "✂️"
+      }
+    },
+    {
+      "narration": "By 2023, the total had nearly halved. In 2025, it crept up again.",
+      "visual": {
+        "type": "chart",
+        "title": "Fees, larger banks",
+        "labels": [
+          "2019",
+          "2023",
+          "2025"
+        ],
+        "values": [
+          11.7,
+          6.0,
+          6.3
+        ],
+        "fmt": "${}B",
+        "highlight": "2025"
+      }
+    },
+    {
+      "narration": "And for everyday debit card purchases, U.S. banks can only charge that fee if you opted in.",
+      "visual": {
+        "type": "icon",
+        "emoji": "✅",
+        "text": "Only if you opted in"
+      }
+    }
+  ],
+  "thumbnail_text": "Tiny Buy, Big Fee",
+  "thumbnail_emoji": "💳",
+  "contains_synthetic_media": false
+}

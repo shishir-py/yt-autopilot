@@ -1,0 +1,102 @@
+{
+  "id": "2026-12-25-how-things-work-key-fits-other-homes",
+  "pillar": "how_things_work",
+  "title": "Your house key probably fits a stranger's door",
+  "description": "A pin tumbler lock only has so many possible keys. Here's how it works, and the math on how many homes could share yours.",
+  "tags": [
+    "locks",
+    "how locks work",
+    "pin tumbler lock",
+    "keys",
+    "home",
+    "engineering",
+    "how things work",
+    "shorts"
+  ],
+  "sources": [
+    "Marketplace, Is there a chance your key could work on another house?: https://www.marketplace.org/story/2024/03/22/is-there-a-chance-your-key-could-work-on-another-house",
+    "Wikipedia, Pin tumbler lock: https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+    "Explain That Stuff, Locks: https://explainthatstuff.com/yalelock.html",
+    "U.S. Census Bureau, Housing Vacancies, Q3 2025: https://www.census.gov/housing/hvs/files/qtr325/Q325press.pdf"
+  ],
+  "scenes": [
+    {
+      "narration": "Your house key can probably open a stranger's front door. You'd just never find it.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🔑",
+        "text": "Whose door is it?"
+      }
+    },
+    {
+      "narration": "Inside a typical lock is a row of five or six pin stacks, pushed down by springs.",
+      "visual": {
+        "type": "number",
+        "value": 5,
+        "prefix": "",
+        "suffix": "",
+        "label": "or 6 pin stacks in a typical lock",
+        "emoji": "📍"
+      }
+    },
+    {
+      "narration": "Each stack is split in two. Without the key, the top halves jam the cylinder.",
+      "visual": {
+        "type": "text",
+        "text": "Jammed",
+        "sub": "pins block the cylinder",
+        "emoji": "🔒"
+      }
+    },
+    {
+      "narration": "Your key lifts every stack to an exact height. The splits line up, and the cylinder turns.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🔓",
+        "text": "All lined up"
+      }
+    },
+    {
+      "narration": "Linus Yale Junior patented this flat key design in 1861.",
+      "visual": {
+        "type": "text",
+        "text": "1861",
+        "sub": "Yale's flat key patent",
+        "emoji": "📜"
+      }
+    },
+    {
+      "narration": "But there are only so many ways to cut a key. One common American type has about 72,000.",
+      "visual": {
+        "type": "number",
+        "value": 72000,
+        "prefix": "",
+        "suffix": "",
+        "label": "possible keys, one common type",
+        "emoji": "🗝️"
+      }
+    },
+    {
+      "narration": "The U.S. has about 148 million homes. If they all used that type, your key would fit roughly 2,000 of them.",
+      "visual": {
+        "type": "number",
+        "value": 2000,
+        "prefix": "",
+        "suffix": "",
+        "label": "homes your key could fit",
+        "emoji": "🏘️"
+      }
+    },
+    {
+      "narration": "But for any one door, the odds are 1 in 72,000. Your key isn't unique. It's just hard to match.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🎲",
+        "text": "1 in 72,000"
+      }
+    }
+  ],
+  "thumbnail_text": "Not Just Yours",
+  "thumbnail_emoji": "🔑",
+  "contains_synthetic_media": false
+}

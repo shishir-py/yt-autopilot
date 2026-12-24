@@ -26,6 +26,7 @@ money:
   - title: "Why airline miles lose value over time"
     used: 2026-12-24-money-airline-miles-lose-value
   - title: "How overdraft fees became a multi-billion dollar business, and what changed"
+    used: 2026-12-25-money-overdraft-fee-math
   - title: "Why insurance companies invest your premiums before paying claims"
   - title: "How 'free' stock trading apps make money (payment for order flow)"
   - title: "Why compound interest beats a pay raise over 30 years, with real numbers"
@@ -67,6 +68,7 @@ ai_tech:
   - title: "How passkeys replace passwords"
     used: 2026-12-24-ai-tech-passkeys-nothing-to-steal
   - title: "Why AI image generators struggled with hands and text"
+    used: 2026-12-25-ai-tech-six-fingers-gibberish
   - title: "How your phone knows which way is up"
   - title: "What actually happens to a deleted file"
   - title: "How two-factor codes on your phone are generated without internet"
@@ -105,6 +107,7 @@ how_things_work:
   - title: "Why ice floats and why it matters for life on Earth"
     used: 2026-12-24-how-things-work-ice-floats-fish-live
   - title: "How a lock and key actually work (pin tumbler)"
+    used: 2026-12-25-how-things-work-key-fits-other-homes
   - title: "How a dam makes electricity"
   - title: "How barcodes at the supermarket work"
   - title: "How a refrigerator moves heat out of the box"

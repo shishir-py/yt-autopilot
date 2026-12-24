@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-25-ai-tech-six-fingers-gibberish",
+  "pillar": "ai_tech",
+  "title": "Why AI drew six fingers and gibberish signs",
+  "description": "AI image tools learned what hands and words look like, not how they work. Here's the spelling test that showed the problem.",
+  "tags": [
+    "ai images",
+    "ai art",
+    "ai hands",
+    "image generator",
+    "artificial intelligence",
+    "how ai works",
+    "tech explained",
+    "shorts"
+  ],
+  "sources": [
+    "Google Research, Character-Aware Models Improve Visual Text Rendering: https://ar5iv.labs.arxiv.org/html/2212.10562",
+    "The Conversation, Why do AI image generators struggle to write and count?: https://theconversation.com/if-ai-image-generators-are-so-smart-why-do-they-struggle-to-write-and-count-208485",
+    "PetaPixel, Why AI image generators can't get hands right: https://petapixel.com/2023/03/02/why-ai-image-generators-cant-get-hands-right/",
+    "IMG.LY, 2026 GenAI Benchmarks, text reliability: https://img.ly/ai-benchmarks/findings/text-reliability/"
+  ],
+  "scenes": [
+    {
+      "narration": "Why did AI pictures give people six fingers, and fill shop signs with gibberish?",
+      "visual": {
+        "type": "icon",
+        "emoji": "🖐️",
+        "text": "Count the fingers"
+      }
+    },
+    {
+      "narration": "Because these tools learned from pictures, not rules. Nobody told them a hand has five fingers.",
+      "visual": {
+        "type": "text",
+        "text": "No rules",
+        "sub": "just lots of pictures",
+        "emoji": "🖼️"
+      }
+    },
+    {
+      "narration": "And in photos, hands are often small, half hidden, or holding something. That's a messy way to learn.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🤝",
+        "text": "Small and hidden"
+      }
+    },
+    {
+      "narration": "Words had an extra problem. Many tools read your prompt in chunks. A common word becomes one code, with its letters hidden.",
+      "visual": {
+        "type": "text",
+        "text": "STOP = 1 code",
+        "sub": "the letters are hidden",
+        "emoji": "🛑"
+      }
+    },
+    {
+      "narration": "In 2022, Google researchers gave one of those text readers a spelling test. It got just 66 percent of the most common words right.",
+      "visual": {
+        "type": "number",
+        "value": 66,
+        "prefix": "",
+        "suffix": "%",
+        "label": "of common words spelled right",
+        "emoji": "📝"
+      }
+    },
+    {
+      "narration": "A model that reads character by character got 98 percent.",
+      "visual": {
+        "type": "chart",
+        "title": "Spelling test",
+        "labels": [
+          "Chunks",
+          "Letters"
+        ],
+        "values": [
+          66,
+          98
+        ],
+        "fmt": "{}%",
+        "highlight": "Letters"
+      }
+    },
+    {
+      "narration": "Newer tools do better. In one company's 2026 test of 31 image models, 15 got full marks for text.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🏅",
+        "text": "15 of 31: full marks"
+      }
+    },
+    {
+      "narration": "So a garbled sign can still give a fake away. A perfect one proves nothing.",
+      "visual": {
+        "type": "text",
+        "text": "Looks right?",
+        "sub": "that proves nothing",
+        "emoji": "🔍"
+      }
+    }
+  ],
+  "thumbnail_text": "It Can't Count",
+  "thumbnail_emoji": "🖐️",
+  "contains_synthetic_media": false
+}
