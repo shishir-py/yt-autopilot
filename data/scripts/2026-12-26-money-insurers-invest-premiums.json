@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-26-money-insurers-invest-premiums",
+  "pillar": "money",
+  "title": "Insurers lost $20B on insurance. Then they invested.",
+  "description": "In 2023, U.S. property and casualty insurers spent more than they collected in premiums. Here's how the money they hold in between, called float, fills the gap.",
+  "tags": [
+    "insurance",
+    "insurance float",
+    "how insurance works",
+    "premiums",
+    "investing",
+    "personal finance",
+    "economics",
+    "money",
+    "shorts"
+  ],
+  "sources": [
+    "NAIC, 2025 Annual Property & Casualty Insurance Industry Analysis Report: https://content.naic.org/sites/default/files/2025-annual-property-and-casualty-and-title-insurance-industries-analysis-report.pdf",
+    "Artemis, How Berkshire Hathaway thinks of float (2013 shareholder letter): https://www.artemis.bm/news/how-berkshire-hathaway-thinks-of-reinsurance-float-warren-buffett/",
+    "Insurance Business, Berkshire Hathaway's 2025 results: https://www.insurancebusinessmag.com/us/news/breaking-news/berkshire-hathaways-2025-operating-earnings-slip-as-float-climbs-to-176-billion-566943.aspx"
+  ],
+  "scenes": [
+    {
+      "narration": "In 2023, American home, car and business insurers lost almost 20 billion dollars selling insurance.",
+      "visual": {
+        "type": "icon",
+        "emoji": "☂️",
+        "text": "Lost on insurance"
+      }
+    },
+    {
+      "narration": "For every 100 dollars of premiums, about 102 went out in claims and costs.",
+      "visual": {
+        "type": "number",
+        "value": 102,
+        "prefix": "$",
+        "suffix": "",
+        "label": "spent per $100 of premiums, 2023",
+        "emoji": "🧾"
+      }
+    },
+    {
+      "narration": "So how do they stay in business? Timing.",
+      "visual": {
+        "type": "text",
+        "text": "Timing",
+        "sub": "that's the trick",
+        "emoji": "⏳"
+      }
+    },
+    {
+      "narration": "You pay your premium today. A claim might come months or years later, or never.",
+      "visual": {
+        "type": "icon",
+        "emoji": "📅",
+        "text": "Pay now, claim later"
+      }
+    },
+    {
+      "narration": "In between, the insurer holds the money and invests it. The industry calls it float.",
+      "visual": {
+        "type": "text",
+        "text": "Float",
+        "sub": "money held for future claims",
+        "emoji": "🏦"
+      }
+    },
+    {
+      "narration": "In that same year, those investments earned them about 70 billion dollars.",
+      "visual": {
+        "type": "chart",
+        "title": "U.S. insurers, 2023",
+        "labels": [
+          "Loss",
+          "Earned"
+        ],
+        "values": [
+          19.7,
+          70.3
+        ],
+        "fmt": "${}B",
+        "highlight": "Earned"
+      }
+    },
+    {
+      "narration": "One company, Berkshire Hathaway, held about 176 billion dollars of float at the end of 2025.",
+      "visual": {
+        "type": "number",
+        "value": 176,
+        "prefix": "$",
+        "suffix": "B",
+        "label": "Berkshire's float, end of 2025",
+        "emoji": "💰"
+      }
+    },
+    {
+      "narration": "In good years, insurers profit on both sides. In bad years, float can fill the gap. Your premium has a second job.",
+      "visual": {
+        "type": "icon",
+        "emoji": "💼",
+        "text": "Your premium's second job"
+      }
+    }
+  ],
+  "thumbnail_text": "Your Money Works",
+  "thumbnail_emoji": "☂️",
+  "contains_synthetic_media": false
+}

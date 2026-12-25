@@ -311,6 +311,30 @@
       "slot": null,
       "made_at": "2026-12-24T23:33:30+00:00",
       "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-26-ai-tech-which-way-is-up",
+      "title": "Drop your phone and it loses track of 'up'",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2026-12-25T23:33:21+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-26-how-things-work-hoover-dam-head",
+      "title": "Hoover Dam lost a third of its power. Nothing broke.",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2026-12-25T23:33:21+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-26-money-insurers-invest-premiums",
+      "title": "Insurers lost $20B on insurance. Then they invested.",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2026-12-25T23:33:21+00:00",
+      "status": "delivered_for_manual_posting"
     }
   ]
 }

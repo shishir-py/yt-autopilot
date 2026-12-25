@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-26-how-things-work-hoover-dam-head",
+  "pillar": "how_things_work",
+  "title": "Hoover Dam lost a third of its power. Nothing broke.",
+  "description": "A dam's power comes from how far the water falls, not how big the lake is. Hoover Dam shows what happens when the lake drops.",
+  "tags": [
+    "hoover dam",
+    "lake mead",
+    "hydropower",
+    "how dams work",
+    "electricity",
+    "engineering",
+    "energy",
+    "how things work",
+    "shorts"
+  ],
+  "sources": [
+    "U.S. Bureau of Reclamation, Final EIS Technical Appendix 15, Dams and Electrical Power Resources: https://www.usbr.gov/ColoradoRiverBasin/post2026/final-eis/docs/Vol-III/P26-FEIS_TA_15_Dams_508.pdf",
+    "U.S. Bureau of Reclamation, news release, May 21, 2026: https://www.usbr.gov/newsroom/news-release/5340",
+    "EIA, Hoover Dam hydroelectric plant: https://www.eia.gov/kids/for-teachers/field-trips/hoover-dam-hydroelectric-plant.php",
+    "OpenStax, University Physics Volume 1, Chapter 14: https://openstax.org/books/university-physics-volume-1/pages/chapter-14",
+    "FOX5 Las Vegas, Lake Mead's decline threatens Hoover Dam power (Nov 2026): https://www.fox5vegas.com/2026/11/17/fox5-investigates-lake-meads-decline-threatens-hoover-dam-power-what-does-that-mean-your-electric-bill/",
+    "WorldAtlas, Hoover Dam was built for 2,080 megawatts: https://www.worldatlas.com/lakes/hoover-dam-was-built-for-2080-megawatts-it-now-makes-1300.html"
+  ],
+  "scenes": [
+    {
+      "narration": "Hoover Dam has lost more than a third of its peak power, and its turbines aren't broken.",
+      "visual": {
+        "type": "icon",
+        "emoji": "⚡",
+        "text": "Where did it go?"
+      }
+    },
+    {
+      "narration": "A dam works by letting water fall. It rushes down pipes 30 feet wide and spins a turbine.",
+      "visual": {
+        "type": "number",
+        "value": 30,
+        "prefix": "",
+        "suffix": "",
+        "label": "feet wide: the pipes inside the dam",
+        "emoji": "🌊"
+      }
+    },
+    {
+      "narration": "The turbine spins magnets inside coils of copper wire, and that makes electricity.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🧲",
+        "text": "Magnets spin"
+      }
+    },
+    {
+      "narration": "Here's the surprise. The push at the bottom doesn't depend on how long or wide the lake is. Only how deep.",
+      "visual": {
+        "type": "text",
+        "text": "Only depth",
+        "sub": "not the size of the lake",
+        "emoji": "📏"
+      }
+    },
+    {
+      "narration": "So when Lake Mead drops, every gallon falls a shorter distance and makes less power.",
+      "visual": {
+        "type": "icon",
+        "emoji": "📉",
+        "text": "Shorter fall"
+      }
+    },
+    {
+      "narration": "Hoover's maximum was 2,074 megawatts. With the lake near 1,035 feet above sea level, it's about 1,274.",
+      "visual": {
+        "type": "chart",
+        "title": "Hoover Dam peak (MW)",
+        "labels": [
+          "Maximum",
+          "Low lake"
+        ],
+        "values": [
+          2074,
+          1274
+        ],
+        "fmt": "{}",
+        "highlight": "Low lake"
+      }
+    },
+    {
+      "narration": "In November 2026, the lake was two feet above that line. Below it, 12 of the 17 turbines risk serious damage.",
+      "visual": {
+        "type": "number",
+        "value": 12,
+        "prefix": "",
+        "suffix": "",
+        "label": "of 17 turbines at risk below 1,035 ft",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "narration": "Capacity would then fall to about 382. A dam doesn't really run on water. It runs on height.",
+      "visual": {
+        "type": "text",
+        "text": "Height",
+        "sub": "is the real fuel",
+        "emoji": "🏔️"
+      }
+    }
+  ],
+  "thumbnail_text": "The Lake Shrank",
+  "thumbnail_emoji": "⚡",
+  "contains_synthetic_media": false
+}

@@ -1,0 +1,109 @@
+{
+  "id": "2026-12-26-ai-tech-which-way-is-up",
+  "pillar": "ai_tech",
+  "title": "Drop your phone and it loses track of 'up'",
+  "description": "Your phone finds 'up' with a tiny weight on silicon springs. In free fall, that sensor reads almost zero. Here's why.",
+  "tags": [
+    "accelerometer",
+    "smartphone",
+    "how phones work",
+    "sensors",
+    "MEMS",
+    "physics",
+    "tech explained",
+    "ai tech",
+    "shorts"
+  ],
+  "sources": [
+    "Android Open Source Project, Sensor types: https://source.android.com/docs/core/interaction/sensors/sensor-types",
+    "arXiv, A mechanical model of the smartphone's accelerometer: https://arxiv.org/pdf/1507.02224",
+    "IBTimes, How does an accelerometer work in a smartphone? (Bill Hammack): https://www.ibtimes.com/how-does-accelerometer-work-smartphone-bill-hammack-engineer-guy-explains-full-text-699762",
+    "UC Santa Barbara, ME141B lecture 11 (Analog Devices accelerometers): https://sites.engineering.ucsb.edu/~sumita/courses/Courses/ME141B/ME141B_lecture_11_F10.pdf",
+    "Analog Devices, Accelerometer and gyroscope sensors: https://www.analog.com/en/resources/technical-articles/accelerometer-and-gyroscopes-sensors-operation-sensing-and-applications.html"
+  ],
+  "scenes": [
+    {
+      "narration": "Drop your phone, and the sensor that tells it which way is up goes almost blank.",
+      "visual": {
+        "type": "icon",
+        "emoji": "📱",
+        "text": "Which way is up?"
+      }
+    },
+    {
+      "narration": "That sensor is called an accelerometer. Inside is a tiny weight, held by springs, all carved from silicon.",
+      "visual": {
+        "type": "text",
+        "text": "A tiny weight",
+        "sub": "on silicon springs",
+        "emoji": "⚖️"
+      }
+    },
+    {
+      "narration": "One classic design is just 500 microns across. That's half a millimeter.",
+      "visual": {
+        "type": "number",
+        "value": 500,
+        "prefix": "",
+        "suffix": "",
+        "label": "microns across, half a millimeter",
+        "emoji": "🔬"
+      }
+    },
+    {
+      "narration": "When you tilt the phone, gravity pulls the weight slightly to one side.",
+      "visual": {
+        "type": "icon",
+        "emoji": "↘️",
+        "text": "Gravity tugs it"
+      }
+    },
+    {
+      "narration": "That changes the electrical signal between tiny plates. Three directions, three readings, and your screen knows when to flip.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🔄",
+        "text": "Time to flip"
+      }
+    },
+    {
+      "narration": "The movement is absurdly small. In one early airbag sensor, the weight moved 20 nanometers at most.",
+      "visual": {
+        "type": "number",
+        "value": 20,
+        "prefix": "",
+        "suffix": "",
+        "label": "nanometers of movement, at most",
+        "emoji": "📏"
+      }
+    },
+    {
+      "narration": "Lying on a table, your phone reads 9.8, the pull of gravity. In free fall, it reads close to zero.",
+      "visual": {
+        "type": "chart",
+        "title": "Sensor reading (m/s²)",
+        "labels": [
+          "On table",
+          "Falling"
+        ],
+        "values": [
+          9.8,
+          0
+        ],
+        "fmt": "{}",
+        "highlight": "On table"
+      }
+    },
+    {
+      "narration": "The weight and the phone fall together, so nothing pushes on the springs. To that sensor, falling feels like floating in space.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🧑‍🚀",
+        "text": "Falling = floating"
+      }
+    }
+  ],
+  "thumbnail_text": "Which Way Up?",
+  "thumbnail_emoji": "📱",
+  "contains_synthetic_media": false
+}

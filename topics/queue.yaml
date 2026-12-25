@@ -28,6 +28,7 @@ money:
   - title: "How overdraft fees became a multi-billion dollar business, and what changed"
     used: 2026-12-25-money-overdraft-fee-math
   - title: "Why insurance companies invest your premiums before paying claims"
+    used: 2026-12-26-money-insurers-invest-premiums
   - title: "How 'free' stock trading apps make money (payment for order flow)"
   - title: "Why compound interest beats a pay raise over 30 years, with real numbers"
   - title: "How a mortgage's first payments are mostly interest (amortization)"
@@ -70,6 +71,7 @@ ai_tech:
   - title: "Why AI image generators struggled with hands and text"
     used: 2026-12-25-ai-tech-six-fingers-gibberish
   - title: "How your phone knows which way is up"
+    used: 2026-12-26-ai-tech-which-way-is-up
   - title: "What actually happens to a deleted file"
   - title: "How two-factor codes on your phone are generated without internet"
   - title: "Why your phone's camera takes better photos than its lens should allow"
@@ -109,6 +111,7 @@ how_things_work:
   - title: "How a lock and key actually work (pin tumbler)"
     used: 2026-12-25-how-things-work-key-fits-other-homes
   - title: "How a dam makes electricity"
+    used: 2026-12-26-how-things-work-hoover-dam-head
   - title: "How barcodes at the supermarket work"
   - title: "How a refrigerator moves heat out of the box"
   - title: "How a smoke detector senses smoke"
