@@ -1,0 +1,30 @@
+{
+  "id": "example-hoover-dam",
+  "pillar": "how_things_work",
+  "stage": "examples/hoover-dam.stage.js",
+  "title": "Why Hoover Dam Lost a Third of Its Power",
+  "hook": "Where did its power go?",
+  "cta": "Follow for one hidden machine a day",
+  "comment_prompt": "Would you refill Lake Mead or rebuild the turbines?",
+  "description": "Hoover Dam's peak power has dropped from 2,074 to about 1,274 megawatts, and nothing inside it is broken. This 3D cutaway shows how a hydroelectric dam really makes electricity, and why Lake Mead's water level decides everything.",
+  "hashtags": ["HooverDam", "LakeMead", "Engineering", "HowItWorks", "Shorts"],
+  "tags": ["hoover dam", "lake mead water level", "how does a dam make electricity", "hydroelectric power", "hoover dam turbines", "dam cutaway animation", "engineering explained", "how things work"],
+  "contains_synthetic_media": false,
+  "sources": [
+    "U.S. Bureau of Reclamation, news release, May 21, 2026: https://www.usbr.gov/newsroom/news-release/5340",
+    "U.S. Bureau of Reclamation, Final EIS Technical Appendix 15: https://www.usbr.gov/ColoradoRiverBasin/post2026/final-eis/docs/Vol-III/P26-FEIS_TA_15_Dams_508.pdf",
+    "FOX5 Las Vegas, Nov 17, 2026: https://www.fox5vegas.com/2026/11/17/fox5-investigates-lake-meads-decline-threatens-hoover-dam-power-what-does-that-mean-your-electric-bill/"
+  ],
+  "thumbnail_text": "The lake shrank",
+  "scenes": [
+    { "narration": "Hoover Dam has lost over a third of its peak power. And nothing inside is broken." },
+    { "narration": "Cut it open, and you can see why." },
+    { "narration": "Lake water drops into these towers, rushes down pipes 30 feet wide, and slams into a turbine." },
+    { "narration": "The turbine spins magnets past copper coils. That's your electricity." },
+    { "narration": "Now the weird part. A lake ten times wider doesn't push any harder. But a deeper one does." },
+    { "narration": "So as Lake Mead drops, every gallon hits softer." },
+    { "narration": "At its best, the dam made 2,074 megawatts. With the lake near 1,035 feet, it's about 1,274." },
+    { "narration": "In November 2026, the water was two feet above that line. Below it, 12 of the 17 turbines risk serious damage." },
+    { "narration": "That would leave just 382. A dam doesn't really run on water. It runs on height." }
+  ]
+}

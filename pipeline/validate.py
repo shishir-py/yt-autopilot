@@ -2,8 +2,9 @@
 import re
 from difflib import SequenceMatcher
 from .common import DATA, load_json, config
+from .studio import stage_path
 
-REQUIRED = ["id", "pillar", "title", "description", "tags", "scenes", "sources"]
+REQUIRED = ["id", "pillar", "title", "hook", "cta", "comment_prompt", "description", "hashtags", "tags", "thumbnail_text", "scenes", "sources"]
 BANNED = [r"\bguaranteed returns?\b", r"\byou should (buy|sell|invest in)\b", r"\bget rich quick\b", r"\bsmash (that|the) like\b"]
 
 
@@ -20,15 +21,13 @@ def check(script):
         errs.append(f"unknown pillar {script['pillar']}")
     if not re.fullmatch(r"[a-z0-9-]+", script["id"]):
         errs.append("id must be lowercase letters, digits and dashes")
-    if len(script["title"]) > (90 if short else 100):
-        errs.append("title too long (90 chars max for Shorts, #Shorts is appended)")
+    if len(script["title"]) > 60:
+        errs.append("title over 60 characters; phones cut it off")
     if len(script["description"]) > 4500:
         errs.append("description too long")
     if len(",".join(script["tags"])) > 450:
         errs.append("tags over 450 characters")
-    if not script.get("thumbnail_text"):
-        errs.append("missing thumbnail_text (2-4 punchy words)")
-    elif len(script["thumbnail_text"].split()) > 5:
+    if len(script["thumbnail_text"].split()) > 5:
         warns.append("thumbnail_text over 5 words reads poorly")
     narr = " ".join(s.get("narration", "") for s in script["scenes"])
     words = len(narr.split())
@@ -39,32 +38,27 @@ def check(script):
     if len(script["scenes"]) < min_scenes:
         errs.append(f"only {len(script['scenes'])} scenes; use {min_scenes}+ so the picture keeps changing")
     for i, s in enumerate(script["scenes"]):
-        v = s.get("visual", {})
         if not s.get("narration"):
             errs.append(f"scene {i}: empty narration")
-        if v.get("type") not in ("photo", "stock", "chart", "text", "icon", "number"):
-            errs.append(f"scene {i}: visual.type must be photo, chart, text, icon or number")
-        if v.get("type") in ("photo", "stock") and not v.get("query"):
-            errs.append(f"scene {i}: photo visual needs a query")
-        if v.get("type") == "icon" and not v.get("emoji"):
-            errs.append(f"scene {i}: icon visual needs an emoji")
-        if v.get("type") == "number":
-            try:
-                float(v["value"])
-            except Exception:
-                errs.append(f"scene {i}: number visual needs a numeric value")
-        if v.get("type") == "chart" and (len(v.get("labels", [])) != len(v.get("values", [])) or not v.get("labels")):
-            errs.append(f"scene {i}: chart labels/values mismatch")
-        if len(s.get("narration", "").split()) > (35 if short else 160):
-            warns.append(f"scene {i}: long scene ({len(s['narration'].split())} words); consider splitting")
-    types = [s.get("visual", {}).get("type") for s in script["scenes"]]
-    if len(set(types)) < 3:
-        warns.append("fewer than 3 visual types; vary photo/icon/number/chart/text")
-    for j in range(len(types) - 2):
-        if types[j] == types[j + 1] == types[j + 2]:
-            warns.append(f"scenes {j}-{j + 2} share the same visual type")
-    if "chart" not in types and script["pillar"] == "money":
-        warns.append("money video without a chart")
+        if len(s.get("narration", "").split()) > 28:
+            warns.append(f"scene {i}: long scene ({len(s['narration'].split())} words); split it so the picture changes every 3 to 6 seconds")
+    first = script["scenes"][0].get("narration", "")
+    if len(first.split()) > 20:
+        errs.append("the first scene is over 20 words; the hook must land in the first few seconds")
+    if re.match(r"(in this video|today|did you know|have you ever|welcome|hey|hi)\b", first, re.I):
+        errs.append("weak opening; start with the surprising fact itself")
+    if len(script["hook"].split()) > 7:
+        errs.append("hook over 7 words; it has to be read in one second")
+    if len(script["cta"]) > 36:
+        errs.append("cta over 36 characters; it won't fit the on-screen button")
+    if not 3 <= len(script["hashtags"]) <= 5:
+        errs.append("use 3 to 5 hashtags (Instagram allows 5, YouTube shows 3)")
+    if any(not re.fullmatch(r"[A-Za-z0-9]+", h) for h in script["hashtags"]):
+        errs.append("hashtags: letters and digits only, no # or spaces")
+    if len(script["description"]) < 120:
+        errs.append("description too thin; 2 to 3 sentences with the words people search for")
+    if not stage_path(script).exists():
+        errs.append(f"missing 3D stage {stage_path(script)} (see docs/STAGE_GUIDE.md)")
     for pat in BANNED:
         if re.search(pat, narr, re.I):
             errs.append(f"banned phrase matches /{pat}/")

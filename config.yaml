@@ -11,8 +11,6 @@ video:
   width: 1080
   height: 1920
   fps: 30
-  crf: 20
-  preset: veryfast
   target_words: [90, 150]      # ~35-58 seconds of narration
   max_seconds: 59
 schedule:
@@ -22,14 +20,14 @@ review:
   # Default: no upload. Each Short goes to /mnt/project-files/shorts/<date>/ with a .txt holding title,
   # description and tags, and shishir posts it by hand. (`produce --upload` still supports private API uploads.)
   mode: private
-photos:
-  # Openverse / Wikimedia Commons, no key. Rate-limited from shared cloud IPs, so scenes fall back to animated graphics.
-  enabled: true
 pillars:
   money:
     playlist_title: "Money, Explained"
+    accent: "#ffd23f"          # highlight colour for captions and numbers
     disclaimer: "This video is for education only and is not financial advice."
   ai_tech:
     playlist_title: "AI and Tech, Explained"
+    accent: "#4df0c0"          # highlight colour for captions and numbers
   how_things_work:
     playlist_title: "How Things Actually Work"
+    accent: "#ffc22e"          # highlight colour for captions and numbers

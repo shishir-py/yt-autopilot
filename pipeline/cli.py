@@ -1,4 +1,4 @@
-"""Usage: python -m pipeline.cli {doctor|plan|validate|render|produce|upload} [script.json]"""
+"""Usage: python -m pipeline.cli {doctor|plan|validate|preview|render|produce|upload} [script.json]"""
 import argparse, json, os, sys
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -22,10 +22,12 @@ def cmd_doctor(_):
         good = (ROOT / f).exists()
         ok &= good
         print(f"{'OK ' if good else 'MISSING'} {f}  (run scripts/setup.sh)")
+    three = (ROOT / "studio/node_modules/three").exists(); ok &= three
+    print(f"{'OK ' if three else 'MISSING'} studio/node_modules  (run scripts/setup.sh)")
     for k in ["YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"]:
         print(f"{'OK ' if os.environ.get(k) else 'MISSING'} env {k}")
     import requests
-    for host in ["https://commons.wikimedia.org", "https://api.openverse.org", "https://oauth2.googleapis.com", "https://www.googleapis.com"]:
+    for host in ["https://registry.npmjs.org", "https://github.com"]:
         try:
             requests.head(host, timeout=10)
             print(f"OK  network {host}")
@@ -50,8 +52,14 @@ def cmd_validate(a):
     return 1 if errs else 0
 
 
+def cmd_preview(a):
+    """Contact sheet of a few frames (two per scene, or the seconds given with --at)."""
+    from .studio import render
+    render(a.script, preview=a.at)
+
+
 def cmd_render(a):
-    from .render import render
+    from .studio import render
     render(a.script)
 
 
@@ -73,19 +81,24 @@ def cmd_upload(a):
     print(json.dumps({"youtube_id": vid, "studio_url": f"https://studio.youtube.com/video/{vid}/edit", "notes": notes}, indent=2))
 
 
+def post_text(script, cfg):
+    """The four things needed to post a Reel or Short: title, description, hashtags and tags, on-screen text and hooks."""
+    disc = cfg["pillars"][script["pillar"]].get("disclaimer")
+    names = "; ".join(dict.fromkeys(s.split(",")[0].strip() for s in script["sources"]))
+    desc = "\n\n".join(p for p in [script["description"].strip(), script["comment_prompt"].strip() + " Tell me in the comments.",
+                                    f"Sources: {names}." + (f" {disc}" if disc else "") + " AI voice."] if p)
+    tags = " ".join("#" + h for h in script["hashtags"])
+    return (f"TITLE\n{script['title']}\n\nDESCRIPTION\n{desc}\n\nHASHTAGS AND TAGS\n{tags}\n\nYouTube Tags box: {', '.join(script['tags'])}\n\n"
+            f"ON-SCREEN TEXT AND HOOKS\nOpening text: {script['hook']}\nFirst line spoken: {script['scenes'][0]['narration']}\n"
+            f"Call to action: {script['cta']}\nCover text: {script['thumbnail_text']}\nPinned comment: {script['comment_prompt']}\n")
+
+
 def package(out, dest_root):
-    """Write post.txt (title, description, tags) and copy the video to the delivery folder for manual posting."""
+    """Write post.txt and copy the video, cover and thumbnail to the delivery folder for manual posting."""
     import shutil
-    from .upload import build_description
     cfg = config()
     script = load_json(out / "script.json")
-    title = script["title"] + (" #Shorts" if "#shorts" not in script["title"].lower() else "")
-    desc = build_description(script, cfg, None, load_json(out / "credits.json"))
-    tags = script["tags"] + cfg["channel"]["default_tags"]
-    hashtags = " ".join("#" + "".join(w.capitalize() for w in t.split()) for t in tags[:3])
-    text = (f"THUMBNAIL: {script['id']}-thumbnail.jpg (1280x720, YouTube custom thumbnail); "
-            f"{script['id']}-cover.jpg (1080x1920, Shorts/Reels cover)\n\nTITLE\n{title}\n\nDESCRIPTION\n{desc}\n\n{hashtags} #Shorts\n\n"
-            f"TAGS (paste into YouTube's Tags box)\n{', '.join(tags)}\n")
+    text = post_text(script, cfg)
     (out / "post.txt").write_text(text)
     date = script["id"][:10]
     dest = Path(dest_root) / date
@@ -105,23 +118,10 @@ def package(out, dest_root):
     print(json.dumps({"video": str(dest / f"{script['id']}.mp4"), "post_text": str(dest / f"{script['id']}.txt")}, indent=2))
 
 
-def cmd_thumbs(a):
-    """Re-make thumbnails for an already-delivered script (no photo search) and copy them to the delivery folder."""
-    import shutil
-    from .graphics import make_thumbnails
-    script = load_json(a.script)
-    out = ROOT / "out" / script["id"]; out.mkdir(parents=True, exist_ok=True)
-    make_thumbnails(script, out)
-    dest = Path(a.dest) / script["id"][:10]; dest.mkdir(parents=True, exist_ok=True)
-    for name in ("thumbnail", "cover"):
-        shutil.copy(out / f"{name}.jpg", dest / f"{script['id']}-{name}.jpg")
-        print(dest / f"{script['id']}-{name}.jpg")
-
-
 def cmd_produce(a):
     if cmd_validate(a):
         sys.exit("script failed validation; fix it first")
-    from .render import render
+    from .studio import render
     out = render(a.script)
     package(out, a.dest)
     if a.upload:
@@ -140,7 +140,7 @@ def main():
             s.add_argument("--dest", default="/mnt/project-files/shorts", help="delivery folder for manual posting")
             s.add_argument("--upload", action="store_true", help="also upload as private via the YouTube API")
     s = sp.add_parser("upload"); s.add_argument("out"); s.set_defaults(fn=cmd_upload)
-    s = sp.add_parser("thumbs"); s.add_argument("script"); s.add_argument("--dest", default="/mnt/project-files/shorts"); s.set_defaults(fn=cmd_thumbs)
+    s = sp.add_parser("preview"); s.add_argument("script"); s.add_argument("--at", nargs="*", type=float, default=[], help="seconds to look at"); s.set_defaults(fn=cmd_preview)
     a = p.parse_args()
     sys.exit(a.fn(a) or 0)
 

@@ -15,20 +15,6 @@ def client():
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
 
-def build_description(script, cfg, chapters=None, credits=None):
-    parts = [script["description"].strip()]
-    disc = cfg["pillars"][script["pillar"]].get("disclaimer")
-    if disc:
-        parts.append(disc)
-    if chapters:
-        parts.append("Chapters:\n" + "\n".join(f"{c['time']} {c['title']}" for c in chapters))
-    parts.append("Sources:\n" + "\n".join(f"- {s}" for s in script["sources"]))
-    if credits:
-        parts.append("Photos:\n" + "\n".join(f"- {c['title']} by {c['creator']} ({c['license']}): {c['url']}" for c in credits))
-    parts.append("Narration voice is AI-generated. Emoji graphics: Twemoji (CC-BY 4.0).")
-    return "\n\n".join(parts)[:4900]
-
-
 def _playlist(yt, title):
     resp = yt.playlists().list(part="snippet", mine=True, maxResults=50).execute()
     for p in resp.get("items", []):
@@ -47,9 +33,10 @@ def upload(out_dir):
               "containsSyntheticMedia": bool(script.get("contains_synthetic_media", False))}
     if cfg["review"]["mode"] == "scheduled" and script.get("publish_at"):
         status["publishAt"] = script["publish_at"]
-    short = cfg["video"]["height"] > cfg["video"]["width"]
-    title = script["title"] + (" #Shorts" if short and "#shorts" not in script["title"].lower() else "")
-    body = {"snippet": {"title": title, "description": build_description(script, cfg, load_json(out_dir / "chapters.json"), load_json(out_dir / "credits.json")), "tags": script["tags"] + cfg["channel"]["default_tags"],
+    title = script["title"]
+    desc = (out_dir / "post.txt").read_text().split("DESCRIPTION\n", 1)[1].split("\n\nHASHTAGS AND TAGS", 1)[0]
+    desc += "\n\n" + " ".join("#" + h for h in script["hashtags"])
+    body = {"snippet": {"title": title, "description": desc, "tags": script["tags"] + cfg["channel"]["default_tags"],
                         "categoryId": "27", "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": status}
     req = yt.videos().insert(part="snippet,status", body=body,
