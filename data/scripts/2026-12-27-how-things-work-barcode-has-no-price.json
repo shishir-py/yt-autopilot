@@ -1,0 +1,102 @@
+{
+  "id": "2026-12-27-how-things-work-barcode-has-no-price",
+  "pillar": "how_things_work",
+  "title": "The price isn't in the barcode. So what is?",
+  "description": "How do barcodes work? A supermarket barcode holds 12 digits and no price. Here is what the lines really say, how a scanner reads them upside down, and how it catches its own mistakes.",
+  "tags": [
+    "barcode",
+    "how barcodes work",
+    "supermarket",
+    "upc code",
+    "barcode scanner",
+    "everyday engineering",
+    "how things work",
+    "shorts"
+  ],
+  "sources": [
+    "Wolfram MathWorld, UPC: https://mathworld.wolfram.com/UPC.html",
+    "GS1, Marsh holds place of honor in history of GS1 barcode: https://www.gs1.org/articles/marsh-holds-place-honor-history-gs1-barcode",
+    "Wikipedia, Universal Product Code: https://en.wikipedia.org/wiki/Universal_Product_Code",
+    "Cut the Knot, Barcode Encoding: https://www.cut-the-knot.org/do_you_know/BarcodeEncoding.shtml"
+  ],
+  "scenes": [
+    {
+      "narration": "The barcode on your groceries doesn't know the price. It's just 12 digits, drawn as stripes.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🛒",
+        "text": "No price inside"
+      }
+    },
+    {
+      "narration": "The scanner reads the number, and the store's computer looks up the price.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🖥️",
+        "text": "Price lives here"
+      }
+    },
+    {
+      "narration": "Each digit is seven thin strips, black or white. But the two halves use opposite patterns.",
+      "visual": {
+        "type": "number",
+        "value": 7,
+        "prefix": "",
+        "suffix": "",
+        "label": "strips for every digit",
+        "emoji": "🦓"
+      }
+    },
+    {
+      "narration": "On the left, every digit has an odd number of black strips. On the right, even.",
+      "visual": {
+        "type": "text",
+        "text": "Odd, even",
+        "sub": "left half, right half",
+        "emoji": "↔️"
+      }
+    },
+    {
+      "narration": "So if the scanner meets even digits first, it knows your cereal is upside down, and flips the number.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🙃",
+        "text": "Upside down? Fine"
+      }
+    },
+    {
+      "narration": "The last digit is a trap for mistakes. It's calculated from the other 11, so a single misread digit always gets caught.",
+      "visual": {
+        "type": "number",
+        "value": 100,
+        "prefix": "",
+        "suffix": "%",
+        "label": "of single-digit errors caught",
+        "emoji": "✅"
+      }
+    },
+    {
+      "narration": "The first one ever rung up was a pack of Juicy Fruit gum in Ohio, in 1974. 67 cents.",
+      "visual": {
+        "type": "number",
+        "value": 67,
+        "prefix": "",
+        "suffix": "¢",
+        "label": "Troy, Ohio, June 26, 1974",
+        "emoji": "🍬"
+      }
+    },
+    {
+      "narration": "And even then, the stripes never said 67. They only said gum.",
+      "visual": {
+        "type": "text",
+        "text": "Just a name",
+        "sub": "never a price",
+        "emoji": "🏷️"
+      }
+    }
+  ],
+  "thumbnail_text": "12 Secret Digits",
+  "thumbnail_emoji": "🛒",
+  "contains_synthetic_media": false
+}

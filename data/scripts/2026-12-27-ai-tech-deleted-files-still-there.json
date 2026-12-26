@@ -1,0 +1,101 @@
+{
+  "id": "2026-12-27-ai-tech-deleted-files-still-there",
+  "pillar": "ai_tech",
+  "title": "Why deleted files aren't really gone",
+  "description": "What happens when you delete a file? On a hard drive, the computer forgets where it is but leaves the data behind. MIT researchers bought 158 used drives and showed how much people leave on them.",
+  "tags": [
+    "deleted files",
+    "data recovery",
+    "ssd vs hard drive",
+    "trim command",
+    "data privacy",
+    "computer explained",
+    "how computers work",
+    "shorts"
+  ],
+  "sources": [
+    "MIT News, discarded hard drives study (2003): https://news.mit.edu/2003/diskdrives-0129.html",
+    "Microsoft Learn, TRIM and Unmap hints: https://learn.microsoft.com/en-us/windows/win32/w8cookbook/new-api-allows-apps-to-send--trim-and-unmap--hints-to-storage-media",
+    "Make Tech Easier, SSD TRIM makes file recovery hard: https://maketecheasier.com/ssd-trim-makes-file-recovery-hard/"
+  ],
+  "scenes": [
+    {
+      "narration": "Someone formatted this hard drive and sold it. It still held more than 5,000 credit card numbers.",
+      "visual": {
+        "type": "icon",
+        "emoji": "💳",
+        "text": "Still on the drive"
+      }
+    },
+    {
+      "narration": "Two MIT students found it after buying 158 used drives. Only 12 had been properly wiped.",
+      "visual": {
+        "type": "chart",
+        "title": "Used hard drives",
+        "labels": [
+          "Bought",
+          "Wiped"
+        ],
+        "values": [
+          158,
+          12
+        ],
+        "fmt": "{}",
+        "highlight": "Wiped"
+      }
+    },
+    {
+      "narration": "A drive keeps an index, like a book, that says where each file lives.",
+      "visual": {
+        "type": "icon",
+        "emoji": "📖",
+        "text": "The index"
+      }
+    },
+    {
+      "narration": "Hit delete, even empty the trash, and a hard drive only updates the index. The pages are still there.",
+      "visual": {
+        "type": "text",
+        "text": "Still there",
+        "sub": "only the index changed",
+        "emoji": "🗑️"
+      }
+    },
+    {
+      "narration": "The space is just marked free. Until something new lands on top, recovery software can read it.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🔍",
+        "text": "Readable"
+      }
+    },
+    {
+      "narration": "That was 2003. Solid state drives flip the story.",
+      "visual": {
+        "type": "icon",
+        "emoji": "⚡",
+        "text": "Then came SSDs"
+      }
+    },
+    {
+      "narration": "Windows now tells the drive which blocks are dead, almost immediately. Ask for them back, and most drives return only zeros.",
+      "visual": {
+        "type": "text",
+        "text": "000000",
+        "sub": "what most SSDs send back",
+        "emoji": "0️⃣"
+      }
+    },
+    {
+      "narration": "So an old hard drive remembers what you deleted. A new one may forget before you change your mind.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🧠",
+        "text": "Old drives remember"
+      }
+    }
+  ],
+  "thumbnail_text": "Still On There",
+  "thumbnail_emoji": "🗑️",
+  "contains_synthetic_media": false
+}

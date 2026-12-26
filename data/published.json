@@ -335,6 +335,30 @@
       "slot": null,
       "made_at": "2026-12-25T23:33:21+00:00",
       "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-27-ai-tech-deleted-files-still-there",
+      "title": "Why deleted files aren't really gone",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2026-12-26T23:34:00+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-27-how-things-work-barcode-has-no-price",
+      "title": "The price isn't in the barcode. So what is?",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2026-12-26T23:34:00+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-27-money-free-trades-sold-orders",
+      "title": "Your free stock trade can be sold before it happens",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2026-12-26T23:34:00+00:00",
+      "status": "delivered_for_manual_posting"
     }
   ]
 }

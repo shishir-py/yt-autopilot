@@ -1,0 +1,109 @@
+{
+  "id": "2026-12-27-money-free-trades-sold-orders",
+  "pillar": "money",
+  "title": "Your free stock trade can be sold before it happens",
+  "description": "How do free stock trading apps make money? Many sell your order to a trading firm first. It's called payment for order flow, and here is who pays, why, and what it once cost customers.",
+  "tags": [
+    "payment for order flow",
+    "stock trading apps",
+    "how free trading works",
+    "robinhood",
+    "market makers",
+    "bid ask spread",
+    "stock market explained",
+    "personal finance",
+    "shorts"
+  ],
+  "sources": [
+    "Robinhood, Third Quarter 2026 Results (via Nasdaq): https://www.nasdaq.com/press-release/robinhood-reports-third-quarter-2026-results-2026-10-27",
+    "Crowdfunded Wealth, Robinhood Q3 2026 10-Q revenue by type: https://www.crowdfundedwealth.com/articles/robinhood-hood-stock-10-q-q3-2026-how-robinhood-makes-money-revenue-by-type",
+    "SEC, press release 2020-321: https://www.sec.gov/newsroom/press-releases/2020-321",
+    "Congressional Research Service, Broker-Dealers and Payment for Order Flow: https://www.everycrsreport.com/reports/IF11800.html"
+  ],
+  "scenes": [
+    {
+      "narration": "Tap buy on a free trading app, and your order can be sold before it's even filled.",
+      "visual": {
+        "type": "icon",
+        "emoji": "📱",
+        "text": "Your order: sold"
+      }
+    },
+    {
+      "narration": "The buyer is a giant trading firm. It typically pays the app a fraction of a penny per share.",
+      "visual": {
+        "type": "text",
+        "text": "Under 1¢",
+        "sub": "a typical payment per share",
+        "emoji": "🪙"
+      }
+    },
+    {
+      "narration": "Why pay for that? The firm buys at one price, sells slightly higher, and keeps the gap.",
+      "visual": {
+        "type": "icon",
+        "emoji": "↔️",
+        "text": "It keeps the gap"
+      }
+    },
+    {
+      "narration": "And small traders are safer to deal with than big funds, who may know more.",
+      "visual": {
+        "type": "icon",
+        "emoji": "🐟",
+        "text": "Small is safer"
+      }
+    },
+    {
+      "narration": "In the third quarter of 2026, Robinhood made 399 million dollars from options and 121 million from stocks.",
+      "visual": {
+        "type": "chart",
+        "title": "Robinhood trading, Q3 2026",
+        "labels": [
+          "Options",
+          "Stocks"
+        ],
+        "values": [
+          399,
+          121
+        ],
+        "fmt": "${}M",
+        "highlight": "Options"
+      }
+    },
+    {
+      "narration": "One trading firm, Citadel Securities, supplied 17 cents of every dollar it made.",
+      "visual": {
+        "type": "number",
+        "value": 17,
+        "prefix": "",
+        "suffix": "¢",
+        "label": "of each revenue dollar, from one firm",
+        "emoji": "🏦"
+      }
+    },
+    {
+      "narration": "In 2020, regulators said Robinhood's worse prices had cost customers 34 million dollars, even after the savings on commissions. It paid 65 million to settle.",
+      "visual": {
+        "type": "number",
+        "value": 65,
+        "prefix": "$",
+        "suffix": "M",
+        "label": "paid to settle, December 2020",
+        "emoji": "⚖️"
+      }
+    },
+    {
+      "narration": "Britain effectively banned the practice. So when the trade is free, your order is the product.",
+      "visual": {
+        "type": "text",
+        "text": "Your order",
+        "sub": "is the product",
+        "emoji": "🏷️"
+      }
+    }
+  ],
+  "thumbnail_text": "Who Really Pays?",
+  "thumbnail_emoji": "📱",
+  "contains_synthetic_media": false
+}
