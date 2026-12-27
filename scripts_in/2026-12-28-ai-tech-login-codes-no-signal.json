@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-28-ai-tech-login-codes-no-signal",
+  "pillar": "ai_tech",
+  "title": "How Login Codes Work With No Signal",
+  "hook": "No signal. Right code.",
+  "cta": "Follow for one tech secret a day",
+  "comment_prompt": "Do you use an authenticator app or text message codes?",
+  "description": "Authenticator app codes keep working in airplane mode because nothing is being sent to your phone. This 3D animation shows how two-factor codes (TOTP) are really made: one shared secret, one clock that started in 1970, and a new six-digit code every 30 seconds.",
+  "hashtags": [
+    "TwoFactorAuthentication",
+    "CyberSecurity",
+    "TechExplained",
+    "Shorts"
+  ],
+  "tags": [
+    "how do authenticator apps work",
+    "authenticator app without internet",
+    "TOTP explained",
+    "two factor authentication",
+    "2fa codes offline",
+    "unix time 1970",
+    "cybersecurity basics",
+    "tech explained"
+  ],
+  "sources": [
+    "IETF, RFC 6238 TOTP: Time-Based One-Time Password Algorithm: https://www.rfc-editor.org/rfc/rfc6238",
+    "Google Account Help, Get verification codes with Google Authenticator: https://support.google.com/accounts/answer/1066447?hl=en",
+    "Authgear, How Do Authenticator Apps Work?: https://www.authgear.com/post/how-do-authenticator-apps-work/",
+    "Beyond Identity, TOTP: https://www.beyondidentity.com/phishing-101/totp"
+  ],
+  "thumbnail_text": "No signal needed",
+  "scenes": [
+    {
+      "narration": "Your authenticator app makes the right login code in airplane mode, with no signal at all."
+    },
+    {
+      "narration": "Open it up. Nothing is arriving. The code gets built right there."
+    },
+    {
+      "narration": "That square you scanned hid a secret key. Your phone kept one copy. The website kept the other."
+    },
+    {
+      "narration": "The second ingredient is time. Both sides count the seconds since January 1st, 1970."
+    },
+    {
+      "narration": "Every 30 seconds, the key and the clock drop into a grinder. Out come six digits."
+    },
+    {
+      "narration": "Now the weird part. Your phone and the website never talk. They just do the same math at the same moment."
+    },
+    {
+      "narration": "So if your phone's clock slips a few minutes, the codes stop matching."
+    },
+    {
+      "narration": "A stolen code goes stale fast. Unless you read a fresh one out to a scammer."
+    },
+    {
+      "narration": "Your phone isn't receiving a password. It's telling the time, in a secret language."
+    }
+  ],
+  "contains_synthetic_media": false
+}

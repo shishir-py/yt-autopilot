@@ -1,4 +1,4 @@
-# What is working now (checked 2026-12-26)
+# What is working now (checked 2026-12-28)
 
 Refresh this file every Monday (runbook step 3). Keep it under 60 lines, date every claim, and mark what is only a marketing blog's opinion.
 
@@ -23,3 +23,9 @@ Kinetic Studios, a 3D-animation channel that started posting on 22 Oct 2026, had
 - Motion in the first half second, text hook in the first frame, big captions, an ending that leads back into the opening. https://contentmatch.io/youtube-shorts-algorithm-viewed-vs-swiped-ratio-2026/
 - 30 to 60 seconds for educational Reels. https://www.socialpilot.co/blog/instagram-reels-trends
 - December: year-in-review recaps ("Wrapped" style). Trending sounds must be added inside the Instagram or YouTube app when posting; we can't legally bake them in.
+
+## New this week (checked 2026-12-28)
+- Kinetic Studios is still at about 1 to 4.6 million views per new Short: "Why the B-1 Bomber Flexes Like a Diving Board" (17 Dec, 4.6M), "Germany's Fastest Firing WW2 Gun Had One Big Problem" (21 Dec, 2.4M). All run 1:16 to 1:35. "Had one big problem" is a title shape worth trying. (vidIQ page above, data of 24 Dec)
+- Eight faceless channels under six months old and growing fast (snapshot 27 Dec): the useful patterns are one question per video (Verdane), a familiar subject with one impossible change (The What If Door), nature told like a thriller (Colony Rule) and how everyday things are made (Manufacturing Hobbies, one hit so far). https://vidpickr.com/blog/faceless-youtube-channels-growing-now
+- Worldwide Shorts chart on 23 Dec: quizzes and side-by-side comparisons ("Unhealthy vs Healthy Meal", 103M). Marketing blog citing Trends24. https://blog.mean.ceo/youtube-shorts-trends-december-2026/
+- One AI-video vendor's blog claims 45 to 60 second explainers hold viewers best; treat as opinion. https://www.anijam.ai/blog/youtube-shorts-trends/

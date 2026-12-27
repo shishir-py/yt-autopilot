@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-28-how-things-work-einstein-fridge",
+  "pillar": "how_things_work",
+  "title": "Why Einstein Invented a Fridge With No Moving Parts",
+  "hook": "Einstein vs. the fridge",
+  "cta": "Follow for one hidden machine a day",
+  "comment_prompt": "Would you put up with a howling fridge if it never broke?",
+  "description": "Albert Einstein and Leo Szilard spent years on a refrigerator with no moving parts, because the fridges of the 1920s could leak poison gas. This 3D cutaway shows how a refrigerator moves heat, how their liquid metal pump worked, and where that pump ended up.",
+  "hashtags": [
+    "Einstein",
+    "Refrigerator",
+    "Engineering",
+    "HowItWorks",
+    "Shorts"
+  ],
+  "tags": [
+    "einstein refrigerator",
+    "einstein szilard refrigerator",
+    "how does a refrigerator work",
+    "electromagnetic pump",
+    "liquid metal pump",
+    "history of the refrigerator",
+    "engineering explained",
+    "how things work"
+  ],
+  "sources": [
+    "Wilson Quarterly, Dynamic Duo Confronts Refrigerator Menace (on Gene Dannen's Scientific American article): https://www.wilsonquarterly.com/quarterly/_/dynamic-duo-confronts-refrigerator-menace/",
+    "arXiv, Einstein's Patents and Inventions: https://arxiv.org/pdf/1709.00666",
+    "Gizmodo, The Story of Einstein's Refrigerator: https://gizmodo.com/the-story-of-einsteins-refrigerator-5706535",
+    "IEEE Spectrum, Albert Einstein, Refrigerator Technician: https://spectrum.ieee.org/albert-einsteinrefrigerator-technician",
+    "HowStuffWorks, How Refrigerators Work: https://home.howstuffworks.com/refrigerator.htm/printable"
+  ],
+  "thumbnail_text": "Einstein's howling fridge",
+  "scenes": [
+    {
+      "narration": "Einstein spent years inventing a refrigerator with no motor. No moving parts at all."
+    },
+    {
+      "narration": "Cut open a normal one. A motor squeezes gas until it's hot, and coils dump that heat outside."
+    },
+    {
+      "narration": "Inside, it expands, turns freezing cold, and soaks up the heat from your food."
+    },
+    {
+      "narration": "But in the 1920s, that gas was often poison, and the motor seals leaked."
+    },
+    {
+      "narration": "In 1926, Einstein read about a Berlin family killed by their fridge. So he teamed up with Leo Szilard."
+    },
+    {
+      "narration": "Now the weird part. Their piston was liquid metal. Magnetic coils shoved it through a sealed pipe. Nothing to wear out."
+    },
+    {
+      "narration": "In 1931, one ran in a Berlin lab. It worked. It also howled like a jackal."
+    },
+    {
+      "narration": "By then, a nontoxic gas called Freon had arrived. Ordinary fridges won."
+    },
+    {
+      "narration": "Einstein's fridge never reached a kitchen. But his pump found a job, cooling nuclear reactors."
+    }
+  ],
+  "contains_synthetic_media": false
+}

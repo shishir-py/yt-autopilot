@@ -32,6 +32,7 @@ money:
   - title: "How 'free' stock trading apps make money (payment for order flow)"
     used: 2026-12-27-money-free-trades-sold-orders
   - title: "Why compound interest beats a pay raise over 30 years, with real numbers"
+    used: 2026-12-28-money-franklin-200-year-gift
   - title: "How a mortgage's first payments are mostly interest (amortization)"
   - title: "Why grocery store milk is at the back of the store"
   - title: "How restaurants price menus: the 3x food cost rule"
@@ -76,6 +77,7 @@ ai_tech:
   - title: "What actually happens to a deleted file"
     used: 2026-12-27-ai-tech-deleted-files-still-there
   - title: "How two-factor codes on your phone are generated without internet"
+    used: 2026-12-28-ai-tech-login-codes-no-signal
   - title: "Why your phone's camera takes better photos than its lens should allow"
   - title: "How autocorrect guesses the word you meant"
   - title: "How a captcha decides you're human"
@@ -117,6 +119,7 @@ how_things_work:
   - title: "How barcodes at the supermarket work"
     used: 2026-12-27-how-things-work-barcode-has-no-price
   - title: "How a refrigerator moves heat out of the box"
+    used: 2026-12-28-how-things-work-einstein-fridge
   - title: "How a smoke detector senses smoke"
   - title: "Why airplane windows are round"
   - title: "How a toilet flushes without a pump"

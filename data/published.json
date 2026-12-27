@@ -359,6 +359,30 @@
       "slot": null,
       "made_at": "2026-12-26T23:34:00+00:00",
       "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-28-money-franklin-200-year-gift",
+      "title": "Ben Franklin's Gift Took 200 Years to Open",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2026-12-27T23:44:21+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-28-ai-tech-login-codes-no-signal",
+      "title": "How Login Codes Work With No Signal",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2026-12-27T23:48:04+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-28-how-things-work-einstein-fridge",
+      "title": "Why Einstein Invented a Fridge With No Moving Parts",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2026-12-27T23:52:47+00:00",
+      "status": "delivered_for_manual_posting"
     }
   ]
 }

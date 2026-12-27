@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-28-money-franklin-200-year-gift",
+  "pillar": "money",
+  "title": "Ben Franklin's Gift Took 200 Years to Open",
+  "hook": "Locked for 200 years",
+  "cta": "Follow to see where money goes",
+  "comment_prompt": "Would you leave money to people born 200 years from now?",
+  "description": "When Benjamin Franklin died in 1790, his will left Boston and Philadelphia 1,000 pounds each, to be lent out at 5 percent and not fully paid out for 200 years. This 3D story shows compound interest at work, and why two identical gifts ended up so far apart. Dollar amounts are the balances of the time, not adjusted for inflation.",
+  "hashtags": [
+    "BenFranklin",
+    "CompoundInterest",
+    "MoneyHistory",
+    "PersonalFinance",
+    "Shorts"
+  ],
+  "tags": [
+    "benjamin franklin 200 year trust",
+    "benjamin franklin will",
+    "compound interest explained",
+    "compound interest example",
+    "boston philadelphia franklin fund",
+    "money history",
+    "personal finance"
+  ],
+  "sources": [
+    "Constitution Society, The Last Will and Testament of Benjamin Franklin: https://www.constitution.org/primarysources/lastwill.html",
+    "Mental Floss, The 200-Year-Old Gift from Benjamin Franklin: https://www.mentalfloss.com/history/government-politics/200-year-old-gift-from-benjamin-franklin-to-boston-and-philadelphia",
+    "Philadelphia Inquirer (Feb 7 1993), archived by Appalachian State University: https://cs.appstate.edu/sjg/class/1010/wc/finance/franklin1.html",
+    "J. Watte, The Codicil That Ran Two Hundred Years: https://jwatte.com/blog/franklin-codicil-two-hundred-years/"
+  ],
+  "thumbnail_text": "Locked until 1990",
+  "scenes": [
+    {
+      "narration": "Ben Franklin left two cities a gift they couldn't fully open for 200 years."
+    },
+    {
+      "narration": "In 1790, each box got one thousand pounds. About 4,400 dollars back then."
+    },
+    {
+      "narration": "His rule was simple. Lend it to young tradesmen at five percent. When it comes back, lend it again."
+    },
+    {
+      "narration": "Each round starts a little bigger. By his math, a century turns one thousand into 131,000."
+    },
+    {
+      "narration": "Then each city could spend three quarters. The rest stayed locked for another century."
+    },
+    {
+      "narration": "Now the weird part. Same gift, same rules. But by 1887, Philadelphia had 71,000 dollars. Boston had 328,000."
+    },
+    {
+      "narration": "Franklin had pictured millions of pounds. Some loans were never repaid, and some managers were careless."
+    },
+    {
+      "narration": "When time ran out, Philadelphia had about 2 million dollars. Boston had four and a half."
+    },
+    {
+      "narration": "The real gift was never the money. It was the 200 years."
+    }
+  ],
+  "contains_synthetic_media": false
+}
