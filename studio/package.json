@@ -1,0 +1,6 @@
+{
+  "name": "shorts-studio",
+  "private": true,
+  "description": "3D motion-graphics renderer for the daily Shorts",
+  "dependencies": { "esbuild": "0.25.10", "three": "0.180.0" }
+}

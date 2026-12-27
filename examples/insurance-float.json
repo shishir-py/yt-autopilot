@@ -1,0 +1,27 @@
+{
+  "id": "example-insurance-float",
+  "pillar": "money",
+  "stage": "examples/insurance-float.stage.js",
+  "title": "Why Insurers Can Lose $20 Billion and Still Win",
+  "hook": "Lost $20B. Still won.",
+  "cta": "Follow to see where money goes",
+  "comment_prompt": "How many years have you paid without one claim?",
+  "description": "U.S. home, car and business insurers lost almost $20 billion on insurance in 2023, then earned about $70 billion by investing. This animated explainer shows how insurance companies make money from float: your premium, working until someone files a claim.",
+  "hashtags": ["Insurance", "MoneyExplained", "PersonalFinance", "Investing", "Shorts"],
+  "tags": ["how insurance companies make money", "insurance float explained", "insurance premiums", "berkshire hathaway float", "personal finance", "money explained"],
+  "contains_synthetic_media": false,
+  "sources": [
+    "NAIC, 2025 Annual Property & Casualty Insurance Industry Analysis Report: https://content.naic.org/sites/default/files/2025-annual-property-and-casualty-and-title-insurance-industries-analysis-report.pdf",
+    "Insurance Business, Berkshire Hathaway's 2025 results: https://www.insurancebusinessmag.com/us/news/breaking-news/berkshire-hathaways-2025-operating-earnings-slip-as-float-climbs-to-176-billion-566943.aspx"
+  ],
+  "thumbnail_text": "Your premium's second job",
+  "scenes": [
+    { "narration": "In 2023, American insurers lost almost 20 billion dollars on insurance. And still came out ahead." },
+    { "narration": "For every 100 dollars you all paid in, about 102 went back out." },
+    { "narration": "Here's the trick. You pay today. Your crash might come in years. Or never." },
+    { "narration": "Until then, everyone's money sits in one giant pool. It's called float. And they invest it." },
+    { "narration": "That same year, those investments earned them about 70 billion dollars." },
+    { "narration": "One company, Berkshire Hathaway, was holding 176 billion of float at the end of 2025." },
+    { "narration": "So your premium has a second job. It works for them, until you need it." }
+  ]
+}
