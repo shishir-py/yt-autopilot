@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-27-ai-tech-deleted-files-still-there-3d",
+  "pillar": "ai_tech",
+  "title": "Why Deleted Files Stay on Your Old Hard Drive",
+  "hook": "Deleted isn't gone",
+  "cta": "Follow for one tech secret a day",
+  "comment_prompt": "Do you still have an old hard drive in a drawer?",
+  "description": "What really happens when you delete a file? On a hard drive, the computer throws away the file's address and leaves the data sitting there. Two MIT students bought 158 used drives and found more than 5,000 credit card numbers. This animation shows why, and why newer SSDs behave differently.",
+  "hashtags": [
+    "DataRecovery",
+    "HardDrive",
+    "CyberSecurity",
+    "TechExplained",
+    "Shorts"
+  ],
+  "tags": [
+    "what happens when you delete a file",
+    "are deleted files really gone",
+    "recover deleted files",
+    "hard drive vs ssd",
+    "ssd trim explained",
+    "wipe old hard drive",
+    "tech explained"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "MIT News, discarded hard drives study (2003): https://news.mit.edu/2003/diskdrives-0129.html",
+    "Microsoft Learn, TRIM and Unmap hints: https://learn.microsoft.com/en-us/windows/win32/w8cookbook/new-api-allows-apps-to-send--trim-and-unmap--hints-to-storage-media",
+    "Make Tech Easier, SSD TRIM makes file recovery hard: https://maketecheasier.com/ssd-trim-makes-file-recovery-hard/"
+  ],
+  "thumbnail_text": "Still in there",
+  "scenes": [
+    {
+      "narration": "Two students bought 158 used hard drives. On them: more than 5,000 credit card numbers."
+    },
+    {
+      "narration": "Many had been formatted. Only 12 were wiped properly."
+    },
+    {
+      "narration": "Here's why. A hard drive works like a library, with an index card for every file."
+    },
+    {
+      "narration": "Hit delete, and it throws away the card. The book stays on the shelf."
+    },
+    {
+      "narration": "That spot is just marked free. Until something new lands there, recovery software can still read it."
+    },
+    {
+      "narration": "But that was 2003. Newer solid state drives flip the story."
+    },
+    {
+      "narration": "Windows tells them which blocks are dead, almost instantly. Ask for those back, and most return only zeros."
+    },
+    {
+      "narration": "So an old drive remembers what you deleted. A new one may forget before you change your mind."
+    }
+  ]
+}

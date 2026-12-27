@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-27-how-things-work-barcode-has-no-price-3d",
+  "pillar": "how_things_work",
+  "title": "Why a Barcode Never Knows the Price",
+  "hook": "The price isn't in there",
+  "cta": "Follow for one hidden design a day",
+  "comment_prompt": "What everyday object should I open up next?",
+  "description": "How do barcodes work? A supermarket barcode holds 12 digits and no price at all. This animation zooms into the stripes to show how a scanner reads them, how it knows your cereal is upside down, and how the last digit catches mistakes.",
+  "hashtags": [
+    "Barcode",
+    "EverydayDesign",
+    "HowItWorks",
+    "Engineering",
+    "Shorts"
+  ],
+  "tags": [
+    "how do barcodes work",
+    "upc barcode explained",
+    "barcode check digit",
+    "first barcode ever scanned",
+    "how barcode scanners work",
+    "everyday engineering",
+    "how things work"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    "GS1, Marsh holds place of honor in history of GS1 barcode: https://www.gs1.org/articles/marsh-holds-place-honor-history-gs1-barcode",
+    "Wolfram MathWorld, UPC: https://mathworld.wolfram.com/UPC.html",
+    "Cut the Knot, Barcode Encoding: https://www.cut-the-knot.org/do_you_know/BarcodeEncoding.shtml",
+    "Wikipedia, Universal Product Code: https://en.wikipedia.org/wiki/Universal_Product_Code"
+  ],
+  "thumbnail_text": "No price inside",
+  "scenes": [
+    {
+      "narration": "The barcode on your cereal has no idea what it costs."
+    },
+    {
+      "narration": "It only holds 12 digits, drawn as stripes."
+    },
+    {
+      "narration": "The scanner reads the number, and the store's computer looks up the price."
+    },
+    {
+      "narration": "Now zoom in. Every digit is seven thin strips, black or white."
+    },
+    {
+      "narration": "On the left half, each digit has an odd number of black strips. On the right, an even number."
+    },
+    {
+      "narration": "So if the scanner meets the even side first, it knows the box is upside down."
+    },
+    {
+      "narration": "The last digit is a trap. It's calculated from the other 11, so one misread digit gives itself away."
+    },
+    {
+      "narration": "The first one ever scanned was a pack of gum in Ohio, in 1974. It cost 67 cents."
+    },
+    {
+      "narration": "And the stripes never said so. They still don't."
+    }
+  ]
+}
