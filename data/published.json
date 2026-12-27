@@ -359,6 +359,30 @@
       "slot": null,
       "made_at": "2026-12-26T23:34:00+00:00",
       "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-27-ai-tech-deleted-files-still-there-3d",
+      "title": "Why Deleted Files Stay on Your Old Hard Drive",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2026-12-27T04:27:47+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-27-how-things-work-barcode-has-no-price-3d",
+      "title": "Why a Barcode Never Knows the Price",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2026-12-27T04:31:16+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-27-money-free-trades-sold-orders-3d",
+      "title": "Why Your Free Stock Trade Gets Sold First",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2026-12-27T04:35:38+00:00",
+      "status": "delivered_for_manual_posting"
     }
   ]
 }
