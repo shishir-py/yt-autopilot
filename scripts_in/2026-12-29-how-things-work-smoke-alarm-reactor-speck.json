@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-29-how-things-work-smoke-alarm-reactor-speck",
+  "pillar": "how_things_work",
+  "title": "Why Your Smoke Alarm Has a Radioactive Speck Inside",
+  "hook": "It came from a reactor",
+  "cta": "Follow for one hidden machine a day",
+  "comment_prompt": "What sets off your smoke alarm most: toast, steam or bacon?",
+  "description": "How a smoke detector works, cut open in 3D: a speck of americium-241, a tiny electric current, and what smoke does to it. Plus how a Swiss physicist's failed poison gas detector led to the ionization smoke alarm, and how small the radiation dose really is.",
+  "hashtags": [
+    "SmokeDetector",
+    "Physics",
+    "Engineering",
+    "HowItWorks",
+    "Shorts"
+  ],
+  "tags": [
+    "how does a smoke detector work",
+    "ionization smoke detector",
+    "americium 241 smoke detector",
+    "radioactive smoke detector",
+    "who invented the smoke detector",
+    "walter jaeger smoke detector",
+    "engineering explained",
+    "how things work"
+  ],
+  "sources": [
+    "World Nuclear Association, Radioisotopes in Consumer Products: https://world-nuclear.org/information-library/non-power-nuclear-applications/radioisotopes-research/radioisotopes-in-consumer-products",
+    "US Nuclear Regulatory Commission, Backgrounder on Smoke Detectors: https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html",
+    "US Nuclear Regulatory Commission, Doses in Our Daily Lives: https://www.nrc.gov/about-nrc/radiation/around-us/doses-daily-lives.html",
+    "US EPA, Americium in Ionization Smoke Detectors: https://19january2025snapshot.epa.gov/radtown/americium-ionization-smoke-detectors",
+    "Spektrum der Wissenschaft, Rauchmelder: https://www.spektrum.de/magazin/wissenschaft-im-alltag-rauchmelder/825463"
+  ],
+  "thumbnail_text": "Reactor leftover inside",
+  "scenes": [
+    {
+      "narration": "Many smoke alarms hold a speck of metal that began inside a nuclear reactor."
+    },
+    {
+      "narration": "Pop the cover. It's called americium, and one gram is enough for 3 million alarms."
+    },
+    {
+      "narration": "It shoots out particles that split the air into charged bits. Those bits carry a tiny current between two plates."
+    },
+    {
+      "narration": "Smoke drifts in and grabs the bits. The current drops, and the alarm screams."
+    },
+    {
+      "narration": "Now the weird part. Nobody was looking for smoke. In the late 1930s, Walter Jaeger was building a poison gas detector."
+    },
+    {
+      "narration": "Small doses of gas did nothing. Frustrated, he lit a cigarette, and the needle fell."
+    },
+    {
+      "narration": "Is it safe? Foil and ceramic stop the particles inside."
+    },
+    {
+      "narration": "Two alarms add less than 0.002 millirem a year. You get about 620 anyway."
+    },
+    {
+      "narration": "So a failed gas detector, with a reactor leftover inside, is guarding your toast."
+    }
+  ],
+  "contains_synthetic_media": false
+}

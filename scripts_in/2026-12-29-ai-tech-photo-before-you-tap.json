@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-29-ai-tech-photo-before-you-tap",
+  "pillar": "ai_tech",
+  "title": "Why Your Phone Takes the Photo Before You Tap",
+  "hook": "This photo is from the past",
+  "cta": "Follow for the tech in your pocket",
+  "comment_prompt": "What's the best photo you ever took by pure luck?",
+  "description": "Zero shutter lag explained: many phone cameras start saving frames the moment you open the app, so the photo you get can be from before you tapped. This 3D animation shows the loop of frames, how Google's Pixel merges a burst to clean up noise, and what Night Sight does in the dark.",
+  "hashtags": [
+    "PhoneCamera",
+    "Photography",
+    "GooglePixel",
+    "TechExplained",
+    "Shorts"
+  ],
+  "tags": [
+    "zero shutter lag",
+    "how phone cameras work",
+    "computational photography explained",
+    "hdr+ explained",
+    "night sight explained",
+    "why phone photos look good",
+    "burst photography",
+    "smartphone photography"
+  ],
+  "sources": [
+    "Android Developers, Reduce latency with Zero-Shutter Lag: https://developer.android.com/media/camera/camerax/take-photo/zsl",
+    "Google Research, HDR+ with Bracketing on Pixel Phones: https://research.google/blog/hdr-with-bracketing-on-pixel-phones/",
+    "Google Research, Night Sight: Seeing in the Dark on Pixel Phones: https://research.google/blog/night-sight-seeing-in-the-dark-on-pixel-phones/",
+    "arXiv, Mobile Computational Photography: A Tour: https://arxiv.org/pdf/2102.09000"
+  ],
+  "thumbnail_text": "Shot before the tap",
+  "scenes": [
+    {
+      "narration": "Your phone can take the photo before you press the button."
+    },
+    {
+      "narration": "Open the camera, and it quietly starts saving frames in a loop. Each new one pushes out the oldest."
+    },
+    {
+      "narration": "Tap, and it reaches back into that loop for the frame closest to your finger."
+    },
+    {
+      "narration": "Now the weird part. One frame isn't good enough. A phone lens is so small that a big camera gathers about 100 times more light."
+    },
+    {
+      "narration": "Too little light means grain. So Google's Pixel grabs up to 15 frames, lines them up, and blends them."
+    },
+    {
+      "narration": "Real detail stays put. Grain jumps around, so it cancels out. Blend nine frames, and only about a third is left."
+    },
+    {
+      "narration": "In the dark, it flips. Night Sight waits for your tap, then collects light for up to five seconds in your hand."
+    },
+    {
+      "narration": "So your photo isn't one moment. It's a stack of moments, and some happened before you tapped."
+    }
+  ],
+  "contains_synthetic_media": false
+}

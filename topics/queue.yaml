@@ -34,6 +34,7 @@ money:
   - title: "Why compound interest beats a pay raise over 30 years, with real numbers"
     used: 2026-12-28-money-franklin-200-year-gift
   - title: "How a mortgage's first payments are mostly interest (amortization)"
+    used: 2026-12-29-money-ten-years-one-room
   - title: "Why grocery store milk is at the back of the store"
   - title: "How restaurants price menus: the 3x food cost rule"
   - title: "Why a car loses value the moment you drive it off the lot (depreciation numbers)"
@@ -79,6 +80,7 @@ ai_tech:
   - title: "How two-factor codes on your phone are generated without internet"
     used: 2026-12-28-ai-tech-login-codes-no-signal
   - title: "Why your phone's camera takes better photos than its lens should allow"
+    used: 2026-12-29-ai-tech-photo-before-you-tap
   - title: "How autocorrect guesses the word you meant"
   - title: "How a captcha decides you're human"
   - title: "Why streaming video uses less data than you'd think (compression)"
@@ -87,6 +89,17 @@ ai_tech:
   - title: "How voice assistants hear their wake word"
   - title: "Why old USB sticks and SSDs slowly lose data"
   - title: "How undersea internet cables carry most of the world's traffic"
+  - title: "Why Cloudflare films a wall of lava lamps to help encrypt the internet"
+  - title: "How the Apollo guidance computer's software was woven by hand into core rope memory"
+  - title: "How the Harvard Mark II moth ended up taped in a logbook (what 'bug' really meant)"
+  - title: "Why a GPS spoofing attack makes ships appear at an airport"
+  - title: "How EUV chip machines make light by shooting droplets of tin with a laser"
+  - title: "Why Microsoft sank a data center off Scotland, and what it found"
+  - title: "How Voyager 1 was repaired from Earth by moving its code around a dead memory chip"
+  - title: "How Shazam names a song from a few dots of sound"
+  - title: "How a stealth aircraft's flat panels were limited by 1970s computers (F-117)"
+  - title: "How a hotel key card opens one door and not the next"
+
 how_things_work:
   - title: How a container ship crosses the Pacific without getting lost
     used: 2026-12-13-how-things-work-ships-curve-toward-alaska
@@ -121,6 +134,7 @@ how_things_work:
   - title: "How a refrigerator moves heat out of the box"
     used: 2026-12-28-how-things-work-einstein-fridge
   - title: "How a smoke detector senses smoke"
+    used: 2026-12-29-how-things-work-smoke-alarm-reactor-speck
   - title: "Why airplane windows are round"
   - title: "How a toilet flushes without a pump"
   - title: "How noise barriers on highways block sound"
@@ -130,3 +144,13 @@ how_things_work:
   - title: "How a thermostat keeps a room at one temperature"
   - title: "How a parachute slows you down"
   - title: "How tire treads stop cars from hydroplaning"
+  - title: "How the Falkirk Wheel lifts boats using about the power of a few kettles"
+  - title: "Why Pisa's leaning tower was saved by digging soil from under its high side"
+  - title: "Why the Citicorp tower in New York was welded in secret at night"
+  - title: "How the Thames Barrier hides its gates on the river bed"
+  - title: "Why the Tacoma Narrows bridge twisted itself apart in 1940"
+  - title: "How a pistol shrimp's claw makes a bubble that stuns prey"
+  - title: "Why the Eiffel Tower grows taller in summer"
+  - title: "How the Panama Canal lifts ships with no pumps, using a lake"
+  - title: "Why a pen cap has a hole in the top"
+  - title: "Why the Channel Tunnel's digging machine was left buried beside the tunnel"

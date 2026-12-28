@@ -383,6 +383,30 @@
       "slot": null,
       "made_at": "2026-12-27T23:52:47+00:00",
       "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-29-money-ten-years-one-room",
+      "title": "Why 10 Years of House Payments Buys One Room",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2026-12-28T23:38:59+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-29-how-things-work-smoke-alarm-reactor-speck",
+      "title": "Why Your Smoke Alarm Has a Radioactive Speck Inside",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2026-12-28T23:45:48+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-29-ai-tech-photo-before-you-tap",
+      "title": "Why Your Phone Takes the Photo Before You Tap",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2026-12-28T23:49:32+00:00",
+      "status": "delivered_for_manual_posting"
     }
   ]
 }

@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-29-money-ten-years-one-room",
+  "pillar": "money",
+  "title": "Why 10 Years of House Payments Buys One Room",
+  "hook": "10 years paid. One room.",
+  "cta": "Follow for one money machine a day",
+  "comment_prompt": "Which room would you want paid off first?",
+  "description": "Mortgage amortization explained with a house you can cut open: why early mortgage payments are mostly interest, and why ten years of payments can clear only about a seventh of the loan. The example is a 400,000 dollar, 30-year US loan at 7.21%, the Freddie Mac average on December 24, 2026.",
+  "hashtags": [
+    "Mortgage",
+    "HomeLoan",
+    "PersonalFinance",
+    "Shorts"
+  ],
+  "tags": [
+    "mortgage amortization explained",
+    "why are mortgage payments mostly interest",
+    "how does a mortgage work",
+    "30 year mortgage interest",
+    "principal vs interest",
+    "mortgage explained",
+    "history of the 30 year mortgage"
+  ],
+  "sources": [
+    "Freddie Mac, Primary Mortgage Market Survey (7.21% on December 24, 2026): https://www.freddiemac.com/pmms",
+    "Consumer Financial Protection Bureau, How does paying down a mortgage work?: https://www.consumerfinance.gov/askcfpb/1943/how-does-paying-down-a-mortgage-work.html",
+    "New York Fed Liberty Street Economics, The Creation of the Contemporary U.S. Mortgage: https://libertystreeteconomics.newyorkfed.org/2012/07/historical-echoes-the-creation-of-the-contemporary-us-mortgage/",
+    "Atlanta Fed, Debunking a Popular Myth about Mortgage Lending: https://www.frbatlanta.org/blogs/real-estate-research/2012/04/05/debunking-a-popular-myth-about-mortgage-lending"
+  ],
+  "thumbnail_text": "One room paid off",
+  "scenes": [
+    {
+      "narration": "Pay a mortgage for ten years, and you may have paid off about one room."
+    },
+    {
+      "narration": "Here's a 400,000 dollar loan at 7.21 percent, the US average in late December."
+    },
+    {
+      "narration": "Your first payment is 2,718 dollars. 2,403 of it is interest. Only 315 touches the house."
+    },
+    {
+      "narration": "Now the weird part. That's not a trick. You're renting the bank's money, and the rent depends on how much you still owe."
+    },
+    {
+      "narration": "So as the loan shrinks, the rent shrinks, and more of each payment goes to the house."
+    },
+    {
+      "narration": "But it takes twenty and a half years before most of your payment does."
+    },
+    {
+      "narration": "By the end, you've paid 978,000 dollars to borrow 400,000."
+    },
+    {
+      "narration": "And this was the gentle version. Before the 1930s, many bank loans ran about five years. Then the whole balance landed at once."
+    },
+    {
+      "narration": "So now you start with one room, and buy the rest brick by brick."
+    }
+  ],
+  "contains_synthetic_media": false
+}
