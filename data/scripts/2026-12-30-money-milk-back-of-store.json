@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-30-money-milk-back-of-store",
+  "pillar": "money",
+  "title": "Why the Milk Is at the Back of the Store",
+  "hook": "55 feet = $1",
+  "cta": "Follow for one money machine a day",
+  "comment_prompt": "Do you walk straight to the milk, or end up with a full cart?",
+  "description": "Why is milk at the back of the grocery store? See a supermarket cut open: the cold room and delivery truck hidden behind the dairy shelf, and the experiment that measured how much more shoppers spend when they walk farther. The spending figures come from a study published in the Journal of Marketing in 2013.",
+  "hashtags": [
+    "Grocery",
+    "Supermarket",
+    "MoneyFacts",
+    "Shorts"
+  ],
+  "tags": [
+    "why is milk at the back of the store",
+    "grocery store layout psychology",
+    "supermarket tricks",
+    "impulse buying",
+    "unplanned spending",
+    "how grocery stores work",
+    "grocery store cold chain"
+  ],
+  "thumbnail_text": "Why so far?",
+  "sources": [
+    "NYU Stern, Lesson for Mobile Marketers: Persuade In-store Shoppers to Travel Farther: https://www.stern.nyu.edu/experience-stern/news/hui-mobile-promo-persuasion",
+    "Drexel LeBow, Mobile Promotions Can Increase Unplanned Spending: https://lebow.drexel.edu/news/mobile-promotions-can-increase-unplanned-spending",
+    "NPR Planet Money, Why Is The Milk In The Back Of The Store? (transcript): https://www.npr.org/transcripts/494927147"
+  ],
+  "scenes": [
+    {
+      "narration": "Every extra 55 feet you walk in a grocery store can add about a dollar to your bill."
+    },
+    {
+      "narration": "Researchers followed shoppers with radio tags, one ping every five seconds."
+    },
+    {
+      "narration": "The average trip was about 1,400 feet. So is that why milk is way at the back?"
+    },
+    {
+      "narration": "Now the weird part. Pull off the back wall. Behind the milk is a cold room, and behind that, the truck."
+    },
+    {
+      "narration": "Milk rolls from cold truck, to cold room, to shelf. It never crosses the warm store."
+    },
+    {
+      "narration": "So, trick or fridge? NPR had a food writer and an economist fight it out. They called it a draw."
+    },
+    {
+      "narration": "Because the walk still pays. In one test, a coupon near the shopper's path led to 13.83 dollars of unplanned buying."
+    },
+    {
+      "narration": "A coupon that made them walk farther? 21.29."
+    },
+    {
+      "narration": "So maybe the milk is back there to stay cold. But the walk was never free."
+    }
+  ],
+  "contains_synthetic_media": false
+}

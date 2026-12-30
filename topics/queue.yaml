@@ -36,6 +36,7 @@ money:
   - title: "How a mortgage's first payments are mostly interest (amortization)"
     used: 2026-12-29-money-ten-years-one-room
   - title: "Why grocery store milk is at the back of the store"
+    used: 2026-12-30-money-milk-back-of-store
   - title: "How restaurants price menus: the 3x food cost rule"
   - title: "Why a car loses value the moment you drive it off the lot (depreciation numbers)"
   - title: "How sales tax differs by state, and why some states have none"
@@ -45,6 +46,17 @@ money:
   - title: "How tipping prompts on payment screens changed what people tip"
   - title: "Why emergency funds are measured in months of expenses"
   - title: "How a 30-year vs 15-year mortgage changes total interest paid"
+  - title: "Why a stone coin at the bottom of the sea still counted as money on the island of Yap"
+  - title: "Why an Italian bank keeps wheels of Parmesan cheese in its vault as loan collateral"
+  - title: "Why Costco's hot dog combo has cost $1.50 since 1985"
+  - title: "Why the New York Fed's gold vault sits on bedrock under Manhattan"
+  - title: "How movie popcorn pays for the film (concession margins)"
+  - title: "Why diamond engagement rings became normal after a 1940s ad campaign"
+  - title: "How Alaska pays its residents a yearly oil dividend"
+  - title: "Why coins have ridges on their edges (coin clipping)"
+  - title: "How Sweden's paper money sank Europe's first banknote bank in the 1660s"
+  - title: "Why a 1933 gold double eagle coin was illegal to own, and one sold for millions"
+
 ai_tech:
   - title: How AI agents are changing entry-level jobs, and the skills that still pay
     used: 2026-12-13-ai-tech-ai-not-hiring-young-workers
@@ -82,6 +94,7 @@ ai_tech:
   - title: "Why your phone's camera takes better photos than its lens should allow"
     used: 2026-12-29-ai-tech-photo-before-you-tap
   - title: "How autocorrect guesses the word you meant"
+    used: 2026-12-30-ai-tech-keyboard-hidden-keys
   - title: "How a captcha decides you're human"
   - title: "Why streaming video uses less data than you'd think (compression)"
   - title: "How contactless card payments work in under a second"
@@ -136,6 +149,7 @@ how_things_work:
   - title: "How a smoke detector senses smoke"
     used: 2026-12-29-how-things-work-smoke-alarm-reactor-speck
   - title: "Why airplane windows are round"
+    used: 2026-12-30-how-things-work-comet-roof-window
   - title: "How a toilet flushes without a pump"
   - title: "How noise barriers on highways block sound"
   - title: "How a zipper actually works"

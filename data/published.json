@@ -407,6 +407,30 @@
       "slot": null,
       "made_at": "2026-12-28T23:49:32+00:00",
       "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-30-money-milk-back-of-store",
+      "title": "Why the Milk Is at the Back of the Store",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2026-12-29T23:55:15+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-30-ai-tech-keyboard-hidden-keys",
+      "title": "Why Your Phone's Keys Secretly Grow as You Type",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2026-12-30T00:05:31+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-30-how-things-work-comet-roof-window",
+      "title": "The Tiny Roof Window That Broke the First Jet Airliner",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2026-12-30T00:14:53+00:00",
+      "status": "delivered_for_manual_posting"
     }
   ]
 }

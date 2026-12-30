@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-30-ai-tech-keyboard-hidden-keys",
+  "pillar": "ai_tech",
+  "title": "Why Your Phone's Keys Secretly Grow as You Type",
+  "hook": "These keys are lying",
+  "cta": "Follow for the tech in your pocket",
+  "comment_prompt": "What word does your phone always get wrong?",
+  "description": "How does a phone keyboard know which key you meant? Under the letters you see is a hidden map of touch zones that can change with every tap. See how Apple's 2012 patent, a Google typing study and a Microsoft Research fix explain why your thumbs hit the right letter more often than they should.",
+  "hashtags": [
+    "iPhone",
+    "Keyboard",
+    "TechExplained",
+    "Shorts"
+  ],
+  "tags": [
+    "how does a phone keyboard work",
+    "iphone keyboard hidden touch zones",
+    "key target resizing",
+    "how autocorrect works",
+    "predictive text explained",
+    "touchscreen keyboard",
+    "why do I make typos on my phone"
+  ],
+  "thumbnail_text": "The E just grew",
+  "sources": [
+    "Google Patents, US 8,232,973 B2 (Apple, granted July 31, 2012): https://patents.google.com/patent/US8232973B2/en",
+    "AppleInsider, Apple granted patent for predictive text input UI: https://appleinsider.com/articles/12/07/31/apple_granted_patent_for_predictive_text_input_ui",
+    "Microsoft Research, Usability Guided Key-Target Resizing for Soft Keyboards (2010): https://microsoft.com/en-us/research/wp-content/uploads/2016/02/paper-final.pdf",
+    "Google, Can Capacitive Touch Images Enhance Mobile Keyboard Decoding? (UIST 2024): https://arxiv.org/pdf/2410.02264"
+  ],
+  "scenes": [
+    {
+      "narration": "Type T, then H, and your phone can secretly make the E bigger."
+    },
+    {
+      "narration": "Peel off the letters. Underneath is a hidden map of touch zones, and it can change with every tap."
+    },
+    {
+      "narration": "Apple's 2012 patent guesses your next letter, then stretches its zone. The drawn key never moves."
+    },
+    {
+      "narration": "It had to cheat. The first iPhone squeezed a keyboard onto a 3.5 inch screen."
+    },
+    {
+      "narration": "In one Google study, only about 52 percent of taps landed close to a key's center."
+    },
+    {
+      "narration": "The phone weighs two clues: where you touched, and which letter makes sense. Best combined score wins."
+    },
+    {
+      "narration": "Now the weird part. Stretch a zone too far, and it swallows its neighbors. Some letters can become impossible to type."
+    },
+    {
+      "narration": "Microsoft researchers gave every key a protected core. In tests, errors fell by up to 17 percent."
+    },
+    {
+      "narration": "So maybe you're not good at typing. Your phone is good at moving the target."
+    }
+  ],
+  "contains_synthetic_media": false
+}

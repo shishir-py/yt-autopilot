@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-30-how-things-work-comet-roof-window",
+  "pillar": "how_things_work",
+  "title": "The Tiny Roof Window That Broke the First Jet Airliner",
+  "hook": "It passed the safety test",
+  "cta": "Follow for one hidden machine a day",
+  "comment_prompt": "Window seat or aisle seat?",
+  "description": "Why are airplane windows round? The de Havilland Comet, the first jet airliner, broke apart in the air in 1954, and the crack in the Elba wreck began beside a small antenna window in the roof. See the water tank test that found metal fatigue, and why an earlier safety test had missed it.",
+  "hashtags": [
+    "Aviation",
+    "Comet",
+    "Engineering",
+    "Shorts"
+  ],
+  "tags": [
+    "why are airplane windows round",
+    "de havilland comet",
+    "comet metal fatigue",
+    "first jet airliner",
+    "comet water tank test",
+    "aviation history",
+    "airplane window shape"
+  ],
+  "thumbnail_text": "One tiny crack",
+  "sources": [
+    "FAA Lessons Learned, De Havilland DH-106 Comet 1: https://www.faa.gov/lessonslearned/transportairplane/accidents/G-ALYV",
+    "Wikipedia, De Havilland Comet (tank test cycles, rivet hole, Comet 4): https://en.wikipedia.org/wiki/De_Havilland_Comet",
+    "University of Cambridge, Comet fatigue: https://www.phase-trans.msm.cam.ac.uk/2018/comet/index.html"
+  ],
+  "scenes": [
+    {
+      "narration": "The first jet airliner passed its safety test. Then, in 1954, two broke apart in flight."
+    },
+    {
+      "narration": "The Comet flew so high, its cabin had to be pumped up like a balloon."
+    },
+    {
+      "narration": "Every flight, the metal stretched, then relaxed. Tight corners squeeze that strain into one spot."
+    },
+    {
+      "narration": "So engineers put a Comet's body in a water tank, and pumped it up again and again."
+    },
+    {
+      "narration": "After about 3,000 flights, real and simulated, it ripped at the corner of a hatch window."
+    },
+    {
+      "narration": "Now the weird part. In one real wreck, the first crack was on the roof, beside a tiny antenna window."
+    },
+    {
+      "narration": "And that safety test? That cabin had been overpumped first, which toughened its corners. It lasted 16,000 cycles. This jet got 1,290."
+    },
+    {
+      "narration": "Later Comets got thicker skin and oval windows, with no corners for strain to hide in."
+    },
+    {
+      "narration": "So the soft curve beside your seat began with a crack nobody saw."
+    }
+  ],
+  "contains_synthetic_media": false
+}
