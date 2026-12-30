@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-31-ai-tech-captcha-old-books",
+  "pillar": "ai_tech",
+  "title": "Why Captchas Made You Type Two Words",
+  "hook": "Only one was the test",
+  "cta": "Follow for one tech secret a day",
+  "comment_prompt": "Which is worse: squiggly words or finding the traffic lights?",
+  "description": "Why did captchas have two words? One was the test, and the other was a word from an old book or newspaper that computers couldn't read. Watch a scanned word get cut out, twisted, solved by strangers and put back on its page, and see why the squiggly words later became a checkbox.",
+  "hashtags": [
+    "Captcha",
+    "reCAPTCHA",
+    "TechFacts",
+    "Shorts"
+  ],
+  "tags": [
+    "why did captchas have two words",
+    "how captcha works",
+    "recaptcha digitizing books",
+    "captcha history",
+    "how recaptcha checkbox works",
+    "im not a robot checkbox",
+    "internet history"
+  ],
+  "thumbnail_text": "Two words, why?",
+  "sources": [
+    "Science (2008), von Ahn et al., reCAPTCHA: Human-Based Character Recognition via Web Security Measures: https://www.site.uottawa.ca/~stan/csi2911/reCaptcha_Science.pdf",
+    "Carnegie Mellon University via EurekAlert, first-year results: https://www.eurekalert.org/news-releases/746008",
+    "Google Security Blog, Introducing No CAPTCHA reCAPTCHA (December 2014): https://security.googleblog.com/2014/12/are-you-robot-introducing-no-captcha.html"
+  ],
+  "scenes": [
+    {
+      "narration": "When a website made you type two squiggly words, it only knew the answer to one."
+    },
+    {
+      "narration": "The other came from an old book or newspaper, scanned to be saved."
+    },
+    {
+      "narration": "Two programs tried to read each page. When they disagreed on a word, it was marked suspicious."
+    },
+    {
+      "narration": "So that word was cut out, twisted, crossed with a line, and sent to you."
+    },
+    {
+      "narration": "Now the clever part. Beside it sat a word already solved. Get that one right, and your other answer became a vote."
+    },
+    {
+      "narration": "Three matching votes, and the word went back on its page."
+    },
+    {
+      "narration": "In the first year, people rescued 440 million words. That's about 17,600 books."
+    },
+    {
+      "narration": "Then computers caught up. By 2014, Google's AI could read the hardest squiggles with 99.8 percent accuracy."
+    },
+    {
+      "narration": "So the test became a checkbox, that watches how you act, not how you read."
+    },
+    {
+      "narration": "You proved you weren't a robot, by doing a robot's homework."
+    }
+  ],
+  "contains_synthetic_media": false
+}

@@ -431,6 +431,30 @@
       "slot": null,
       "made_at": "2026-12-30T00:14:53+00:00",
       "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-31-how-things-work-toilet-greedy-cup",
+      "title": "The Ancient Prank Cup Hiding in Your Toilet",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2026-12-30T23:44:48+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-31-ai-tech-captcha-old-books",
+      "title": "Why Captchas Made You Type Two Words",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2026-12-30T23:50:11+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2026-12-31-money-endless-shrimp-rent",
+      "title": "The Bigger Bill Behind Red Lobster's Endless Shrimp",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2026-12-30T23:54:59+00:00",
+      "status": "delivered_for_manual_posting"
     }
   ]
 }

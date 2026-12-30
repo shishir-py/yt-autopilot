@@ -38,6 +38,7 @@ money:
   - title: "Why grocery store milk is at the back of the store"
     used: 2026-12-30-money-milk-back-of-store
   - title: "How restaurants price menus: the 3x food cost rule"
+    used: 2026-12-31-money-endless-shrimp-rent
   - title: "Why a car loses value the moment you drive it off the lot (depreciation numbers)"
   - title: "How sales tax differs by state, and why some states have none"
   - title: "Why the U.S. penny costs more than a cent to make"
@@ -96,6 +97,7 @@ ai_tech:
   - title: "How autocorrect guesses the word you meant"
     used: 2026-12-30-ai-tech-keyboard-hidden-keys
   - title: "How a captcha decides you're human"
+    used: 2026-12-31-ai-tech-captcha-old-books
   - title: "Why streaming video uses less data than you'd think (compression)"
   - title: "How contactless card payments work in under a second"
   - title: "How robot vacuums map your home"
@@ -151,6 +153,7 @@ how_things_work:
   - title: "Why airplane windows are round"
     used: 2026-12-30-how-things-work-comet-roof-window
   - title: "How a toilet flushes without a pump"
+    used: 2026-12-31-how-things-work-toilet-greedy-cup
   - title: "How noise barriers on highways block sound"
   - title: "How a zipper actually works"
   - title: "How an escalator handrail keeps moving"

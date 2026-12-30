@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-31-money-endless-shrimp-rent",
+  "pillar": "money",
+  "title": "The Bigger Bill Behind Red Lobster's Endless Shrimp",
+  "hook": "$20. All you can eat.",
+  "cta": "Follow for one money machine a day",
+  "comment_prompt": "What's your record at an all-you-can-eat place?",
+  "description": "Why did Red Lobster go bankrupt? The 20 dollar endless shrimp deal got the blame, with an 11 million dollar loss in one quarter of 2023. Lift the restaurant off the ground and see the bigger bill underneath: the land under about 500 restaurants was sold in 2014, and the chain had to pay rent.",
+  "hashtags": [
+    "RedLobster",
+    "Restaurants",
+    "BusinessStory",
+    "Shorts"
+  ],
+  "tags": [
+    "why did red lobster go bankrupt",
+    "red lobster endless shrimp",
+    "endless shrimp loss",
+    "sale leaseback explained",
+    "red lobster bankruptcy",
+    "restaurant business",
+    "how restaurants make money"
+  ],
+  "thumbnail_text": "Not the shrimp?",
+  "sources": [
+    "NPR, Red Lobster files for bankruptcy after missteps including all-you-can-eat shrimp: https://www.npr.org/2024/05/20/1252426585/red-lobster-bankruptcy",
+    "AOL Finance, Red Lobster didn't go bankrupt because of $20 Endless Shrimp alone (lease costs in 2023): https://www.aol.com/finance/red-lobster-didn-t-bankrupt-114000136.html",
+    "American Realty Capital Properties, press release on the 2014 sale-leaseback: https://prnewswire.com/news-releases/american-realty-capital-properties-closes-15-billion-red-lobster-sale-leaseback-transaction-268936111.html",
+    "Restaurant Dive, bad real estate deal and Red Lobster: https://www.restaurantdive.com/news/bad-real-estate-deal-sunk-red-lobster/718267/"
+  ],
+  "scenes": [
+    {
+      "narration": "Red Lobster let people eat endless shrimp for 20 dollars. It was blamed for losing 11 million in one quarter."
+    },
+    {
+      "narration": "The deal used to run for a limited time. In 2023, it became permanent."
+    },
+    {
+      "narration": "That's the danger of a flat price. The money stops at 20, but the plates keep coming."
+    },
+    {
+      "narration": "In May 2024, the chain filed for bankruptcy. So, death by shrimp?"
+    },
+    {
+      "narration": "Now the weird part. Lift up the restaurant. The land underneath belonged to somebody else."
+    },
+    {
+      "narration": "Back in 2014, a new owner bought the chain, and the ground under about 500 restaurants was sold for 1.5 billion."
+    },
+    {
+      "narration": "So Red Lobster started paying rent on places it used to own. In 2023, its leases cost about 190 million."
+    },
+    {
+      "narration": "Set that beside the shrimp loss. It's about 17 times the size."
+    },
+    {
+      "narration": "The shrimp was endless. But so was the rent."
+    }
+  ],
+  "contains_synthetic_media": false
+}

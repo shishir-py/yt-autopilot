@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-31-how-things-work-toilet-greedy-cup",
+  "pillar": "how_things_work",
+  "title": "The Ancient Prank Cup Hiding in Your Toilet",
+  "hook": "Too greedy? Lose it all",
+  "cta": "Follow for one hidden machine a day",
+  "comment_prompt": "Who would you hand this cup to?",
+  "description": "How does a toilet flush without a pump? The same way as the Pythagorean cup, a trick cup that empties itself when you overfill it. See the cup and an American toilet cut in half, the bent pipe hidden inside both, and why pouring water in slowly never makes it flush.",
+  "hashtags": [
+    "Physics",
+    "Siphon",
+    "HowThingsWork",
+    "Shorts"
+  ],
+  "tags": [
+    "how does a toilet flush",
+    "pythagorean cup",
+    "greedy cup",
+    "how a siphon works",
+    "toilet cut in half",
+    "why does a toilet gurgle",
+    "physics of everyday things"
+  ],
+  "thumbnail_text": "Don't overfill it",
+  "sources": [
+    "Wikipedia, Pythagorean cup (how it works, Hero of Alexandria, toilets): https://en.wikipedia.org/wiki/Pythagorean_cup",
+    "HowStuffWorks, How Toilets Work, the bowl siphon: https://home.howstuffworks.com/toilet2.htm",
+    "USC Viterbi Illumin, The Modern Flush Toilet: https://illumin.usc.edu/worthy-of-praise-the-modern-flush-toilet/",
+    "EPA WaterSense, Tank-type toilets fact sheet: https://www.epa.gov/system/files/documents/2024-05/ws-products-factsheet-tank-type-toilets.pdf"
+  ],
+  "scenes": [
+    {
+      "narration": "This ancient cup punishes greed. Fill it too high, and it dumps every drop in your lap."
+    },
+    {
+      "narration": "Cut it open. Hidden in the middle is a bent pipe: up, over, and down."
+    },
+    {
+      "narration": "Stay below the bend, and nothing happens. Pour past it, and water tips over, dragging the rest along."
+    },
+    {
+      "narration": "That's a siphon. It keeps pulling until the cup is empty."
+    },
+    {
+      "narration": "Now cut an American toilet in half. Same bent pipe."
+    },
+    {
+      "narration": "Here's the weird part. Pour in 25 cups of water, one at a time, and it never flushes. Each cup just trickles over."
+    },
+    {
+      "narration": "But dump in 2 gallons at once, and it flushes. No handle, no pump."
+    },
+    {
+      "narration": "So the tank only has to be fast. About 1.6 gallons, dropped quickly, fills the bend."
+    },
+    {
+      "narration": "Then air sneaks in and breaks the pull. That's the gurgle."
+    },
+    {
+      "narration": "Nearly 2,000 years on, it's the same trick. You just sit on the cup."
+    }
+  ],
+  "contains_synthetic_media": false
+}
