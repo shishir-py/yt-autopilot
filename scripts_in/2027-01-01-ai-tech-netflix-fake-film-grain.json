@@ -1,0 +1,64 @@
+{
+  "id": "2027-01-01-ai-tech-netflix-fake-film-grain",
+  "pillar": "ai_tech",
+  "title": "Why Netflix Strips Out Film Grain, Then Fakes It",
+  "hook": "This grain isn't real",
+  "cta": "Follow for one hidden trick a day",
+  "comment_prompt": "Film grain: love it, or switch it off?",
+  "description": "What is film grain synthesis, and why does Netflix use it? Random grain is very hard to compress, so Netflix's AV1 streams remove it, send a small recipe, and let a supported TV draw new grain on top. Watch the grain get scrubbed off a film frame, measured, and stamped back on by your TV.",
+  "hashtags": [
+    "FilmGrain",
+    "Netflix",
+    "VideoCompression",
+    "Shorts"
+  ],
+  "tags": [
+    "netflix film grain",
+    "film grain synthesis",
+    "av1 film grain",
+    "how video compression works",
+    "why is netflix grainy",
+    "av1 codec explained",
+    "how streaming works"
+  ],
+  "thumbnail_text": "Your TV drew this",
+  "sources": [
+    "Netflix Technology Blog, AV1 @ Scale: Film Grain Synthesis, The Awakening (July 2025, republished copy): https://noise.getoto.net/2025/07/02/av1-scale-film-grain-synthesis-the-awakening/",
+    "8K Association, Netflix explains and develops FGS: https://8kassociation.com/netflix-explains-and-develops-fgs/",
+    "ETCentric, Netflix is implementing AV1 film grain synthesis at scale: https://www.etcentric.org/?p=194244",
+    "Wikipedia, Inter frame: https://en.wikipedia.org/wiki/Inter_frame"
+  ],
+  "scenes": [
+    {
+      "narration": "Watch a grainy movie on Netflix, and the grain may be fake. Your own TV drew it."
+    },
+    {
+      "narration": "Real grain is tiny particles, formed as film is developed. Every frame gets a new random pattern."
+    },
+    {
+      "narration": "That's a nightmare to stream. Video stays small by sending only what changed. With grain, everything did."
+    },
+    {
+      "narration": "So Netflix scrubs it off. What's left is smooth, clean and small."
+    },
+    {
+      "narration": "But first, it measures the grain: its pattern, and its strength in light and dark."
+    },
+    {
+      "narration": "Then it ships the clean movie, plus a tiny recipe."
+    },
+    {
+      "narration": "Now the weird part. Your TV makes one tile of noise, 64 pixels wide, and stamps random pieces over every frame."
+    },
+    {
+      "narration": "On the film They Cloned Tyrone, Netflix says that cut the data by 66 percent."
+    },
+    {
+      "narration": "Squash the real grain instead, and it smears. The fake looks right."
+    },
+    {
+      "narration": "So the movie is real. The grain dancing on top is a cover version."
+    }
+  ],
+  "contains_synthetic_media": false
+}

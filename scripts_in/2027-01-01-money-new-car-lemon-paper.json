@@ -1,0 +1,64 @@
+{
+  "id": "2027-01-01-money-new-car-lemon-paper",
+  "pillar": "money",
+  "title": "The Rejected Idea Behind Your New Car's Price Drop",
+  "hook": "Nothing broke. Money gone.",
+  "cta": "Follow for one money machine a day",
+  "comment_prompt": "Would you buy a one-month-old car, or wonder why it's for sale?",
+  "description": "Why do new cars lose value when you drive them off the lot? One famous explanation is the market for lemons, a 1970 paper by George Akerlof that three journals turned down. See the car lot where suspicion pushes the good cars out, the lemons stay behind, and the offers keep sinking.",
+  "hashtags": [
+    "CarDepreciation",
+    "UsedCars",
+    "Economics",
+    "Shorts"
+  ],
+  "tags": [
+    "why do new cars lose value",
+    "car depreciation explained",
+    "market for lemons",
+    "george akerlof",
+    "asymmetric information",
+    "used car prices",
+    "new car vs used car"
+  ],
+  "thumbnail_text": "Spot the lemon",
+  "sources": [
+    "CARFAX, Car Depreciation: How Much Value Does a Car Lose Per Year? (2026 data): https://www.carfax.com/buying/car-depreciation",
+    "George Akerlof, The Market for Lemons (1970), full text: https://www.sfu.ca/~allen/Ackerlof.pdf",
+    "Nobel Prize, George Akerlof on writing the paper and its rejections: https://www.nobelprize.org/prizes/economic-sciences/2001/akerlof/article/",
+    "Wikipedia, The Market for Lemons: https://en.wikipedia.org/wiki/The_Market_for_Lemons"
+  ],
+  "scenes": [
+    {
+      "narration": "Drive a new car off the lot, and it typically loses over 10 percent in the first month. Nothing broke."
+    },
+    {
+      "narration": "Look inside. Same engine, same seats, same shine. So what changed?"
+    },
+    {
+      "narration": "In 1967, George Akerlof sent out a strange explanation. It's not the car. It's the buyer's suspicion."
+    },
+    {
+      "narration": "You know what's under the hood. The buyer doesn't. It could be a lemon."
+    },
+    {
+      "narration": "So buyers play it safe. They offer a price somewhere between a good car and a bad one."
+    },
+    {
+      "narration": "Now the weird part. That's too low for the good cars, so their owners drive away."
+    },
+    {
+      "narration": "What's left? Mostly lemons. So the offers sink again."
+    },
+    {
+      "narration": "Two journals called his paper too trivial to print. A third said it was wrong."
+    },
+    {
+      "narration": "The fourth said yes. In 2001, that idea won him a share of a Nobel Prize."
+    },
+    {
+      "narration": "So your car didn't get worse at the gate. It just became a mystery."
+    }
+  ],
+  "contains_synthetic_media": false
+}

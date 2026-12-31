@@ -1,0 +1,65 @@
+{
+  "id": "2027-01-01-how-things-work-melbourne-sound-tube",
+  "pillar": "how_things_work",
+  "title": "Why Melbourne Wrapped a Freeway in a Giant Tube",
+  "hook": "A wall won't work here",
+  "cta": "Follow for one hidden machine a day",
+  "comment_prompt": "Could you live next to a freeway, or no chance?",
+  "description": "How do highway noise barriers work, and why does Melbourne's CityLink have a Sound Tube? A noise wall only helps people it can hide from the cars, so apartment towers get almost nothing. See the wall's sound shadow, why trees don't fix it, and how a ribbed tube closes over the road.",
+  "hashtags": [
+    "Melbourne",
+    "CityLink",
+    "Engineering",
+    "Shorts"
+  ],
+  "tags": [
+    "melbourne sound tube",
+    "citylink sound tube",
+    "how do noise barriers work",
+    "highway noise wall",
+    "do trees block traffic noise",
+    "freeway tunnel melbourne",
+    "engineering explained"
+  ],
+  "thumbnail_text": "Road in a tube",
+  "sources": [
+    "US Federal Highway Administration, Keeping the Noise Down (noise barriers): https://www.fhwa.dot.gov/Environment/noise/noise_barriers/design_construction/keepdown.cfm",
+    "Reason Foundation, 2006 report by Peter Samuel, section on Melbourne CityLink's sound tube: https://reason.org/wp-content/uploads/files/3ba1ecc2f77fe0519a2ddf0eaf4536db.pdf",
+    "Transurban (CityLink operator), Lightbulb moments: https://www.transurban.com/content/transurban/en_au/content/news/lightbulb-moments.html",
+    "Wikipedia, CityLink (sound barrier beside community housing towers): https://en.wikipedia.org/wiki/CityLink",
+    "arc magazine, CityLink Sound Tube (traffic figure): https://www.arc-magazine.com/citylink-sound-tube-melbourne-australia/"
+  ],
+  "scenes": [
+    {
+      "narration": "In Melbourne, a raised freeway runs through a giant ribbed tube. It's there to hold in the noise."
+    },
+    {
+      "narration": "It passes close to high-rise apartments. And a normal noise wall can't save them."
+    },
+    {
+      "narration": "A wall works like a shadow. Once it hides the cars, the noise drops about 5 decibels."
+    },
+    {
+      "narration": "Every extra meter takes off roughly 1.5 more."
+    },
+    {
+      "narration": "But live higher than the wall, and you can see the cars. So you hear them too."
+    },
+    {
+      "narration": "What about trees? Weirdly, no. US highway officials say a few trees calm you, not the noise."
+    },
+    {
+      "narration": "So the designers wrapped the road. 1,000 feet of oval ribs, each 140 feet wide."
+    },
+    {
+      "narration": "Sound-soaking panels hang only where people live nearby. The rest stays open."
+    },
+    {
+      "narration": "The busiest part of this road carries about 210,000 vehicles a day."
+    },
+    {
+      "narration": "When the neighbors live above your wall, don't build it higher. Roll it into a tube."
+    }
+  ],
+  "contains_synthetic_media": false
+}

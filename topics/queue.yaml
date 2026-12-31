@@ -40,6 +40,7 @@ money:
   - title: "How restaurants price menus: the 3x food cost rule"
     used: 2026-12-31-money-endless-shrimp-rent
   - title: "Why a car loses value the moment you drive it off the lot (depreciation numbers)"
+    used: 2027-01-01-money-new-car-lemon-paper
   - title: "How sales tax differs by state, and why some states have none"
   - title: "Why the U.S. penny costs more than a cent to make"
   - title: "How cash-back credit cards are paid for by merchants (interchange fees)"
@@ -99,6 +100,7 @@ ai_tech:
   - title: "How a captcha decides you're human"
     used: 2026-12-31-ai-tech-captcha-old-books
   - title: "Why streaming video uses less data than you'd think (compression)"
+    used: 2027-01-01-ai-tech-netflix-fake-film-grain
   - title: "How contactless card payments work in under a second"
   - title: "How robot vacuums map your home"
   - title: "How voice assistants hear their wake word"
@@ -155,6 +157,7 @@ how_things_work:
   - title: "How a toilet flushes without a pump"
     used: 2026-12-31-how-things-work-toilet-greedy-cup
   - title: "How noise barriers on highways block sound"
+    used: 2027-01-01-how-things-work-melbourne-sound-tube
   - title: "How a zipper actually works"
   - title: "How an escalator handrail keeps moving"
   - title: "Why bridges have expansion joints"
