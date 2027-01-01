@@ -479,6 +479,30 @@
       "slot": null,
       "made_at": "2026-12-31T23:54:59+00:00",
       "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2027-01-02-money-toasted-bagel-tax",
+      "title": "Why Toasting a Bagel Triggers Sales Tax in New York",
+      "pillar": "money",
+      "slot": null,
+      "made_at": "2027-01-01T23:47:21+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2027-01-02-ai-tech-spy-eagle-tap-card",
+      "title": "The Spy Gift That Works Like Your Tap-to-Pay Card",
+      "pillar": "ai_tech",
+      "slot": null,
+      "made_at": "2027-01-01T23:51:58+00:00",
+      "status": "delivered_for_manual_posting"
+    },
+    {
+      "id": "2027-01-02-how-things-work-first-zipper-popped",
+      "title": "Why the First Zippers Popped Open by Themselves",
+      "pillar": "how_things_work",
+      "slot": null,
+      "made_at": "2027-01-01T23:56:44+00:00",
+      "status": "delivered_for_manual_posting"
     }
   ]
 }

@@ -1,0 +1,67 @@
+{
+  "id": "2027-01-02-how-things-work-first-zipper-popped",
+  "pillar": "how_things_work",
+  "title": "Why the First Zippers Popped Open by Themselves",
+  "hook": "Nobody even touched it",
+  "cta": "Follow for one hidden machine a day",
+  "comment_prompt": "Zipper or buttons: which one has let you down more?",
+  "description": "How does a zipper work, and why did the first ones pop open? Whitcomb Judson's 1893 clasp locker joined hooks and eyes with a sliding clasp. See Gideon Sundback's fix up close: identical teeth with a bump and a hollow, and the hidden wedge in the slider that parts them.",
+  "hashtags": [
+    "Zipper",
+    "Inventions",
+    "HowItWorks",
+    "Shorts"
+  ],
+  "tags": [
+    "how does a zipper work",
+    "who invented the zipper",
+    "gideon sundback",
+    "whitcomb judson",
+    "first zipper",
+    "zipper teeth close up",
+    "everyday inventions explained"
+  ],
+  "thumbnail_text": "It opened itself",
+  "sources": [
+    "Henry Petroski, chapter on the zipper (course copy, Montana State University): https://fdn.montana.edu/rmaher/engr125_fl07/petroski_ch4.pdf",
+    "CBC, history of the zipper: https://www.cbc.ca/1.1305202",
+    "Gideon Sundback, US Patent 1,219,881, Separable fastener (1917): https://patents.google.com/patent/US1219881",
+    "Smithsonian Libraries, history of the zipper: https://blog.library.si.edu/?p=588",
+    "Encyclopedia.com, How Products Are Made: Zipper (sales figures): https://www.encyclopedia.com/manufacturing/news-wires-white-papers-and-books/zipper",
+    "Wikipedia, Zipper (teeth per inch): https://en.wikipedia.org/wiki/Zipper",
+    "Lemelson-MIT, Whitcomb Judson: https://lemelson.mit.edu/resources/whitcomb-judson"
+  ],
+  "scenes": [
+    {
+      "narration": "The first zippers had an embarrassing habit. They could pop open all by themselves."
+    },
+    {
+      "narration": "Whitcomb Judson showed his at Chicago's 1893 World's Fair. The crowd mostly ignored it."
+    },
+    {
+      "narration": "It was hooks and eyes, joined by a sliding clasp. And hooks can slip."
+    },
+    {
+      "narration": "In 1913, an engineer named Gideon Sundback threw the hooks away."
+    },
+    {
+      "narration": "He made every tooth the same. A bump on one side, a hollow on the other."
+    },
+    {
+      "narration": "Each bump sits inside the next hollow. So pull sideways, and they hold each other."
+    },
+    {
+      "narration": "Now the weird part. One little slider beats them all. Hidden inside is a wedge that splits the rows."
+    },
+    {
+      "narration": "He packed them tighter too. From 4 teeth an inch to at least 10."
+    },
+    {
+      "narration": "In 1917, 24,000 zippers were sold. In 1934, it was 60 million."
+    },
+    {
+      "narration": "A zipper doesn't hold because it grips hard. It holds because every tooth is tucked into the next."
+    }
+  ],
+  "contains_synthetic_media": false
+}

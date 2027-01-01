@@ -42,6 +42,7 @@ money:
   - title: "Why a car loses value the moment you drive it off the lot (depreciation numbers)"
     used: 2027-01-01-money-new-car-lemon-paper
   - title: "How sales tax differs by state, and why some states have none"
+    used: 2027-01-02-money-toasted-bagel-tax
   - title: "Why the U.S. penny costs more than a cent to make"
   - title: "How cash-back credit cards are paid for by merchants (interchange fees)"
   - title: "Why streaming subscriptions keep raising prices"
@@ -102,6 +103,7 @@ ai_tech:
   - title: "Why streaming video uses less data than you'd think (compression)"
     used: 2027-01-01-ai-tech-netflix-fake-film-grain
   - title: "How contactless card payments work in under a second"
+    used: 2027-01-02-ai-tech-spy-eagle-tap-card
   - title: "How robot vacuums map your home"
   - title: "How voice assistants hear their wake word"
   - title: "Why old USB sticks and SSDs slowly lose data"
@@ -159,6 +161,7 @@ how_things_work:
   - title: "How noise barriers on highways block sound"
     used: 2027-01-01-how-things-work-melbourne-sound-tube
   - title: "How a zipper actually works"
+    used: 2027-01-02-how-things-work-first-zipper-popped
   - title: "How an escalator handrail keeps moving"
   - title: "Why bridges have expansion joints"
   - title: "How a thermostat keeps a room at one temperature"

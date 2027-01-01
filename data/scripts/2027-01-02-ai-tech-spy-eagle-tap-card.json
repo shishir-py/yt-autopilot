@@ -1,0 +1,66 @@
+{
+  "id": "2027-01-02-ai-tech-spy-eagle-tap-card",
+  "pillar": "ai_tech",
+  "title": "The Spy Gift That Works Like Your Tap-to-Pay Card",
+  "hook": "No battery. Still listening.",
+  "cta": "Follow for one hidden machine a day",
+  "comment_prompt": "Do you tap your card, your phone, or still pay cash?",
+  "description": "How do contactless cards work without a battery? The same basic idea hid inside the Great Seal bug, a carved eagle given to the US ambassador in Moscow in 1945. See it cut open, woken by a radio beam from outside, and then follow the trick into the tap-to-pay card in your wallet.",
+  "hashtags": [
+    "TapToPay",
+    "ColdWar",
+    "SpyGadgets",
+    "Shorts"
+  ],
+  "tags": [
+    "how do contactless cards work",
+    "great seal bug",
+    "the thing listening device",
+    "tap to pay explained",
+    "leon theremin bug",
+    "nfc card no battery",
+    "rfid history"
+  ],
+  "thumbnail_text": "No battery inside",
+  "sources": [
+    "NSA National Cryptologic Museum, Cold War: Great Seal: https://www.nsa.gov/History/National-Cryptologic-Museum/Exhibits-Artifacts/Exhibit-View/Article/2718563/cold-war-great-seal/",
+    "CIA, Compromise of the Great Seal: https://www.cia.gov/stories/story/compromise-of-the-great-seal",
+    "Pavel Nikitin, Leon Theremin and the first passive RFID tag (IEEE Antennas and Propagation Magazine, 2012): https://people.ece.uw.edu/nikitin_pavel/papers/APmag_2012.pdf",
+    "Crypto Museum, The Thing: https://cryptomuseum.com/covert/bugs/thing",
+    "Thales, Contactless cards and the urban legend: https://www.thalesgroup.com/en/node/2729834",
+    "Secure Technology Alliance, Smart Card FAQ: https://www.securetechalliance.org/smart-cards-faq/"
+  ],
+  "scenes": [
+    {
+      "narration": "In 1945, Soviet children gave the US ambassador a carved wooden eagle. Inside was a spy bug."
+    },
+    {
+      "narration": "It hung in his home until 1952. No battery. No wires."
+    },
+    {
+      "narration": "Cut it open. A small metal can, a very thin skin, and a 9 inch antenna."
+    },
+    {
+      "narration": "It sat there dead, until spies outside aimed a radio beam at it. Then it woke."
+    },
+    {
+      "narration": "Every voice shook the skin, and that changed the radio waves coming back out."
+    },
+    {
+      "narration": "One engineer calls it the first long-range wireless tag. Its cousin is in your wallet."
+    },
+    {
+      "narration": "Your tap card needs no battery either. Inside the plastic hides an antenna and a chip."
+    },
+    {
+      "narration": "Within about 4 centimeters, the reader's own field powers it up."
+    },
+    {
+      "narration": "Then it does what the eagle never could. It makes a code for that one payment only."
+    },
+    {
+      "narration": "Same old spy trick. Stay asleep, until someone else lends you the power to speak."
+    }
+  ],
+  "contains_synthetic_media": false
+}

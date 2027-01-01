@@ -1,0 +1,64 @@
+{
+  "id": "2027-01-02-money-toasted-bagel-tax",
+  "pillar": "money",
+  "title": "Why Toasting a Bagel Triggers Sales Tax in New York",
+  "hook": "Don't touch that toaster",
+  "cta": "Follow for one money machine a day",
+  "comment_prompt": "Toasted or plain: is it worth the extra 18 cents?",
+  "description": "Why is a toasted bagel taxed in New York when a plain one isn't? Groceries are exempt from sales tax, but prepared food is taxable, so a toaster, a butter knife or a cone can change the bill. See a bagel, a pizza and a tub of ice cream cross the line, and the shop owner who was billed for it.",
+  "hashtags": [
+    "Bagel",
+    "SalesTax",
+    "NewYork",
+    "Shorts"
+  ],
+  "tags": [
+    "new york bagel tax",
+    "sliced bagel tax",
+    "why is toasted food taxed",
+    "sales tax on food",
+    "new york sales tax explained",
+    "prepared food tax",
+    "weird tax laws"
+  ],
+  "thumbnail_text": "Toast = tax",
+  "sources": [
+    "New York State Department of Taxation and Finance, Food and Food Products Sold by Food Stores (updated October 2026): https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/food_sold_by_food_stores.htm",
+    "NYC Department of Finance, New York State sales and use tax (rate): https://www.nyc.gov/site/finance/business/business-nys-sales-tax.page",
+    "The Fiscal Times via ITEP, Bagelgate (September 2010): https://itep.org/the-fiscal-times-bagelgate-when-the-going-gets-tough-get-more-dough/",
+    "CNNMoney, New York's bagel tax (August 2010): https://money.cnn.com/2010/08/25/smallbusiness/bagel_tax/index.htm"
+  ],
+  "scenes": [
+    {
+      "narration": "Buy a bag of bagels in New York, and there's no sales tax. Toast one, and the tax pops up."
+    },
+    {
+      "narration": "It comes down to one line. Groceries are exempt. Prepared food isn't."
+    },
+    {
+      "narration": "Cold, it's a grocery. Toast it, butter it, or add cream cheese, and it crosses over."
+    },
+    {
+      "narration": "And it's not just bagels. Cold pizza? No tax. Hot pizza? Tax."
+    },
+    {
+      "narration": "Ice cream in a tub? No tax. Scoop it into a cone? Tax."
+    },
+    {
+      "narration": "In 2010, a man with 33 bagel shops was told he owed 3 years of back taxes."
+    },
+    {
+      "narration": "Headlines said even a knife was enough. Slice it, tax it."
+    },
+    {
+      "narration": "Now the weird part. The state's list today says whole or sliced, a bag of bagels is still groceries."
+    },
+    {
+      "narration": "The toaster still counts. In New York City, that's about 18 cents on a 2 dollar bagel."
+    },
+    {
+      "narration": "So the tax was never really on the bagel. It's on the toaster."
+    }
+  ],
+  "contains_synthetic_media": false
+}
